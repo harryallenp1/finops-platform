@@ -188,3 +188,108 @@ with st.expander("Calculation assumptions"):
         "Storage, network, burst CPU charges and "
         "other infrastructure costs are excluded."
     )
+    
+# Module 12 - Auto Scaling Analysis
+
+from core.scaling import compare_scaling
+
+st.divider()
+
+st.header("Module 12: Auto Scaling Cost Analysis")
+
+st.caption(
+    "Compare fixed infrastructure with workload-based "
+    "scaling for a constant monthly demand scenario."
+)
+
+c1, c2, c3 = st.columns(3)
+
+fixed_instances = c1.number_input(
+    "Fixed instances",
+    min_value=1,
+    value=8
+)
+
+min_instances = c2.number_input(
+    "Minimum scaling instances",
+    min_value=1,
+    value=2
+)
+
+max_instances = c3.number_input(
+    "Maximum scaling instances",
+    min_value=min_instances,
+    value=max(8, min_instances)
+)
+
+lb_cost = st.number_input(
+    "Monthly load balancer cost ($)",
+    min_value=0.0,
+    value=20.0
+)
+
+st.caption(
+    "Load balancer cost is a configurable assumption."
+)
+
+try:
+    scaling = compare_scaling(
+        fixed_instances,
+        result["instances"],
+        price.price,
+        min_instances,
+        max_instances,
+        lb_cost
+    )
+
+except ValueError as exc:
+    st.warning(str(exc))
+
+else:
+    m1, m2, m3 = st.columns(3)
+
+    m1.metric(
+        "Fixed Monthly Cost",
+        f"${scaling['fixed_cost']:,.2f}"
+    )
+
+    m2.metric(
+        "Scaled Monthly Cost",
+        f"${scaling['scaled_cost']:,.2f}"
+    )
+
+    m3.metric(
+        "Potential Monthly Savings",
+        f"${scaling['savings']:,.2f}"
+    )
+
+    st.metric(
+        "Savings Percentage",
+        f"{scaling['savings_percentage']:.2f}%"
+    )
+
+    comparison = pd.DataFrame({
+        "Infrastructure": [
+            "Fixed",
+            "Auto Scaling"
+        ],
+        "Monthly Cost": [
+            scaling["fixed_cost"],
+            scaling["scaled_cost"]
+        ]
+    })
+
+    chart = alt.Chart(comparison).mark_bar().encode(
+        x="Infrastructure:N",
+        y="Monthly Cost:Q",
+        color="Infrastructure:N",
+        tooltip=[
+            "Infrastructure",
+            "Monthly Cost"
+        ]
+    )
+
+    st.altair_chart(
+        chart,
+        use_container_width=True
+    )
