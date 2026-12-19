@@ -1,8 +1,8 @@
 # Intelligent Cloud FinOps Platform — INFO49971 Term Project
 
 Floci (local AWS emulator) + Python + Streamlit.
-This repo currently contains **Module 1 – Cloud Service Pricing Explorer** and
-**Module 3 – Infrastructure Configuration Builder**. Module 4 (Cost Estimator) builds on both.
+This repo contains **Module 1 – Cloud Service Pricing Explorer**, **Module 3 – Infrastructure
+Configuration Builder** and **Module 4 – Infrastructure Cost Estimator**.
 
 ## Project structure
 
@@ -11,7 +11,9 @@ finops-platform/
 ├── app.py                         # Home page  (streamlit run app.py)
 ├── pages/1_Pricing_Explorer.py    # Module 1 UI
 ├── pages/3_Infrastructure_Builder.py  # Module 3 UI
+├── pages/4_Cost_Estimator.py      # Module 4 UI
 ├── core/scenarios.py              # Scenario model, validation, save/load (Module 3)
+├── core/estimator.py              # Cost calculation per service (Module 4)
 ├── core/pricing.py                # Floci Pricing API: connect, discover, retrieve, flatten
 ├── core/storage.py                # Saves prices to data/prices.csv (shared with Modules 4 & 5)
 ├── config.py                      # Endpoint, credentials, services, file paths
@@ -135,6 +137,47 @@ environment, E-commerce production and Customer Services serverless.
 ```
 
 Assumption: a month is **730 hours** (24 x 365 / 12), the AWS convention.
+
+## Module 4: Infrastructure Cost Estimator
+
+Pick a scenario from Module 3 and a pricing model (On-Demand, or Reserved 1 yr No Upfront
+for EC2/RDS). The page shows estimated **hourly, daily, monthly and annual** cost, a
+breakdown **by service** and **by resource**, every line item with its price source, and a
+comparison of all scenarios. Results download as CSV or JSON.
+
+Click **Refresh prices from Floci** in the sidebar so EC2, S3 and Lambda use actual Floci
+prices instead of assumptions.
+
+### How each service is priced
+
+| Service | Components | Quantity |
+|---|---|---|
+| EC2 | instance hours, EBS storage | count x hours; count x GB |
+| S3 | storage, PUT and GET requests | GB-month; requests |
+| Lambda | requests, compute duration | invocations; invocations x seconds x GB memory |
+| DynamoDB | read units, write units, storage | requests (1 unit each); GB |
+| RDS | instance hours, storage | count x hours (x2 Multi-AZ); GB (x2 Multi-AZ) |
+| Load Balancer | LB hours, LCU hours | count x hours; x average LCUs |
+
+`monthly = quantity x unit price`, `hourly = monthly / 730`, `daily = monthly / 30.42`,
+`annual = monthly x 12`. Worked example from the brief: 3 x $0.05/h x 730 h = **$109.50/month**
+(this exact case is a unit test in `tests/test_estimator.py`).
+
+**Assumptions** (also shown on the page): 730-hour month; us-east-1 USD list prices; data
+transfer, taxes, free tier and discounts excluded; Multi-AZ RDS = 2x Single-AZ; other regions
+use us-east-1 prices as a proxy (flagged on each line). Components with no known price are
+shown in red and counted as $0, never hidden.
+
+### For Module 5 (Pricing Model Comparison)
+
+```python
+from core import estimator, scenarios
+s = scenarios.load_scenario("e-commerce-production")
+on_demand = estimator.estimate_scenario(s, pricing_model="OnDemand")
+reserved  = estimator.estimate_scenario(s, pricing_model="Reserved")
+savings   = on_demand.monthly - reserved.monthly
+on_demand.to_frame()   # line items as a DataFrame
+```
 
 ## Working on this as a team
 
