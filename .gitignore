@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+.env
+data/prices.csv
+.DS_Store
+
+# Local data: each person's saved prices and scenarios stay on their own machine
+# (3 sample scenarios are created automatically on first run)
+data/scenarios/
+.streamlit/secrets.toml

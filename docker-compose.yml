@@ -1,0 +1,12 @@
+services:
+  floci:
+    image: floci/floci:latest
+    container_name: floci
+    ports:
+      - "4566:4566"
+    environment:
+      FLOCI_DEFAULT_REGION: us-east-1
+      # Optional: use your own pricing snapshot for broader coverage
+      # FLOCI_SERVICES_PRICING_SNAPSHOT_PATH: /snapshots
+    # volumes:
+    #   - ./pricing-snapshot:/snapshots
