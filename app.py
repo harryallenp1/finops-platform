@@ -27,7 +27,7 @@ st.markdown("""
 |---|---|---|
 | 1 | Cloud Service Pricing Explorer | Ready (open Pricing Explorer in the sidebar) |
 | 3 | Infrastructure Configuration Builder | Ready (open Infrastructure Builder in the sidebar) |
-| 4 | Infrastructure Cost Estimator | Next (reads `data/scenarios/`) |
+| 4 | Infrastructure Cost Estimator | Ready (open Cost Estimator in the sidebar) |
 | 5 | Pricing Model Comparison (integration) | Reads `data/prices.csv` |
 
 **Data labelling:** every price row carries a `source` column —
