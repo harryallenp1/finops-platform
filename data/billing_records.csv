@@ -1,0 +1,2276 @@
+date,resource_id,service,region,department,project,cost,currency,source
+2026-09-01,ec2-001,EC2,us-east-1,Development,Project-1,11.49,USD,Synthetic
+2026-09-01,s3-001,S3,ca-central-1,Development,Project-1,3.36,USD,Synthetic
+2026-09-01,rds-001,RDS,us-west-2,Development,Project-1,4.7,USD,Synthetic
+2026-09-01,lambda-001,Lambda,us-west-2,Development,Project-1,1.21,USD,Synthetic
+2026-09-01,ebs-001,EBS,us-west-2,Development,Project-1,2.41,USD,Synthetic
+2026-09-01,ec2-002,EC2,ca-central-1,E-commerce,Project-2,34.55,USD,Synthetic
+2026-09-01,s3-002,S3,us-east-1,E-commerce,Project-2,11.49,USD,Synthetic
+2026-09-01,rds-002,RDS,ca-central-1,E-commerce,Project-2,20.73,USD,Synthetic
+2026-09-01,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.14,USD,Synthetic
+2026-09-01,ebs-002,EBS,us-east-1,E-commerce,Project-2,14.03,USD,Synthetic
+2026-09-01,ec2-003,EC2,us-west-2,Analytics,Project-3,17.93,USD,Synthetic
+2026-09-01,s3-003,S3,ca-central-1,Analytics,Project-3,6.29,USD,Synthetic
+2026-09-01,rds-003,RDS,ca-central-1,Analytics,Project-3,6.84,USD,Synthetic
+2026-09-01,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.71,USD,Synthetic
+2026-09-01,ebs-003,EBS,ca-central-1,Analytics,Project-3,3.54,USD,Synthetic
+2026-09-01,ec2-004,EC2,ca-central-1,Customer Services,Project-4,5.62,USD,Synthetic
+2026-09-01,s3-004,S3,us-west-2,Customer Services,Project-4,3.17,USD,Synthetic
+2026-09-01,rds-004,RDS,us-east-1,Customer Services,Project-4,5.48,USD,Synthetic
+2026-09-01,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.25,USD,Synthetic
+2026-09-01,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.45,USD,Synthetic
+2026-09-01,ec2-005,EC2,us-west-2,IT Operations,Project-5,5.93,USD,Synthetic
+2026-09-01,s3-005,S3,us-west-2,IT Operations,Project-5,2.4,USD,Synthetic
+2026-09-01,rds-005,RDS,us-east-1,IT Operations,Project-5,3.18,USD,Synthetic
+2026-09-01,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.6,USD,Synthetic
+2026-09-01,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.41,USD,Synthetic
+2026-09-02,ec2-001,EC2,us-east-1,Development,Project-1,7.51,USD,Synthetic
+2026-09-02,s3-001,S3,ca-central-1,Development,Project-1,3.92,USD,Synthetic
+2026-09-02,rds-001,RDS,us-west-2,Development,Project-1,5.57,USD,Synthetic
+2026-09-02,lambda-001,Lambda,us-west-2,Development,Project-1,1.44,USD,Synthetic
+2026-09-02,ebs-001,EBS,us-west-2,Development,Project-1,4.0,USD,Synthetic
+2026-09-02,ec2-002,EC2,ca-central-1,E-commerce,Project-2,24.25,USD,Synthetic
+2026-09-02,s3-002,S3,us-east-1,E-commerce,Project-2,12.99,USD,Synthetic
+2026-09-02,rds-002,RDS,ca-central-1,E-commerce,Project-2,21.31,USD,Synthetic
+2026-09-02,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.22,USD,Synthetic
+2026-09-02,ebs-002,EBS,us-east-1,E-commerce,Project-2,8.91,USD,Synthetic
+2026-09-02,ec2-003,EC2,us-west-2,Analytics,Project-3,15.82,USD,Synthetic
+2026-09-02,s3-003,S3,ca-central-1,Analytics,Project-3,3.9,USD,Synthetic
+2026-09-02,rds-003,RDS,ca-central-1,Analytics,Project-3,6.87,USD,Synthetic
+2026-09-02,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.13,USD,Synthetic
+2026-09-02,ebs-003,EBS,ca-central-1,Analytics,Project-3,6.33,USD,Synthetic
+2026-09-02,ec2-004,EC2,ca-central-1,Customer Services,Project-4,8.35,USD,Synthetic
+2026-09-02,s3-004,S3,us-west-2,Customer Services,Project-4,3.21,USD,Synthetic
+2026-09-02,rds-004,RDS,us-east-1,Customer Services,Project-4,5.6,USD,Synthetic
+2026-09-02,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.91,USD,Synthetic
+2026-09-02,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.94,USD,Synthetic
+2026-09-02,ec2-005,EC2,us-west-2,IT Operations,Project-5,4.85,USD,Synthetic
+2026-09-02,s3-005,S3,us-west-2,IT Operations,Project-5,1.78,USD,Synthetic
+2026-09-02,rds-005,RDS,us-east-1,IT Operations,Project-5,4.57,USD,Synthetic
+2026-09-02,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.8,USD,Synthetic
+2026-09-02,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.56,USD,Synthetic
+2026-09-03,ec2-001,EC2,us-east-1,Development,Project-1,11.1,USD,Synthetic
+2026-09-03,s3-001,S3,ca-central-1,Development,Project-1,3.84,USD,Synthetic
+2026-09-03,rds-001,RDS,us-west-2,Development,Project-1,6.06,USD,Synthetic
+2026-09-03,lambda-001,Lambda,us-west-2,Development,Project-1,1.22,USD,Synthetic
+2026-09-03,ebs-001,EBS,us-west-2,Development,Project-1,3.01,USD,Synthetic
+2026-09-03,ec2-002,EC2,ca-central-1,E-commerce,Project-2,18.62,USD,Synthetic
+2026-09-03,s3-002,S3,us-east-1,E-commerce,Project-2,10.03,USD,Synthetic
+2026-09-03,rds-002,RDS,ca-central-1,E-commerce,Project-2,13.93,USD,Synthetic
+2026-09-03,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.27,USD,Synthetic
+2026-09-03,ebs-002,EBS,us-east-1,E-commerce,Project-2,13.15,USD,Synthetic
+2026-09-03,ec2-003,EC2,us-west-2,Analytics,Project-3,11.34,USD,Synthetic
+2026-09-03,s3-003,S3,ca-central-1,Analytics,Project-3,3.59,USD,Synthetic
+2026-09-03,rds-003,RDS,ca-central-1,Analytics,Project-3,7.38,USD,Synthetic
+2026-09-03,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.49,USD,Synthetic
+2026-09-03,ebs-003,EBS,ca-central-1,Analytics,Project-3,5.86,USD,Synthetic
+2026-09-03,ec2-004,EC2,ca-central-1,Customer Services,Project-4,7.77,USD,Synthetic
+2026-09-03,s3-004,S3,us-west-2,Customer Services,Project-4,3.37,USD,Synthetic
+2026-09-03,rds-004,RDS,us-east-1,Customer Services,Project-4,5.21,USD,Synthetic
+2026-09-03,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.87,USD,Synthetic
+2026-09-03,ebs-004,EBS,us-west-2,Customer Services,Project-4,3.43,USD,Synthetic
+2026-09-03,ec2-005,EC2,us-west-2,IT Operations,Project-5,4.98,USD,Synthetic
+2026-09-03,s3-005,S3,us-west-2,IT Operations,Project-5,1.61,USD,Synthetic
+2026-09-03,rds-005,RDS,us-east-1,IT Operations,Project-5,2.89,USD,Synthetic
+2026-09-03,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.95,USD,Synthetic
+2026-09-03,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.38,USD,Synthetic
+2026-09-04,ec2-001,EC2,us-east-1,Development,Project-1,7.08,USD,Synthetic
+2026-09-04,s3-001,S3,ca-central-1,Development,Project-1,3.5,USD,Synthetic
+2026-09-04,rds-001,RDS,us-west-2,Development,Project-1,4.38,USD,Synthetic
+2026-09-04,lambda-001,Lambda,us-west-2,Development,Project-1,1.33,USD,Synthetic
+2026-09-04,ebs-001,EBS,us-west-2,Development,Project-1,3.37,USD,Synthetic
+2026-09-04,ec2-002,EC2,ca-central-1,E-commerce,Project-2,25.62,USD,Synthetic
+2026-09-04,s3-002,S3,us-east-1,E-commerce,Project-2,9.01,USD,Synthetic
+2026-09-04,rds-002,RDS,ca-central-1,E-commerce,Project-2,19.13,USD,Synthetic
+2026-09-04,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.15,USD,Synthetic
+2026-09-04,ebs-002,EBS,us-east-1,E-commerce,Project-2,7.41,USD,Synthetic
+2026-09-04,ec2-003,EC2,us-west-2,Analytics,Project-3,10.18,USD,Synthetic
+2026-09-04,s3-003,S3,ca-central-1,Analytics,Project-3,6.98,USD,Synthetic
+2026-09-04,rds-003,RDS,ca-central-1,Analytics,Project-3,11.3,USD,Synthetic
+2026-09-04,lambda-003,Lambda,ca-central-1,Analytics,Project-3,2.0,USD,Synthetic
+2026-09-04,ebs-003,EBS,ca-central-1,Analytics,Project-3,4.37,USD,Synthetic
+2026-09-04,ec2-004,EC2,ca-central-1,Customer Services,Project-4,9.97,USD,Synthetic
+2026-09-04,s3-004,S3,us-west-2,Customer Services,Project-4,3.36,USD,Synthetic
+2026-09-04,rds-004,RDS,us-east-1,Customer Services,Project-4,5.39,USD,Synthetic
+2026-09-04,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.9,USD,Synthetic
+2026-09-04,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.34,USD,Synthetic
+2026-09-04,ec2-005,EC2,us-west-2,IT Operations,Project-5,4.65,USD,Synthetic
+2026-09-04,s3-005,S3,us-west-2,IT Operations,Project-5,3.15,USD,Synthetic
+2026-09-04,rds-005,RDS,us-east-1,IT Operations,Project-5,3.95,USD,Synthetic
+2026-09-04,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.64,USD,Synthetic
+2026-09-04,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.11,USD,Synthetic
+2026-09-05,ec2-001,EC2,us-east-1,Development,Project-1,9.86,USD,Synthetic
+2026-09-05,s3-001,S3,ca-central-1,Development,Project-1,2.69,USD,Synthetic
+2026-09-05,rds-001,RDS,us-west-2,Development,Project-1,7.32,USD,Synthetic
+2026-09-05,lambda-001,Lambda,us-west-2,Development,Project-1,1.38,USD,Synthetic
+2026-09-05,ebs-001,EBS,us-west-2,Development,Project-1,4.05,USD,Synthetic
+2026-09-05,ec2-002,EC2,ca-central-1,E-commerce,Project-2,26.64,USD,Synthetic
+2026-09-05,s3-002,S3,us-east-1,E-commerce,Project-2,11.45,USD,Synthetic
+2026-09-05,rds-002,RDS,ca-central-1,E-commerce,Project-2,18.55,USD,Synthetic
+2026-09-05,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.87,USD,Synthetic
+2026-09-05,ebs-002,EBS,us-east-1,E-commerce,Project-2,7.38,USD,Synthetic
+2026-09-05,ec2-003,EC2,us-west-2,Analytics,Project-3,13.16,USD,Synthetic
+2026-09-05,s3-003,S3,ca-central-1,Analytics,Project-3,3.53,USD,Synthetic
+2026-09-05,rds-003,RDS,ca-central-1,Analytics,Project-3,8.71,USD,Synthetic
+2026-09-05,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.54,USD,Synthetic
+2026-09-05,ebs-003,EBS,ca-central-1,Analytics,Project-3,3.92,USD,Synthetic
+2026-09-05,ec2-004,EC2,ca-central-1,Customer Services,Project-4,5.35,USD,Synthetic
+2026-09-05,s3-004,S3,us-west-2,Customer Services,Project-4,2.98,USD,Synthetic
+2026-09-05,rds-004,RDS,us-east-1,Customer Services,Project-4,3.57,USD,Synthetic
+2026-09-05,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.22,USD,Synthetic
+2026-09-05,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.96,USD,Synthetic
+2026-09-05,ec2-005,EC2,us-west-2,IT Operations,Project-5,5.82,USD,Synthetic
+2026-09-05,s3-005,S3,us-west-2,IT Operations,Project-5,2.61,USD,Synthetic
+2026-09-05,rds-005,RDS,us-east-1,IT Operations,Project-5,2.69,USD,Synthetic
+2026-09-05,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,1.08,USD,Synthetic
+2026-09-05,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.42,USD,Synthetic
+2026-09-06,ec2-001,EC2,us-east-1,Development,Project-1,11.22,USD,Synthetic
+2026-09-06,s3-001,S3,ca-central-1,Development,Project-1,2.46,USD,Synthetic
+2026-09-06,rds-001,RDS,us-west-2,Development,Project-1,5.78,USD,Synthetic
+2026-09-06,lambda-001,Lambda,us-west-2,Development,Project-1,1.16,USD,Synthetic
+2026-09-06,ebs-001,EBS,us-west-2,Development,Project-1,4.59,USD,Synthetic
+2026-09-06,ec2-002,EC2,ca-central-1,E-commerce,Project-2,29.43,USD,Synthetic
+2026-09-06,s3-002,S3,us-east-1,E-commerce,Project-2,10.3,USD,Synthetic
+2026-09-06,rds-002,RDS,ca-central-1,E-commerce,Project-2,14.59,USD,Synthetic
+2026-09-06,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.08,USD,Synthetic
+2026-09-06,ebs-002,EBS,us-east-1,E-commerce,Project-2,10.66,USD,Synthetic
+2026-09-06,ec2-003,EC2,us-west-2,Analytics,Project-3,13.39,USD,Synthetic
+2026-09-06,s3-003,S3,ca-central-1,Analytics,Project-3,3.46,USD,Synthetic
+2026-09-06,rds-003,RDS,ca-central-1,Analytics,Project-3,10.79,USD,Synthetic
+2026-09-06,lambda-003,Lambda,ca-central-1,Analytics,Project-3,2.25,USD,Synthetic
+2026-09-06,ebs-003,EBS,ca-central-1,Analytics,Project-3,3.9,USD,Synthetic
+2026-09-06,ec2-004,EC2,ca-central-1,Customer Services,Project-4,7.75,USD,Synthetic
+2026-09-06,s3-004,S3,us-west-2,Customer Services,Project-4,2.02,USD,Synthetic
+2026-09-06,rds-004,RDS,us-east-1,Customer Services,Project-4,5.24,USD,Synthetic
+2026-09-06,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.79,USD,Synthetic
+2026-09-06,ebs-004,EBS,us-west-2,Customer Services,Project-4,3.12,USD,Synthetic
+2026-09-06,ec2-005,EC2,us-west-2,IT Operations,Project-5,7.59,USD,Synthetic
+2026-09-06,s3-005,S3,us-west-2,IT Operations,Project-5,2.92,USD,Synthetic
+2026-09-06,rds-005,RDS,us-east-1,IT Operations,Project-5,2.94,USD,Synthetic
+2026-09-06,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,1.06,USD,Synthetic
+2026-09-06,ebs-005,EBS,ca-central-1,IT Operations,Project-5,1.98,USD,Synthetic
+2026-09-07,ec2-001,EC2,us-east-1,Development,Project-1,6.25,USD,Synthetic
+2026-09-07,s3-001,S3,ca-central-1,Development,Project-1,3.64,USD,Synthetic
+2026-09-07,rds-001,RDS,us-west-2,Development,Project-1,5.3,USD,Synthetic
+2026-09-07,lambda-001,Lambda,us-west-2,Development,Project-1,1.44,USD,Synthetic
+2026-09-07,ebs-001,EBS,us-west-2,Development,Project-1,4.27,USD,Synthetic
+2026-09-07,ec2-002,EC2,ca-central-1,E-commerce,Project-2,24.34,USD,Synthetic
+2026-09-07,s3-002,S3,us-east-1,E-commerce,Project-2,13.9,USD,Synthetic
+2026-09-07,rds-002,RDS,ca-central-1,E-commerce,Project-2,14.89,USD,Synthetic
+2026-09-07,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.54,USD,Synthetic
+2026-09-07,ebs-002,EBS,us-east-1,E-commerce,Project-2,8.67,USD,Synthetic
+2026-09-07,ec2-003,EC2,us-west-2,Analytics,Project-3,18.36,USD,Synthetic
+2026-09-07,s3-003,S3,ca-central-1,Analytics,Project-3,3.99,USD,Synthetic
+2026-09-07,rds-003,RDS,ca-central-1,Analytics,Project-3,5.91,USD,Synthetic
+2026-09-07,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.67,USD,Synthetic
+2026-09-07,ebs-003,EBS,ca-central-1,Analytics,Project-3,7.1,USD,Synthetic
+2026-09-07,ec2-004,EC2,ca-central-1,Customer Services,Project-4,9.56,USD,Synthetic
+2026-09-07,s3-004,S3,us-west-2,Customer Services,Project-4,3.3,USD,Synthetic
+2026-09-07,rds-004,RDS,us-east-1,Customer Services,Project-4,5.97,USD,Synthetic
+2026-09-07,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.2,USD,Synthetic
+2026-09-07,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.84,USD,Synthetic
+2026-09-07,ec2-005,EC2,us-west-2,IT Operations,Project-5,5.67,USD,Synthetic
+2026-09-07,s3-005,S3,us-west-2,IT Operations,Project-5,2.93,USD,Synthetic
+2026-09-07,rds-005,RDS,us-east-1,IT Operations,Project-5,4.55,USD,Synthetic
+2026-09-07,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.74,USD,Synthetic
+2026-09-07,ebs-005,EBS,ca-central-1,IT Operations,Project-5,1.74,USD,Synthetic
+2026-09-08,ec2-001,EC2,us-east-1,Development,Project-1,10.98,USD,Synthetic
+2026-09-08,s3-001,S3,ca-central-1,Development,Project-1,2.91,USD,Synthetic
+2026-09-08,rds-001,RDS,us-west-2,Development,Project-1,7.65,USD,Synthetic
+2026-09-08,lambda-001,Lambda,us-west-2,Development,Project-1,0.95,USD,Synthetic
+2026-09-08,ebs-001,EBS,us-west-2,Development,Project-1,2.56,USD,Synthetic
+2026-09-08,ec2-002,EC2,ca-central-1,E-commerce,Project-2,34.62,USD,Synthetic
+2026-09-08,s3-002,S3,us-east-1,E-commerce,Project-2,7.9,USD,Synthetic
+2026-09-08,rds-002,RDS,ca-central-1,E-commerce,Project-2,13.49,USD,Synthetic
+2026-09-08,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.75,USD,Synthetic
+2026-09-08,ebs-002,EBS,us-east-1,E-commerce,Project-2,13.31,USD,Synthetic
+2026-09-08,ec2-003,EC2,us-west-2,Analytics,Project-3,10.96,USD,Synthetic
+2026-09-08,s3-003,S3,ca-central-1,Analytics,Project-3,4.54,USD,Synthetic
+2026-09-08,rds-003,RDS,ca-central-1,Analytics,Project-3,10.48,USD,Synthetic
+2026-09-08,lambda-003,Lambda,ca-central-1,Analytics,Project-3,2.34,USD,Synthetic
+2026-09-08,ebs-003,EBS,ca-central-1,Analytics,Project-3,5.25,USD,Synthetic
+2026-09-08,ec2-004,EC2,ca-central-1,Customer Services,Project-4,5.57,USD,Synthetic
+2026-09-08,s3-004,S3,us-west-2,Customer Services,Project-4,1.83,USD,Synthetic
+2026-09-08,rds-004,RDS,us-east-1,Customer Services,Project-4,3.77,USD,Synthetic
+2026-09-08,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.69,USD,Synthetic
+2026-09-08,ebs-004,EBS,us-west-2,Customer Services,Project-4,3.16,USD,Synthetic
+2026-09-08,ec2-005,EC2,us-west-2,IT Operations,Project-5,4.77,USD,Synthetic
+2026-09-08,s3-005,S3,us-west-2,IT Operations,Project-5,2.46,USD,Synthetic
+2026-09-08,rds-005,RDS,us-east-1,IT Operations,Project-5,4.65,USD,Synthetic
+2026-09-08,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.86,USD,Synthetic
+2026-09-08,ebs-005,EBS,ca-central-1,IT Operations,Project-5,1.92,USD,Synthetic
+2026-09-09,ec2-001,EC2,us-east-1,Development,Project-1,11.36,USD,Synthetic
+2026-09-09,s3-001,S3,ca-central-1,Development,Project-1,4.04,USD,Synthetic
+2026-09-09,rds-001,RDS,us-west-2,Development,Project-1,6.83,USD,Synthetic
+2026-09-09,lambda-001,Lambda,us-west-2,Development,Project-1,0.86,USD,Synthetic
+2026-09-09,ebs-001,EBS,us-west-2,Development,Project-1,2.56,USD,Synthetic
+2026-09-09,ec2-002,EC2,ca-central-1,E-commerce,Project-2,36.55,USD,Synthetic
+2026-09-09,s3-002,S3,us-east-1,E-commerce,Project-2,9.73,USD,Synthetic
+2026-09-09,rds-002,RDS,ca-central-1,E-commerce,Project-2,15.01,USD,Synthetic
+2026-09-09,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.47,USD,Synthetic
+2026-09-09,ebs-002,EBS,us-east-1,E-commerce,Project-2,11.72,USD,Synthetic
+2026-09-09,ec2-003,EC2,us-west-2,Analytics,Project-3,18.56,USD,Synthetic
+2026-09-09,s3-003,S3,ca-central-1,Analytics,Project-3,4.45,USD,Synthetic
+2026-09-09,rds-003,RDS,ca-central-1,Analytics,Project-3,11.41,USD,Synthetic
+2026-09-09,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.16,USD,Synthetic
+2026-09-09,ebs-003,EBS,ca-central-1,Analytics,Project-3,5.46,USD,Synthetic
+2026-09-09,ec2-004,EC2,ca-central-1,Customer Services,Project-4,8.18,USD,Synthetic
+2026-09-09,s3-004,S3,us-west-2,Customer Services,Project-4,2.01,USD,Synthetic
+2026-09-09,rds-004,RDS,us-east-1,Customer Services,Project-4,3.47,USD,Synthetic
+2026-09-09,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.88,USD,Synthetic
+2026-09-09,ebs-004,EBS,us-west-2,Customer Services,Project-4,3.73,USD,Synthetic
+2026-09-09,ec2-005,EC2,us-west-2,IT Operations,Project-5,6.98,USD,Synthetic
+2026-09-09,s3-005,S3,us-west-2,IT Operations,Project-5,3.21,USD,Synthetic
+2026-09-09,rds-005,RDS,us-east-1,IT Operations,Project-5,4.97,USD,Synthetic
+2026-09-09,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.8,USD,Synthetic
+2026-09-09,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.95,USD,Synthetic
+2026-09-10,ec2-001,EC2,us-east-1,Development,Project-1,6.12,USD,Synthetic
+2026-09-10,s3-001,S3,ca-central-1,Development,Project-1,2.52,USD,Synthetic
+2026-09-10,rds-001,RDS,us-west-2,Development,Project-1,7.21,USD,Synthetic
+2026-09-10,lambda-001,Lambda,us-west-2,Development,Project-1,1.41,USD,Synthetic
+2026-09-10,ebs-001,EBS,us-west-2,Development,Project-1,2.83,USD,Synthetic
+2026-09-10,ec2-002,EC2,ca-central-1,E-commerce,Project-2,28.62,USD,Synthetic
+2026-09-10,s3-002,S3,us-east-1,E-commerce,Project-2,11.3,USD,Synthetic
+2026-09-10,rds-002,RDS,ca-central-1,E-commerce,Project-2,22.1,USD,Synthetic
+2026-09-10,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.76,USD,Synthetic
+2026-09-10,ebs-002,EBS,us-east-1,E-commerce,Project-2,9.84,USD,Synthetic
+2026-09-10,ec2-003,EC2,us-west-2,Analytics,Project-3,12.74,USD,Synthetic
+2026-09-10,s3-003,S3,ca-central-1,Analytics,Project-3,4.97,USD,Synthetic
+2026-09-10,rds-003,RDS,ca-central-1,Analytics,Project-3,9.7,USD,Synthetic
+2026-09-10,lambda-003,Lambda,ca-central-1,Analytics,Project-3,2.21,USD,Synthetic
+2026-09-10,ebs-003,EBS,ca-central-1,Analytics,Project-3,5.08,USD,Synthetic
+2026-09-10,ec2-004,EC2,ca-central-1,Customer Services,Project-4,6.12,USD,Synthetic
+2026-09-10,s3-004,S3,us-west-2,Customer Services,Project-4,2.27,USD,Synthetic
+2026-09-10,rds-004,RDS,us-east-1,Customer Services,Project-4,5.49,USD,Synthetic
+2026-09-10,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.14,USD,Synthetic
+2026-09-10,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.01,USD,Synthetic
+2026-09-10,ec2-005,EC2,us-west-2,IT Operations,Project-5,4.51,USD,Synthetic
+2026-09-10,s3-005,S3,us-west-2,IT Operations,Project-5,2.62,USD,Synthetic
+2026-09-10,rds-005,RDS,us-east-1,IT Operations,Project-5,3.05,USD,Synthetic
+2026-09-10,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,1.01,USD,Synthetic
+2026-09-10,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.12,USD,Synthetic
+2026-09-11,ec2-001,EC2,us-east-1,Development,Project-1,6.96,USD,Synthetic
+2026-09-11,s3-001,S3,ca-central-1,Development,Project-1,4.55,USD,Synthetic
+2026-09-11,rds-001,RDS,us-west-2,Development,Project-1,4.44,USD,Synthetic
+2026-09-11,lambda-001,Lambda,us-west-2,Development,Project-1,0.99,USD,Synthetic
+2026-09-11,ebs-001,EBS,us-west-2,Development,Project-1,2.63,USD,Synthetic
+2026-09-11,ec2-002,EC2,ca-central-1,E-commerce,Project-2,20.31,USD,Synthetic
+2026-09-11,s3-002,S3,us-east-1,E-commerce,Project-2,6.91,USD,Synthetic
+2026-09-11,rds-002,RDS,ca-central-1,E-commerce,Project-2,11.94,USD,Synthetic
+2026-09-11,lambda-002,Lambda,us-east-1,E-commerce,Project-2,2.69,USD,Synthetic
+2026-09-11,ebs-002,EBS,us-east-1,E-commerce,Project-2,7.15,USD,Synthetic
+2026-09-11,ec2-003,EC2,us-west-2,Analytics,Project-3,14.91,USD,Synthetic
+2026-09-11,s3-003,S3,ca-central-1,Analytics,Project-3,5.93,USD,Synthetic
+2026-09-11,rds-003,RDS,ca-central-1,Analytics,Project-3,8.09,USD,Synthetic
+2026-09-11,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.52,USD,Synthetic
+2026-09-11,ebs-003,EBS,ca-central-1,Analytics,Project-3,5.27,USD,Synthetic
+2026-09-11,ec2-004,EC2,ca-central-1,Customer Services,Project-4,9.47,USD,Synthetic
+2026-09-11,s3-004,S3,us-west-2,Customer Services,Project-4,3.5,USD,Synthetic
+2026-09-11,rds-004,RDS,us-east-1,Customer Services,Project-4,3.14,USD,Synthetic
+2026-09-11,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.72,USD,Synthetic
+2026-09-11,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.27,USD,Synthetic
+2026-09-11,ec2-005,EC2,us-west-2,IT Operations,Project-5,5.36,USD,Synthetic
+2026-09-11,s3-005,S3,us-west-2,IT Operations,Project-5,2.57,USD,Synthetic
+2026-09-11,rds-005,RDS,us-east-1,IT Operations,Project-5,3.84,USD,Synthetic
+2026-09-11,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.55,USD,Synthetic
+2026-09-11,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.23,USD,Synthetic
+2026-09-12,ec2-001,EC2,us-east-1,Development,Project-1,9.49,USD,Synthetic
+2026-09-12,s3-001,S3,ca-central-1,Development,Project-1,2.5,USD,Synthetic
+2026-09-12,rds-001,RDS,us-west-2,Development,Project-1,7.22,USD,Synthetic
+2026-09-12,lambda-001,Lambda,us-west-2,Development,Project-1,0.79,USD,Synthetic
+2026-09-12,ebs-001,EBS,us-west-2,Development,Project-1,4.56,USD,Synthetic
+2026-09-12,ec2-002,EC2,ca-central-1,E-commerce,Project-2,19.98,USD,Synthetic
+2026-09-12,s3-002,S3,us-east-1,E-commerce,Project-2,13.08,USD,Synthetic
+2026-09-12,rds-002,RDS,ca-central-1,E-commerce,Project-2,22.53,USD,Synthetic
+2026-09-12,lambda-002,Lambda,us-east-1,E-commerce,Project-2,4.7,USD,Synthetic
+2026-09-12,ebs-002,EBS,us-east-1,E-commerce,Project-2,12.77,USD,Synthetic
+2026-09-12,ec2-003,EC2,us-west-2,Analytics,Project-3,16.79,USD,Synthetic
+2026-09-12,s3-003,S3,ca-central-1,Analytics,Project-3,5.78,USD,Synthetic
+2026-09-12,rds-003,RDS,ca-central-1,Analytics,Project-3,10.49,USD,Synthetic
+2026-09-12,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.29,USD,Synthetic
+2026-09-12,ebs-003,EBS,ca-central-1,Analytics,Project-3,5.39,USD,Synthetic
+2026-09-12,ec2-004,EC2,ca-central-1,Customer Services,Project-4,7.54,USD,Synthetic
+2026-09-12,s3-004,S3,us-west-2,Customer Services,Project-4,3.52,USD,Synthetic
+2026-09-12,rds-004,RDS,us-east-1,Customer Services,Project-4,4.54,USD,Synthetic
+2026-09-12,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.86,USD,Synthetic
+2026-09-12,ebs-004,EBS,us-west-2,Customer Services,Project-4,3.08,USD,Synthetic
+2026-09-12,ec2-005,EC2,us-west-2,IT Operations,Project-5,5.44,USD,Synthetic
+2026-09-12,s3-005,S3,us-west-2,IT Operations,Project-5,1.82,USD,Synthetic
+2026-09-12,rds-005,RDS,us-east-1,IT Operations,Project-5,4.02,USD,Synthetic
+2026-09-12,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.77,USD,Synthetic
+2026-09-12,ebs-005,EBS,ca-central-1,IT Operations,Project-5,1.98,USD,Synthetic
+2026-09-13,ec2-001,EC2,us-east-1,Development,Project-1,8.45,USD,Synthetic
+2026-09-13,s3-001,S3,ca-central-1,Development,Project-1,3.17,USD,Synthetic
+2026-09-13,rds-001,RDS,us-west-2,Development,Project-1,5.11,USD,Synthetic
+2026-09-13,lambda-001,Lambda,us-west-2,Development,Project-1,1.07,USD,Synthetic
+2026-09-13,ebs-001,EBS,us-west-2,Development,Project-1,3.96,USD,Synthetic
+2026-09-13,ec2-002,EC2,ca-central-1,E-commerce,Project-2,23.94,USD,Synthetic
+2026-09-13,s3-002,S3,us-east-1,E-commerce,Project-2,13.87,USD,Synthetic
+2026-09-13,rds-002,RDS,ca-central-1,E-commerce,Project-2,22.7,USD,Synthetic
+2026-09-13,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.45,USD,Synthetic
+2026-09-13,ebs-002,EBS,us-east-1,E-commerce,Project-2,9.21,USD,Synthetic
+2026-09-13,ec2-003,EC2,us-west-2,Analytics,Project-3,14.35,USD,Synthetic
+2026-09-13,s3-003,S3,ca-central-1,Analytics,Project-3,6.56,USD,Synthetic
+2026-09-13,rds-003,RDS,ca-central-1,Analytics,Project-3,9.7,USD,Synthetic
+2026-09-13,lambda-003,Lambda,ca-central-1,Analytics,Project-3,2.13,USD,Synthetic
+2026-09-13,ebs-003,EBS,ca-central-1,Analytics,Project-3,5.37,USD,Synthetic
+2026-09-13,ec2-004,EC2,ca-central-1,Customer Services,Project-4,8.18,USD,Synthetic
+2026-09-13,s3-004,S3,us-west-2,Customer Services,Project-4,2.38,USD,Synthetic
+2026-09-13,rds-004,RDS,us-east-1,Customer Services,Project-4,5.45,USD,Synthetic
+2026-09-13,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.73,USD,Synthetic
+2026-09-13,ebs-004,EBS,us-west-2,Customer Services,Project-4,3.19,USD,Synthetic
+2026-09-13,ec2-005,EC2,us-west-2,IT Operations,Project-5,8.22,USD,Synthetic
+2026-09-13,s3-005,S3,us-west-2,IT Operations,Project-5,1.81,USD,Synthetic
+2026-09-13,rds-005,RDS,us-east-1,IT Operations,Project-5,4.42,USD,Synthetic
+2026-09-13,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.58,USD,Synthetic
+2026-09-13,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.85,USD,Synthetic
+2026-09-14,ec2-001,EC2,us-east-1,Development,Project-1,6.56,USD,Synthetic
+2026-09-14,s3-001,S3,ca-central-1,Development,Project-1,4.59,USD,Synthetic
+2026-09-14,rds-001,RDS,us-west-2,Development,Project-1,4.32,USD,Synthetic
+2026-09-14,lambda-001,Lambda,us-west-2,Development,Project-1,1.55,USD,Synthetic
+2026-09-14,ebs-001,EBS,us-west-2,Development,Project-1,4.25,USD,Synthetic
+2026-09-14,ec2-002,EC2,ca-central-1,E-commerce,Project-2,29.87,USD,Synthetic
+2026-09-14,s3-002,S3,us-east-1,E-commerce,Project-2,12.62,USD,Synthetic
+2026-09-14,rds-002,RDS,ca-central-1,E-commerce,Project-2,21.19,USD,Synthetic
+2026-09-14,lambda-002,Lambda,us-east-1,E-commerce,Project-2,4.62,USD,Synthetic
+2026-09-14,ebs-002,EBS,us-east-1,E-commerce,Project-2,8.65,USD,Synthetic
+2026-09-14,ec2-003,EC2,us-west-2,Analytics,Project-3,14.9,USD,Synthetic
+2026-09-14,s3-003,S3,ca-central-1,Analytics,Project-3,3.73,USD,Synthetic
+2026-09-14,rds-003,RDS,ca-central-1,Analytics,Project-3,9.48,USD,Synthetic
+2026-09-14,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.34,USD,Synthetic
+2026-09-14,ebs-003,EBS,ca-central-1,Analytics,Project-3,5.49,USD,Synthetic
+2026-09-14,ec2-004,EC2,ca-central-1,Customer Services,Project-4,7.85,USD,Synthetic
+2026-09-14,s3-004,S3,us-west-2,Customer Services,Project-4,2.73,USD,Synthetic
+2026-09-14,rds-004,RDS,us-east-1,Customer Services,Project-4,4.74,USD,Synthetic
+2026-09-14,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.11,USD,Synthetic
+2026-09-14,ebs-004,EBS,us-west-2,Customer Services,Project-4,3.4,USD,Synthetic
+2026-09-14,ec2-005,EC2,us-west-2,IT Operations,Project-5,6.5,USD,Synthetic
+2026-09-14,s3-005,S3,us-west-2,IT Operations,Project-5,2.62,USD,Synthetic
+2026-09-14,rds-005,RDS,us-east-1,IT Operations,Project-5,5.34,USD,Synthetic
+2026-09-14,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.59,USD,Synthetic
+2026-09-14,ebs-005,EBS,ca-central-1,IT Operations,Project-5,1.78,USD,Synthetic
+2026-09-15,ec2-001,EC2,us-east-1,Development,Project-1,6.58,USD,Synthetic
+2026-09-15,s3-001,S3,ca-central-1,Development,Project-1,3.89,USD,Synthetic
+2026-09-15,rds-001,RDS,us-west-2,Development,Project-1,5.49,USD,Synthetic
+2026-09-15,lambda-001,Lambda,us-west-2,Development,Project-1,1.4,USD,Synthetic
+2026-09-15,ebs-001,EBS,us-west-2,Development,Project-1,3.93,USD,Synthetic
+2026-09-15,ec2-002,EC2,ca-central-1,E-commerce,Project-2,24.67,USD,Synthetic
+2026-09-15,s3-002,S3,us-east-1,E-commerce,Project-2,13.49,USD,Synthetic
+2026-09-15,rds-002,RDS,ca-central-1,E-commerce,Project-2,20.78,USD,Synthetic
+2026-09-15,lambda-002,Lambda,us-east-1,E-commerce,Project-2,2.93,USD,Synthetic
+2026-09-15,ebs-002,EBS,us-east-1,E-commerce,Project-2,9.48,USD,Synthetic
+2026-09-15,ec2-003,EC2,us-west-2,Analytics,Project-3,12.14,USD,Synthetic
+2026-09-15,s3-003,S3,ca-central-1,Analytics,Project-3,3.97,USD,Synthetic
+2026-09-15,rds-003,RDS,ca-central-1,Analytics,Project-3,6.55,USD,Synthetic
+2026-09-15,lambda-003,Lambda,ca-central-1,Analytics,Project-3,2.3,USD,Synthetic
+2026-09-15,ebs-003,EBS,ca-central-1,Analytics,Project-3,5.02,USD,Synthetic
+2026-09-15,ec2-004,EC2,ca-central-1,Customer Services,Project-4,6.84,USD,Synthetic
+2026-09-15,s3-004,S3,us-west-2,Customer Services,Project-4,3.26,USD,Synthetic
+2026-09-15,rds-004,RDS,us-east-1,Customer Services,Project-4,4.84,USD,Synthetic
+2026-09-15,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.22,USD,Synthetic
+2026-09-15,ebs-004,EBS,us-west-2,Customer Services,Project-4,3.36,USD,Synthetic
+2026-09-15,ec2-005,EC2,us-west-2,IT Operations,Project-5,6.44,USD,Synthetic
+2026-09-15,s3-005,S3,us-west-2,IT Operations,Project-5,2.23,USD,Synthetic
+2026-09-15,rds-005,RDS,us-east-1,IT Operations,Project-5,5.5,USD,Synthetic
+2026-09-15,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.94,USD,Synthetic
+2026-09-15,ebs-005,EBS,ca-central-1,IT Operations,Project-5,3.24,USD,Synthetic
+2026-09-16,ec2-001,EC2,us-east-1,Development,Project-1,6.79,USD,Synthetic
+2026-09-16,s3-001,S3,ca-central-1,Development,Project-1,4.38,USD,Synthetic
+2026-09-16,rds-001,RDS,us-west-2,Development,Project-1,6.4,USD,Synthetic
+2026-09-16,lambda-001,Lambda,us-west-2,Development,Project-1,0.85,USD,Synthetic
+2026-09-16,ebs-001,EBS,us-west-2,Development,Project-1,3.72,USD,Synthetic
+2026-09-16,ec2-002,EC2,ca-central-1,E-commerce,Project-2,31.72,USD,Synthetic
+2026-09-16,s3-002,S3,us-east-1,E-commerce,Project-2,6.84,USD,Synthetic
+2026-09-16,rds-002,RDS,ca-central-1,E-commerce,Project-2,16.93,USD,Synthetic
+2026-09-16,lambda-002,Lambda,us-east-1,E-commerce,Project-2,4.31,USD,Synthetic
+2026-09-16,ebs-002,EBS,us-east-1,E-commerce,Project-2,8.97,USD,Synthetic
+2026-09-16,ec2-003,EC2,us-west-2,Analytics,Project-3,13.59,USD,Synthetic
+2026-09-16,s3-003,S3,ca-central-1,Analytics,Project-3,5.03,USD,Synthetic
+2026-09-16,rds-003,RDS,ca-central-1,Analytics,Project-3,7.51,USD,Synthetic
+2026-09-16,lambda-003,Lambda,ca-central-1,Analytics,Project-3,2.27,USD,Synthetic
+2026-09-16,ebs-003,EBS,ca-central-1,Analytics,Project-3,6.3,USD,Synthetic
+2026-09-16,ec2-004,EC2,ca-central-1,Customer Services,Project-4,5.39,USD,Synthetic
+2026-09-16,s3-004,S3,us-west-2,Customer Services,Project-4,3.79,USD,Synthetic
+2026-09-16,rds-004,RDS,us-east-1,Customer Services,Project-4,5.93,USD,Synthetic
+2026-09-16,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.79,USD,Synthetic
+2026-09-16,ebs-004,EBS,us-west-2,Customer Services,Project-4,3.47,USD,Synthetic
+2026-09-16,ec2-005,EC2,us-west-2,IT Operations,Project-5,4.7,USD,Synthetic
+2026-09-16,s3-005,S3,us-west-2,IT Operations,Project-5,3.32,USD,Synthetic
+2026-09-16,rds-005,RDS,us-east-1,IT Operations,Project-5,4.57,USD,Synthetic
+2026-09-16,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.9,USD,Synthetic
+2026-09-16,ebs-005,EBS,ca-central-1,IT Operations,Project-5,1.73,USD,Synthetic
+2026-09-17,ec2-001,EC2,us-east-1,Development,Project-1,11.98,USD,Synthetic
+2026-09-17,s3-001,S3,ca-central-1,Development,Project-1,2.32,USD,Synthetic
+2026-09-17,rds-001,RDS,us-west-2,Development,Project-1,4.75,USD,Synthetic
+2026-09-17,lambda-001,Lambda,us-west-2,Development,Project-1,0.87,USD,Synthetic
+2026-09-17,ebs-001,EBS,us-west-2,Development,Project-1,4.19,USD,Synthetic
+2026-09-17,ec2-002,EC2,ca-central-1,E-commerce,Project-2,21.96,USD,Synthetic
+2026-09-17,s3-002,S3,us-east-1,E-commerce,Project-2,13.58,USD,Synthetic
+2026-09-17,rds-002,RDS,ca-central-1,E-commerce,Project-2,19.45,USD,Synthetic
+2026-09-17,lambda-002,Lambda,us-east-1,E-commerce,Project-2,2.34,USD,Synthetic
+2026-09-17,ebs-002,EBS,us-east-1,E-commerce,Project-2,6.79,USD,Synthetic
+2026-09-17,ec2-003,EC2,us-west-2,Analytics,Project-3,9.52,USD,Synthetic
+2026-09-17,s3-003,S3,ca-central-1,Analytics,Project-3,5.65,USD,Synthetic
+2026-09-17,rds-003,RDS,ca-central-1,Analytics,Project-3,10.63,USD,Synthetic
+2026-09-17,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.42,USD,Synthetic
+2026-09-17,ebs-003,EBS,ca-central-1,Analytics,Project-3,6.56,USD,Synthetic
+2026-09-17,ec2-004,EC2,ca-central-1,Customer Services,Project-4,5.11,USD,Synthetic
+2026-09-17,s3-004,S3,us-west-2,Customer Services,Project-4,3.4,USD,Synthetic
+2026-09-17,rds-004,RDS,us-east-1,Customer Services,Project-4,6.09,USD,Synthetic
+2026-09-17,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.11,USD,Synthetic
+2026-09-17,ebs-004,EBS,us-west-2,Customer Services,Project-4,3.2,USD,Synthetic
+2026-09-17,ec2-005,EC2,us-west-2,IT Operations,Project-5,8.11,USD,Synthetic
+2026-09-17,s3-005,S3,us-west-2,IT Operations,Project-5,1.65,USD,Synthetic
+2026-09-17,rds-005,RDS,us-east-1,IT Operations,Project-5,3.21,USD,Synthetic
+2026-09-17,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.6,USD,Synthetic
+2026-09-17,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.46,USD,Synthetic
+2026-09-18,ec2-001,EC2,us-east-1,Development,Project-1,10.97,USD,Synthetic
+2026-09-18,s3-001,S3,ca-central-1,Development,Project-1,3.83,USD,Synthetic
+2026-09-18,rds-001,RDS,us-west-2,Development,Project-1,7.3,USD,Synthetic
+2026-09-18,lambda-001,Lambda,us-west-2,Development,Project-1,0.88,USD,Synthetic
+2026-09-18,ebs-001,EBS,us-west-2,Development,Project-1,4.09,USD,Synthetic
+2026-09-18,ec2-002,EC2,ca-central-1,E-commerce,Project-2,21.86,USD,Synthetic
+2026-09-18,s3-002,S3,us-east-1,E-commerce,Project-2,8.78,USD,Synthetic
+2026-09-18,rds-002,RDS,ca-central-1,E-commerce,Project-2,20.12,USD,Synthetic
+2026-09-18,lambda-002,Lambda,us-east-1,E-commerce,Project-2,4.7,USD,Synthetic
+2026-09-18,ebs-002,EBS,us-east-1,E-commerce,Project-2,11.34,USD,Synthetic
+2026-09-18,ec2-003,EC2,us-west-2,Analytics,Project-3,9.55,USD,Synthetic
+2026-09-18,s3-003,S3,ca-central-1,Analytics,Project-3,5.69,USD,Synthetic
+2026-09-18,rds-003,RDS,ca-central-1,Analytics,Project-3,5.89,USD,Synthetic
+2026-09-18,lambda-003,Lambda,ca-central-1,Analytics,Project-3,2.23,USD,Synthetic
+2026-09-18,ebs-003,EBS,ca-central-1,Analytics,Project-3,6.04,USD,Synthetic
+2026-09-18,ec2-004,EC2,ca-central-1,Customer Services,Project-4,5.72,USD,Synthetic
+2026-09-18,s3-004,S3,us-west-2,Customer Services,Project-4,1.98,USD,Synthetic
+2026-09-18,rds-004,RDS,us-east-1,Customer Services,Project-4,3.61,USD,Synthetic
+2026-09-18,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.25,USD,Synthetic
+2026-09-18,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.72,USD,Synthetic
+2026-09-18,ec2-005,EC2,us-west-2,IT Operations,Project-5,7.86,USD,Synthetic
+2026-09-18,s3-005,S3,us-west-2,IT Operations,Project-5,2.69,USD,Synthetic
+2026-09-18,rds-005,RDS,us-east-1,IT Operations,Project-5,4.29,USD,Synthetic
+2026-09-18,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.61,USD,Synthetic
+2026-09-18,ebs-005,EBS,ca-central-1,IT Operations,Project-5,3.23,USD,Synthetic
+2026-09-19,ec2-001,EC2,us-east-1,Development,Project-1,8.01,USD,Synthetic
+2026-09-19,s3-001,S3,ca-central-1,Development,Project-1,3.7,USD,Synthetic
+2026-09-19,rds-001,RDS,us-west-2,Development,Project-1,6.67,USD,Synthetic
+2026-09-19,lambda-001,Lambda,us-west-2,Development,Project-1,1.29,USD,Synthetic
+2026-09-19,ebs-001,EBS,us-west-2,Development,Project-1,4.6,USD,Synthetic
+2026-09-19,ec2-002,EC2,ca-central-1,E-commerce,Project-2,20.97,USD,Synthetic
+2026-09-19,s3-002,S3,us-east-1,E-commerce,Project-2,10.56,USD,Synthetic
+2026-09-19,rds-002,RDS,ca-central-1,E-commerce,Project-2,16.3,USD,Synthetic
+2026-09-19,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.44,USD,Synthetic
+2026-09-19,ebs-002,EBS,us-east-1,E-commerce,Project-2,7.64,USD,Synthetic
+2026-09-19,ec2-003,EC2,us-west-2,Analytics,Project-3,10.34,USD,Synthetic
+2026-09-19,s3-003,S3,ca-central-1,Analytics,Project-3,4.42,USD,Synthetic
+2026-09-19,rds-003,RDS,ca-central-1,Analytics,Project-3,7.53,USD,Synthetic
+2026-09-19,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.66,USD,Synthetic
+2026-09-19,ebs-003,EBS,ca-central-1,Analytics,Project-3,5.67,USD,Synthetic
+2026-09-19,ec2-004,EC2,ca-central-1,Customer Services,Project-4,8.18,USD,Synthetic
+2026-09-19,s3-004,S3,us-west-2,Customer Services,Project-4,2.62,USD,Synthetic
+2026-09-19,rds-004,RDS,us-east-1,Customer Services,Project-4,4.36,USD,Synthetic
+2026-09-19,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.75,USD,Synthetic
+2026-09-19,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.98,USD,Synthetic
+2026-09-19,ec2-005,EC2,us-west-2,IT Operations,Project-5,5.68,USD,Synthetic
+2026-09-19,s3-005,S3,us-west-2,IT Operations,Project-5,1.64,USD,Synthetic
+2026-09-19,rds-005,RDS,us-east-1,IT Operations,Project-5,3.85,USD,Synthetic
+2026-09-19,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.8,USD,Synthetic
+2026-09-19,ebs-005,EBS,ca-central-1,IT Operations,Project-5,1.97,USD,Synthetic
+2026-09-20,ec2-001,EC2,us-east-1,Development,Project-1,9.82,USD,Synthetic
+2026-09-20,s3-001,S3,ca-central-1,Development,Project-1,3.66,USD,Synthetic
+2026-09-20,rds-001,RDS,us-west-2,Development,Project-1,6.68,USD,Synthetic
+2026-09-20,lambda-001,Lambda,us-west-2,Development,Project-1,1.29,USD,Synthetic
+2026-09-20,ebs-001,EBS,us-west-2,Development,Project-1,3.88,USD,Synthetic
+2026-09-20,ec2-002,EC2,ca-central-1,E-commerce,Project-2,24.32,USD,Synthetic
+2026-09-20,s3-002,S3,us-east-1,E-commerce,Project-2,12.66,USD,Synthetic
+2026-09-20,rds-002,RDS,ca-central-1,E-commerce,Project-2,18.11,USD,Synthetic
+2026-09-20,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.33,USD,Synthetic
+2026-09-20,ebs-002,EBS,us-east-1,E-commerce,Project-2,11.45,USD,Synthetic
+2026-09-20,ec2-003,EC2,us-west-2,Analytics,Project-3,12.61,USD,Synthetic
+2026-09-20,s3-003,S3,ca-central-1,Analytics,Project-3,5.3,USD,Synthetic
+2026-09-20,rds-003,RDS,ca-central-1,Analytics,Project-3,10.23,USD,Synthetic
+2026-09-20,lambda-003,Lambda,ca-central-1,Analytics,Project-3,2.23,USD,Synthetic
+2026-09-20,ebs-003,EBS,ca-central-1,Analytics,Project-3,6.83,USD,Synthetic
+2026-09-20,ec2-004,EC2,ca-central-1,Customer Services,Project-4,7.49,USD,Synthetic
+2026-09-20,s3-004,S3,us-west-2,Customer Services,Project-4,2.84,USD,Synthetic
+2026-09-20,rds-004,RDS,us-east-1,Customer Services,Project-4,5.67,USD,Synthetic
+2026-09-20,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.81,USD,Synthetic
+2026-09-20,ebs-004,EBS,us-west-2,Customer Services,Project-4,3.47,USD,Synthetic
+2026-09-20,ec2-005,EC2,us-west-2,IT Operations,Project-5,6.51,USD,Synthetic
+2026-09-20,s3-005,S3,us-west-2,IT Operations,Project-5,1.78,USD,Synthetic
+2026-09-20,rds-005,RDS,us-east-1,IT Operations,Project-5,2.84,USD,Synthetic
+2026-09-20,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,1.02,USD,Synthetic
+2026-09-20,ebs-005,EBS,ca-central-1,IT Operations,Project-5,1.67,USD,Synthetic
+2026-09-21,ec2-001,EC2,us-east-1,Development,Project-1,7.87,USD,Synthetic
+2026-09-21,s3-001,S3,ca-central-1,Development,Project-1,3.09,USD,Synthetic
+2026-09-21,rds-001,RDS,us-west-2,Development,Project-1,4.47,USD,Synthetic
+2026-09-21,lambda-001,Lambda,us-west-2,Development,Project-1,1.01,USD,Synthetic
+2026-09-21,ebs-001,EBS,us-west-2,Development,Project-1,4.11,USD,Synthetic
+2026-09-21,ec2-002,EC2,ca-central-1,E-commerce,Project-2,18.29,USD,Synthetic
+2026-09-21,s3-002,S3,us-east-1,E-commerce,Project-2,12.95,USD,Synthetic
+2026-09-21,rds-002,RDS,ca-central-1,E-commerce,Project-2,21.96,USD,Synthetic
+2026-09-21,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.18,USD,Synthetic
+2026-09-21,ebs-002,EBS,us-east-1,E-commerce,Project-2,7.9,USD,Synthetic
+2026-09-21,ec2-003,EC2,us-west-2,Analytics,Project-3,15.01,USD,Synthetic
+2026-09-21,s3-003,S3,ca-central-1,Analytics,Project-3,3.82,USD,Synthetic
+2026-09-21,rds-003,RDS,ca-central-1,Analytics,Project-3,7.91,USD,Synthetic
+2026-09-21,lambda-003,Lambda,ca-central-1,Analytics,Project-3,2.32,USD,Synthetic
+2026-09-21,ebs-003,EBS,ca-central-1,Analytics,Project-3,7.11,USD,Synthetic
+2026-09-21,ec2-004,EC2,ca-central-1,Customer Services,Project-4,8.92,USD,Synthetic
+2026-09-21,s3-004,S3,us-west-2,Customer Services,Project-4,2.42,USD,Synthetic
+2026-09-21,rds-004,RDS,us-east-1,Customer Services,Project-4,5.29,USD,Synthetic
+2026-09-21,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.07,USD,Synthetic
+2026-09-21,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.58,USD,Synthetic
+2026-09-21,ec2-005,EC2,us-west-2,IT Operations,Project-5,7.19,USD,Synthetic
+2026-09-21,s3-005,S3,us-west-2,IT Operations,Project-5,1.59,USD,Synthetic
+2026-09-21,rds-005,RDS,us-east-1,IT Operations,Project-5,3.23,USD,Synthetic
+2026-09-21,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.83,USD,Synthetic
+2026-09-21,ebs-005,EBS,ca-central-1,IT Operations,Project-5,1.86,USD,Synthetic
+2026-09-22,ec2-001,EC2,us-east-1,Development,Project-1,7.11,USD,Synthetic
+2026-09-22,s3-001,S3,ca-central-1,Development,Project-1,4.34,USD,Synthetic
+2026-09-22,rds-001,RDS,us-west-2,Development,Project-1,7.87,USD,Synthetic
+2026-09-22,lambda-001,Lambda,us-west-2,Development,Project-1,1.21,USD,Synthetic
+2026-09-22,ebs-001,EBS,us-west-2,Development,Project-1,4.35,USD,Synthetic
+2026-09-22,ec2-002,EC2,ca-central-1,E-commerce,Project-2,37.81,USD,Synthetic
+2026-09-22,s3-002,S3,us-east-1,E-commerce,Project-2,7.81,USD,Synthetic
+2026-09-22,rds-002,RDS,ca-central-1,E-commerce,Project-2,16.85,USD,Synthetic
+2026-09-22,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.23,USD,Synthetic
+2026-09-22,ebs-002,EBS,us-east-1,E-commerce,Project-2,7.35,USD,Synthetic
+2026-09-22,ec2-003,EC2,us-west-2,Analytics,Project-3,16.55,USD,Synthetic
+2026-09-22,s3-003,S3,ca-central-1,Analytics,Project-3,5.0,USD,Synthetic
+2026-09-22,rds-003,RDS,ca-central-1,Analytics,Project-3,8.56,USD,Synthetic
+2026-09-22,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.31,USD,Synthetic
+2026-09-22,ebs-003,EBS,ca-central-1,Analytics,Project-3,4.05,USD,Synthetic
+2026-09-22,ec2-004,EC2,ca-central-1,Customer Services,Project-4,9.64,USD,Synthetic
+2026-09-22,s3-004,S3,us-west-2,Customer Services,Project-4,1.89,USD,Synthetic
+2026-09-22,rds-004,RDS,us-east-1,Customer Services,Project-4,3.78,USD,Synthetic
+2026-09-22,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.79,USD,Synthetic
+2026-09-22,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.78,USD,Synthetic
+2026-09-22,ec2-005,EC2,us-west-2,IT Operations,Project-5,6.94,USD,Synthetic
+2026-09-22,s3-005,S3,us-west-2,IT Operations,Project-5,2.44,USD,Synthetic
+2026-09-22,rds-005,RDS,us-east-1,IT Operations,Project-5,2.87,USD,Synthetic
+2026-09-22,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.67,USD,Synthetic
+2026-09-22,ebs-005,EBS,ca-central-1,IT Operations,Project-5,3.05,USD,Synthetic
+2026-09-23,ec2-001,EC2,us-east-1,Development,Project-1,10.25,USD,Synthetic
+2026-09-23,s3-001,S3,ca-central-1,Development,Project-1,3.87,USD,Synthetic
+2026-09-23,rds-001,RDS,us-west-2,Development,Project-1,6.54,USD,Synthetic
+2026-09-23,lambda-001,Lambda,us-west-2,Development,Project-1,1.39,USD,Synthetic
+2026-09-23,ebs-001,EBS,us-west-2,Development,Project-1,2.4,USD,Synthetic
+2026-09-23,ec2-002,EC2,ca-central-1,E-commerce,Project-2,25.33,USD,Synthetic
+2026-09-23,s3-002,S3,us-east-1,E-commerce,Project-2,10.8,USD,Synthetic
+2026-09-23,rds-002,RDS,ca-central-1,E-commerce,Project-2,15.48,USD,Synthetic
+2026-09-23,lambda-002,Lambda,us-east-1,E-commerce,Project-2,4.36,USD,Synthetic
+2026-09-23,ebs-002,EBS,us-east-1,E-commerce,Project-2,10.37,USD,Synthetic
+2026-09-23,ec2-003,EC2,us-west-2,Analytics,Project-3,16.69,USD,Synthetic
+2026-09-23,s3-003,S3,ca-central-1,Analytics,Project-3,6.57,USD,Synthetic
+2026-09-23,rds-003,RDS,ca-central-1,Analytics,Project-3,8.78,USD,Synthetic
+2026-09-23,lambda-003,Lambda,ca-central-1,Analytics,Project-3,2.26,USD,Synthetic
+2026-09-23,ebs-003,EBS,ca-central-1,Analytics,Project-3,5.58,USD,Synthetic
+2026-09-23,ec2-004,EC2,ca-central-1,Customer Services,Project-4,9.33,USD,Synthetic
+2026-09-23,s3-004,S3,us-west-2,Customer Services,Project-4,2.48,USD,Synthetic
+2026-09-23,rds-004,RDS,us-east-1,Customer Services,Project-4,4.66,USD,Synthetic
+2026-09-23,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.95,USD,Synthetic
+2026-09-23,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.01,USD,Synthetic
+2026-09-23,ec2-005,EC2,us-west-2,IT Operations,Project-5,6.06,USD,Synthetic
+2026-09-23,s3-005,S3,us-west-2,IT Operations,Project-5,3.18,USD,Synthetic
+2026-09-23,rds-005,RDS,us-east-1,IT Operations,Project-5,4.46,USD,Synthetic
+2026-09-23,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.63,USD,Synthetic
+2026-09-23,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.17,USD,Synthetic
+2026-09-24,ec2-001,EC2,us-east-1,Development,Project-1,7.28,USD,Synthetic
+2026-09-24,s3-001,S3,ca-central-1,Development,Project-1,2.31,USD,Synthetic
+2026-09-24,rds-001,RDS,us-west-2,Development,Project-1,7.61,USD,Synthetic
+2026-09-24,lambda-001,Lambda,us-west-2,Development,Project-1,1.12,USD,Synthetic
+2026-09-24,ebs-001,EBS,us-west-2,Development,Project-1,3.02,USD,Synthetic
+2026-09-24,ec2-002,EC2,ca-central-1,E-commerce,Project-2,29.97,USD,Synthetic
+2026-09-24,s3-002,S3,us-east-1,E-commerce,Project-2,6.8,USD,Synthetic
+2026-09-24,rds-002,RDS,ca-central-1,E-commerce,Project-2,14.73,USD,Synthetic
+2026-09-24,lambda-002,Lambda,us-east-1,E-commerce,Project-2,4.01,USD,Synthetic
+2026-09-24,ebs-002,EBS,us-east-1,E-commerce,Project-2,11.5,USD,Synthetic
+2026-09-24,ec2-003,EC2,us-west-2,Analytics,Project-3,18.82,USD,Synthetic
+2026-09-24,s3-003,S3,ca-central-1,Analytics,Project-3,5.7,USD,Synthetic
+2026-09-24,rds-003,RDS,ca-central-1,Analytics,Project-3,8.61,USD,Synthetic
+2026-09-24,lambda-003,Lambda,ca-central-1,Analytics,Project-3,2.08,USD,Synthetic
+2026-09-24,ebs-003,EBS,ca-central-1,Analytics,Project-3,6.76,USD,Synthetic
+2026-09-24,ec2-004,EC2,ca-central-1,Customer Services,Project-4,8.64,USD,Synthetic
+2026-09-24,s3-004,S3,us-west-2,Customer Services,Project-4,3.73,USD,Synthetic
+2026-09-24,rds-004,RDS,us-east-1,Customer Services,Project-4,5.61,USD,Synthetic
+2026-09-24,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.18,USD,Synthetic
+2026-09-24,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.03,USD,Synthetic
+2026-09-24,ec2-005,EC2,us-west-2,IT Operations,Project-5,7.62,USD,Synthetic
+2026-09-24,s3-005,S3,us-west-2,IT Operations,Project-5,2.35,USD,Synthetic
+2026-09-24,rds-005,RDS,us-east-1,IT Operations,Project-5,4.24,USD,Synthetic
+2026-09-24,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.91,USD,Synthetic
+2026-09-24,ebs-005,EBS,ca-central-1,IT Operations,Project-5,3.27,USD,Synthetic
+2026-09-25,ec2-001,EC2,us-east-1,Development,Project-1,12.56,USD,Synthetic
+2026-09-25,s3-001,S3,ca-central-1,Development,Project-1,2.97,USD,Synthetic
+2026-09-25,rds-001,RDS,us-west-2,Development,Project-1,6.81,USD,Synthetic
+2026-09-25,lambda-001,Lambda,us-west-2,Development,Project-1,1.37,USD,Synthetic
+2026-09-25,ebs-001,EBS,us-west-2,Development,Project-1,3.12,USD,Synthetic
+2026-09-25,ec2-002,EC2,ca-central-1,E-commerce,Project-2,20.48,USD,Synthetic
+2026-09-25,s3-002,S3,us-east-1,E-commerce,Project-2,7.06,USD,Synthetic
+2026-09-25,rds-002,RDS,ca-central-1,E-commerce,Project-2,20.97,USD,Synthetic
+2026-09-25,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.47,USD,Synthetic
+2026-09-25,ebs-002,EBS,us-east-1,E-commerce,Project-2,14.14,USD,Synthetic
+2026-09-25,ec2-003,EC2,us-west-2,Analytics,Project-3,13.65,USD,Synthetic
+2026-09-25,s3-003,S3,ca-central-1,Analytics,Project-3,7.04,USD,Synthetic
+2026-09-25,rds-003,RDS,ca-central-1,Analytics,Project-3,8.2,USD,Synthetic
+2026-09-25,lambda-003,Lambda,ca-central-1,Analytics,Project-3,2.12,USD,Synthetic
+2026-09-25,ebs-003,EBS,ca-central-1,Analytics,Project-3,3.69,USD,Synthetic
+2026-09-25,ec2-004,EC2,ca-central-1,Customer Services,Project-4,7.76,USD,Synthetic
+2026-09-25,s3-004,S3,us-west-2,Customer Services,Project-4,3.4,USD,Synthetic
+2026-09-25,rds-004,RDS,us-east-1,Customer Services,Project-4,6.08,USD,Synthetic
+2026-09-25,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.15,USD,Synthetic
+2026-09-25,ebs-004,EBS,us-west-2,Customer Services,Project-4,1.87,USD,Synthetic
+2026-09-25,ec2-005,EC2,us-west-2,IT Operations,Project-5,5.94,USD,Synthetic
+2026-09-25,s3-005,S3,us-west-2,IT Operations,Project-5,1.66,USD,Synthetic
+2026-09-25,rds-005,RDS,us-east-1,IT Operations,Project-5,2.94,USD,Synthetic
+2026-09-25,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.92,USD,Synthetic
+2026-09-25,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.82,USD,Synthetic
+2026-09-26,ec2-001,EC2,us-east-1,Development,Project-1,11.16,USD,Synthetic
+2026-09-26,s3-001,S3,ca-central-1,Development,Project-1,4.41,USD,Synthetic
+2026-09-26,rds-001,RDS,us-west-2,Development,Project-1,6.83,USD,Synthetic
+2026-09-26,lambda-001,Lambda,us-west-2,Development,Project-1,1.42,USD,Synthetic
+2026-09-26,ebs-001,EBS,us-west-2,Development,Project-1,2.37,USD,Synthetic
+2026-09-26,ec2-002,EC2,ca-central-1,E-commerce,Project-2,22.69,USD,Synthetic
+2026-09-26,s3-002,S3,us-east-1,E-commerce,Project-2,11.41,USD,Synthetic
+2026-09-26,rds-002,RDS,ca-central-1,E-commerce,Project-2,21.98,USD,Synthetic
+2026-09-26,lambda-002,Lambda,us-east-1,E-commerce,Project-2,2.26,USD,Synthetic
+2026-09-26,ebs-002,EBS,us-east-1,E-commerce,Project-2,10.61,USD,Synthetic
+2026-09-26,ec2-003,EC2,us-west-2,Analytics,Project-3,15.77,USD,Synthetic
+2026-09-26,s3-003,S3,ca-central-1,Analytics,Project-3,3.49,USD,Synthetic
+2026-09-26,rds-003,RDS,ca-central-1,Analytics,Project-3,8.13,USD,Synthetic
+2026-09-26,lambda-003,Lambda,ca-central-1,Analytics,Project-3,2.24,USD,Synthetic
+2026-09-26,ebs-003,EBS,ca-central-1,Analytics,Project-3,5.89,USD,Synthetic
+2026-09-26,ec2-004,EC2,ca-central-1,Customer Services,Project-4,6.07,USD,Synthetic
+2026-09-26,s3-004,S3,us-west-2,Customer Services,Project-4,3.51,USD,Synthetic
+2026-09-26,rds-004,RDS,us-east-1,Customer Services,Project-4,4.16,USD,Synthetic
+2026-09-26,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.17,USD,Synthetic
+2026-09-26,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.4,USD,Synthetic
+2026-09-26,ec2-005,EC2,us-west-2,IT Operations,Project-5,6.95,USD,Synthetic
+2026-09-26,s3-005,S3,us-west-2,IT Operations,Project-5,2.27,USD,Synthetic
+2026-09-26,rds-005,RDS,us-east-1,IT Operations,Project-5,3.43,USD,Synthetic
+2026-09-26,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,1.04,USD,Synthetic
+2026-09-26,ebs-005,EBS,ca-central-1,IT Operations,Project-5,1.9,USD,Synthetic
+2026-09-27,ec2-001,EC2,us-east-1,Development,Project-1,6.57,USD,Synthetic
+2026-09-27,s3-001,S3,ca-central-1,Development,Project-1,3.1,USD,Synthetic
+2026-09-27,rds-001,RDS,us-west-2,Development,Project-1,6.74,USD,Synthetic
+2026-09-27,lambda-001,Lambda,us-west-2,Development,Project-1,1.42,USD,Synthetic
+2026-09-27,ebs-001,EBS,us-west-2,Development,Project-1,4.75,USD,Synthetic
+2026-09-27,ec2-002,EC2,ca-central-1,E-commerce,Project-2,23.93,USD,Synthetic
+2026-09-27,s3-002,S3,us-east-1,E-commerce,Project-2,9.81,USD,Synthetic
+2026-09-27,rds-002,RDS,ca-central-1,E-commerce,Project-2,12.96,USD,Synthetic
+2026-09-27,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.69,USD,Synthetic
+2026-09-27,ebs-002,EBS,us-east-1,E-commerce,Project-2,14.23,USD,Synthetic
+2026-09-27,ec2-003,EC2,us-west-2,Analytics,Project-3,16.01,USD,Synthetic
+2026-09-27,s3-003,S3,ca-central-1,Analytics,Project-3,5.61,USD,Synthetic
+2026-09-27,rds-003,RDS,ca-central-1,Analytics,Project-3,8.08,USD,Synthetic
+2026-09-27,lambda-003,Lambda,ca-central-1,Analytics,Project-3,2.27,USD,Synthetic
+2026-09-27,ebs-003,EBS,ca-central-1,Analytics,Project-3,5.24,USD,Synthetic
+2026-09-27,ec2-004,EC2,ca-central-1,Customer Services,Project-4,5.52,USD,Synthetic
+2026-09-27,s3-004,S3,us-west-2,Customer Services,Project-4,2.53,USD,Synthetic
+2026-09-27,rds-004,RDS,us-east-1,Customer Services,Project-4,3.22,USD,Synthetic
+2026-09-27,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.73,USD,Synthetic
+2026-09-27,ebs-004,EBS,us-west-2,Customer Services,Project-4,1.84,USD,Synthetic
+2026-09-27,ec2-005,EC2,us-west-2,IT Operations,Project-5,6.32,USD,Synthetic
+2026-09-27,s3-005,S3,us-west-2,IT Operations,Project-5,2.69,USD,Synthetic
+2026-09-27,rds-005,RDS,us-east-1,IT Operations,Project-5,3.63,USD,Synthetic
+2026-09-27,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.77,USD,Synthetic
+2026-09-27,ebs-005,EBS,ca-central-1,IT Operations,Project-5,3.25,USD,Synthetic
+2026-09-28,ec2-001,EC2,us-east-1,Development,Project-1,11.01,USD,Synthetic
+2026-09-28,s3-001,S3,ca-central-1,Development,Project-1,3.6,USD,Synthetic
+2026-09-28,rds-001,RDS,us-west-2,Development,Project-1,4.94,USD,Synthetic
+2026-09-28,lambda-001,Lambda,us-west-2,Development,Project-1,1.5,USD,Synthetic
+2026-09-28,ebs-001,EBS,us-west-2,Development,Project-1,2.84,USD,Synthetic
+2026-09-28,ec2-002,EC2,ca-central-1,E-commerce,Project-2,24.51,USD,Synthetic
+2026-09-28,s3-002,S3,us-east-1,E-commerce,Project-2,13.57,USD,Synthetic
+2026-09-28,rds-002,RDS,ca-central-1,E-commerce,Project-2,17.87,USD,Synthetic
+2026-09-28,lambda-002,Lambda,us-east-1,E-commerce,Project-2,4.11,USD,Synthetic
+2026-09-28,ebs-002,EBS,us-east-1,E-commerce,Project-2,11.18,USD,Synthetic
+2026-09-28,ec2-003,EC2,us-west-2,Analytics,Project-3,15.53,USD,Synthetic
+2026-09-28,s3-003,S3,ca-central-1,Analytics,Project-3,4.5,USD,Synthetic
+2026-09-28,rds-003,RDS,ca-central-1,Analytics,Project-3,7.13,USD,Synthetic
+2026-09-28,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.53,USD,Synthetic
+2026-09-28,ebs-003,EBS,ca-central-1,Analytics,Project-3,3.96,USD,Synthetic
+2026-09-28,ec2-004,EC2,ca-central-1,Customer Services,Project-4,9.46,USD,Synthetic
+2026-09-28,s3-004,S3,us-west-2,Customer Services,Project-4,2.37,USD,Synthetic
+2026-09-28,rds-004,RDS,us-east-1,Customer Services,Project-4,4.87,USD,Synthetic
+2026-09-28,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.13,USD,Synthetic
+2026-09-28,ebs-004,EBS,us-west-2,Customer Services,Project-4,3.37,USD,Synthetic
+2026-09-28,ec2-005,EC2,us-west-2,IT Operations,Project-5,6.25,USD,Synthetic
+2026-09-28,s3-005,S3,us-west-2,IT Operations,Project-5,2.41,USD,Synthetic
+2026-09-28,rds-005,RDS,us-east-1,IT Operations,Project-5,5.53,USD,Synthetic
+2026-09-28,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.92,USD,Synthetic
+2026-09-28,ebs-005,EBS,ca-central-1,IT Operations,Project-5,3.0,USD,Synthetic
+2026-09-29,ec2-001,EC2,us-east-1,Development,Project-1,12.02,USD,Synthetic
+2026-09-29,s3-001,S3,ca-central-1,Development,Project-1,4.22,USD,Synthetic
+2026-09-29,rds-001,RDS,us-west-2,Development,Project-1,4.52,USD,Synthetic
+2026-09-29,lambda-001,Lambda,us-west-2,Development,Project-1,1.22,USD,Synthetic
+2026-09-29,ebs-001,EBS,us-west-2,Development,Project-1,2.5,USD,Synthetic
+2026-09-29,ec2-002,EC2,ca-central-1,E-commerce,Project-2,31.06,USD,Synthetic
+2026-09-29,s3-002,S3,us-east-1,E-commerce,Project-2,13.92,USD,Synthetic
+2026-09-29,rds-002,RDS,ca-central-1,E-commerce,Project-2,17.66,USD,Synthetic
+2026-09-29,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.33,USD,Synthetic
+2026-09-29,ebs-002,EBS,us-east-1,E-commerce,Project-2,7.02,USD,Synthetic
+2026-09-29,ec2-003,EC2,us-west-2,Analytics,Project-3,18.6,USD,Synthetic
+2026-09-29,s3-003,S3,ca-central-1,Analytics,Project-3,3.76,USD,Synthetic
+2026-09-29,rds-003,RDS,ca-central-1,Analytics,Project-3,5.88,USD,Synthetic
+2026-09-29,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.43,USD,Synthetic
+2026-09-29,ebs-003,EBS,ca-central-1,Analytics,Project-3,3.62,USD,Synthetic
+2026-09-29,ec2-004,EC2,ca-central-1,Customer Services,Project-4,7.23,USD,Synthetic
+2026-09-29,s3-004,S3,us-west-2,Customer Services,Project-4,2.83,USD,Synthetic
+2026-09-29,rds-004,RDS,us-east-1,Customer Services,Project-4,4.04,USD,Synthetic
+2026-09-29,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.63,USD,Synthetic
+2026-09-29,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.02,USD,Synthetic
+2026-09-29,ec2-005,EC2,us-west-2,IT Operations,Project-5,5.99,USD,Synthetic
+2026-09-29,s3-005,S3,us-west-2,IT Operations,Project-5,1.68,USD,Synthetic
+2026-09-29,rds-005,RDS,us-east-1,IT Operations,Project-5,4.66,USD,Synthetic
+2026-09-29,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.65,USD,Synthetic
+2026-09-29,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.1,USD,Synthetic
+2026-09-30,ec2-001,EC2,us-east-1,Development,Project-1,8.63,USD,Synthetic
+2026-09-30,s3-001,S3,ca-central-1,Development,Project-1,3.29,USD,Synthetic
+2026-09-30,rds-001,RDS,us-west-2,Development,Project-1,3.76,USD,Synthetic
+2026-09-30,lambda-001,Lambda,us-west-2,Development,Project-1,0.84,USD,Synthetic
+2026-09-30,ebs-001,EBS,us-west-2,Development,Project-1,4.41,USD,Synthetic
+2026-09-30,ec2-002,EC2,ca-central-1,E-commerce,Project-2,18.02,USD,Synthetic
+2026-09-30,s3-002,S3,us-east-1,E-commerce,Project-2,10.56,USD,Synthetic
+2026-09-30,rds-002,RDS,ca-central-1,E-commerce,Project-2,17.37,USD,Synthetic
+2026-09-30,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.08,USD,Synthetic
+2026-09-30,ebs-002,EBS,us-east-1,E-commerce,Project-2,9.98,USD,Synthetic
+2026-09-30,ec2-003,EC2,us-west-2,Analytics,Project-3,16.81,USD,Synthetic
+2026-09-30,s3-003,S3,ca-central-1,Analytics,Project-3,6.53,USD,Synthetic
+2026-09-30,rds-003,RDS,ca-central-1,Analytics,Project-3,7.25,USD,Synthetic
+2026-09-30,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.53,USD,Synthetic
+2026-09-30,ebs-003,EBS,ca-central-1,Analytics,Project-3,4.28,USD,Synthetic
+2026-09-30,ec2-004,EC2,ca-central-1,Customer Services,Project-4,7.36,USD,Synthetic
+2026-09-30,s3-004,S3,us-west-2,Customer Services,Project-4,3.17,USD,Synthetic
+2026-09-30,rds-004,RDS,us-east-1,Customer Services,Project-4,3.76,USD,Synthetic
+2026-09-30,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.82,USD,Synthetic
+2026-09-30,ebs-004,EBS,us-west-2,Customer Services,Project-4,3.66,USD,Synthetic
+2026-09-30,ec2-005,EC2,us-west-2,IT Operations,Project-5,4.43,USD,Synthetic
+2026-09-30,s3-005,S3,us-west-2,IT Operations,Project-5,2.38,USD,Synthetic
+2026-09-30,rds-005,RDS,us-east-1,IT Operations,Project-5,4.7,USD,Synthetic
+2026-09-30,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.61,USD,Synthetic
+2026-09-30,ebs-005,EBS,ca-central-1,IT Operations,Project-5,1.66,USD,Synthetic
+2026-10-01,ec2-001,EC2,us-east-1,Development,Project-1,6.7,USD,Synthetic
+2026-10-01,s3-001,S3,ca-central-1,Development,Project-1,4.4,USD,Synthetic
+2026-10-01,rds-001,RDS,us-west-2,Development,Project-1,3.67,USD,Synthetic
+2026-10-01,lambda-001,Lambda,us-west-2,Development,Project-1,0.88,USD,Synthetic
+2026-10-01,ebs-001,EBS,us-west-2,Development,Project-1,2.25,USD,Synthetic
+2026-10-01,ec2-002,EC2,ca-central-1,E-commerce,Project-2,19.56,USD,Synthetic
+2026-10-01,s3-002,S3,us-east-1,E-commerce,Project-2,11.03,USD,Synthetic
+2026-10-01,rds-002,RDS,ca-central-1,E-commerce,Project-2,13.81,USD,Synthetic
+2026-10-01,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.55,USD,Synthetic
+2026-10-01,ebs-002,EBS,us-east-1,E-commerce,Project-2,10.82,USD,Synthetic
+2026-10-01,ec2-003,EC2,us-west-2,Analytics,Project-3,16.93,USD,Synthetic
+2026-10-01,s3-003,S3,ca-central-1,Analytics,Project-3,3.28,USD,Synthetic
+2026-10-01,rds-003,RDS,ca-central-1,Analytics,Project-3,10.61,USD,Synthetic
+2026-10-01,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.84,USD,Synthetic
+2026-10-01,ebs-003,EBS,ca-central-1,Analytics,Project-3,3.86,USD,Synthetic
+2026-10-01,ec2-004,EC2,ca-central-1,Customer Services,Project-4,8.63,USD,Synthetic
+2026-10-01,s3-004,S3,us-west-2,Customer Services,Project-4,3.4,USD,Synthetic
+2026-10-01,rds-004,RDS,us-east-1,Customer Services,Project-4,3.72,USD,Synthetic
+2026-10-01,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.17,USD,Synthetic
+2026-10-01,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.62,USD,Synthetic
+2026-10-01,ec2-005,EC2,us-west-2,IT Operations,Project-5,6.79,USD,Synthetic
+2026-10-01,s3-005,S3,us-west-2,IT Operations,Project-5,3.19,USD,Synthetic
+2026-10-01,rds-005,RDS,us-east-1,IT Operations,Project-5,3.56,USD,Synthetic
+2026-10-01,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.97,USD,Synthetic
+2026-10-01,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.06,USD,Synthetic
+2026-10-02,ec2-001,EC2,us-east-1,Development,Project-1,10.96,USD,Synthetic
+2026-10-02,s3-001,S3,ca-central-1,Development,Project-1,3.63,USD,Synthetic
+2026-10-02,rds-001,RDS,us-west-2,Development,Project-1,4.5,USD,Synthetic
+2026-10-02,lambda-001,Lambda,us-west-2,Development,Project-1,1.06,USD,Synthetic
+2026-10-02,ebs-001,EBS,us-west-2,Development,Project-1,2.95,USD,Synthetic
+2026-10-02,ec2-002,EC2,ca-central-1,E-commerce,Project-2,18.93,USD,Synthetic
+2026-10-02,s3-002,S3,us-east-1,E-commerce,Project-2,6.75,USD,Synthetic
+2026-10-02,rds-002,RDS,ca-central-1,E-commerce,Project-2,15.08,USD,Synthetic
+2026-10-02,lambda-002,Lambda,us-east-1,E-commerce,Project-2,2.22,USD,Synthetic
+2026-10-02,ebs-002,EBS,us-east-1,E-commerce,Project-2,7.73,USD,Synthetic
+2026-10-02,ec2-003,EC2,us-west-2,Analytics,Project-3,15.73,USD,Synthetic
+2026-10-02,s3-003,S3,ca-central-1,Analytics,Project-3,5.84,USD,Synthetic
+2026-10-02,rds-003,RDS,ca-central-1,Analytics,Project-3,9.91,USD,Synthetic
+2026-10-02,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.47,USD,Synthetic
+2026-10-02,ebs-003,EBS,ca-central-1,Analytics,Project-3,6.5,USD,Synthetic
+2026-10-02,ec2-004,EC2,ca-central-1,Customer Services,Project-4,7.71,USD,Synthetic
+2026-10-02,s3-004,S3,us-west-2,Customer Services,Project-4,1.99,USD,Synthetic
+2026-10-02,rds-004,RDS,us-east-1,Customer Services,Project-4,3.37,USD,Synthetic
+2026-10-02,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.03,USD,Synthetic
+2026-10-02,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.08,USD,Synthetic
+2026-10-02,ec2-005,EC2,us-west-2,IT Operations,Project-5,6.36,USD,Synthetic
+2026-10-02,s3-005,S3,us-west-2,IT Operations,Project-5,3.2,USD,Synthetic
+2026-10-02,rds-005,RDS,us-east-1,IT Operations,Project-5,2.55,USD,Synthetic
+2026-10-02,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.52,USD,Synthetic
+2026-10-02,ebs-005,EBS,ca-central-1,IT Operations,Project-5,3.21,USD,Synthetic
+2026-10-03,ec2-001,EC2,us-east-1,Development,Project-1,9.58,USD,Synthetic
+2026-10-03,s3-001,S3,ca-central-1,Development,Project-1,2.48,USD,Synthetic
+2026-10-03,rds-001,RDS,us-west-2,Development,Project-1,7.25,USD,Synthetic
+2026-10-03,lambda-001,Lambda,us-west-2,Development,Project-1,1.44,USD,Synthetic
+2026-10-03,ebs-001,EBS,us-west-2,Development,Project-1,3.47,USD,Synthetic
+2026-10-03,ec2-002,EC2,ca-central-1,E-commerce,Project-2,29.45,USD,Synthetic
+2026-10-03,s3-002,S3,us-east-1,E-commerce,Project-2,8.52,USD,Synthetic
+2026-10-03,rds-002,RDS,ca-central-1,E-commerce,Project-2,11.5,USD,Synthetic
+2026-10-03,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.62,USD,Synthetic
+2026-10-03,ebs-002,EBS,us-east-1,E-commerce,Project-2,8.67,USD,Synthetic
+2026-10-03,ec2-003,EC2,us-west-2,Analytics,Project-3,15.13,USD,Synthetic
+2026-10-03,s3-003,S3,ca-central-1,Analytics,Project-3,6.3,USD,Synthetic
+2026-10-03,rds-003,RDS,ca-central-1,Analytics,Project-3,5.55,USD,Synthetic
+2026-10-03,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.81,USD,Synthetic
+2026-10-03,ebs-003,EBS,ca-central-1,Analytics,Project-3,4.11,USD,Synthetic
+2026-10-03,ec2-004,EC2,ca-central-1,Customer Services,Project-4,9.16,USD,Synthetic
+2026-10-03,s3-004,S3,us-west-2,Customer Services,Project-4,2.23,USD,Synthetic
+2026-10-03,rds-004,RDS,us-east-1,Customer Services,Project-4,4.87,USD,Synthetic
+2026-10-03,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.94,USD,Synthetic
+2026-10-03,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.51,USD,Synthetic
+2026-10-03,ec2-005,EC2,us-west-2,IT Operations,Project-5,7.12,USD,Synthetic
+2026-10-03,s3-005,S3,us-west-2,IT Operations,Project-5,2.75,USD,Synthetic
+2026-10-03,rds-005,RDS,us-east-1,IT Operations,Project-5,4.14,USD,Synthetic
+2026-10-03,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.94,USD,Synthetic
+2026-10-03,ebs-005,EBS,ca-central-1,IT Operations,Project-5,3.19,USD,Synthetic
+2026-10-04,ec2-001,EC2,us-east-1,Development,Project-1,8.51,USD,Synthetic
+2026-10-04,s3-001,S3,ca-central-1,Development,Project-1,3.42,USD,Synthetic
+2026-10-04,rds-001,RDS,us-west-2,Development,Project-1,3.68,USD,Synthetic
+2026-10-04,lambda-001,Lambda,us-west-2,Development,Project-1,1.37,USD,Synthetic
+2026-10-04,ebs-001,EBS,us-west-2,Development,Project-1,3.44,USD,Synthetic
+2026-10-04,ec2-002,EC2,ca-central-1,E-commerce,Project-2,25.32,USD,Synthetic
+2026-10-04,s3-002,S3,us-east-1,E-commerce,Project-2,7.22,USD,Synthetic
+2026-10-04,rds-002,RDS,ca-central-1,E-commerce,Project-2,21.65,USD,Synthetic
+2026-10-04,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.13,USD,Synthetic
+2026-10-04,ebs-002,EBS,us-east-1,E-commerce,Project-2,11.49,USD,Synthetic
+2026-10-04,ec2-003,EC2,us-west-2,Analytics,Project-3,10.16,USD,Synthetic
+2026-10-04,s3-003,S3,ca-central-1,Analytics,Project-3,6.76,USD,Synthetic
+2026-10-04,rds-003,RDS,ca-central-1,Analytics,Project-3,6.52,USD,Synthetic
+2026-10-04,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.33,USD,Synthetic
+2026-10-04,ebs-003,EBS,ca-central-1,Analytics,Project-3,6.38,USD,Synthetic
+2026-10-04,ec2-004,EC2,ca-central-1,Customer Services,Project-4,9.36,USD,Synthetic
+2026-10-04,s3-004,S3,us-west-2,Customer Services,Project-4,2.15,USD,Synthetic
+2026-10-04,rds-004,RDS,us-east-1,Customer Services,Project-4,4.42,USD,Synthetic
+2026-10-04,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.05,USD,Synthetic
+2026-10-04,ebs-004,EBS,us-west-2,Customer Services,Project-4,3.44,USD,Synthetic
+2026-10-04,ec2-005,EC2,us-west-2,IT Operations,Project-5,5.78,USD,Synthetic
+2026-10-04,s3-005,S3,us-west-2,IT Operations,Project-5,2.4,USD,Synthetic
+2026-10-04,rds-005,RDS,us-east-1,IT Operations,Project-5,4.63,USD,Synthetic
+2026-10-04,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.92,USD,Synthetic
+2026-10-04,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.85,USD,Synthetic
+2026-10-05,ec2-001,EC2,us-east-1,Development,Project-1,9.48,USD,Synthetic
+2026-10-05,s3-001,S3,ca-central-1,Development,Project-1,2.43,USD,Synthetic
+2026-10-05,rds-001,RDS,us-west-2,Development,Project-1,7.27,USD,Synthetic
+2026-10-05,lambda-001,Lambda,us-west-2,Development,Project-1,1.42,USD,Synthetic
+2026-10-05,ebs-001,EBS,us-west-2,Development,Project-1,4.11,USD,Synthetic
+2026-10-05,ec2-002,EC2,ca-central-1,E-commerce,Project-2,19.35,USD,Synthetic
+2026-10-05,s3-002,S3,us-east-1,E-commerce,Project-2,8.02,USD,Synthetic
+2026-10-05,rds-002,RDS,ca-central-1,E-commerce,Project-2,19.88,USD,Synthetic
+2026-10-05,lambda-002,Lambda,us-east-1,E-commerce,Project-2,2.23,USD,Synthetic
+2026-10-05,ebs-002,EBS,us-east-1,E-commerce,Project-2,13.64,USD,Synthetic
+2026-10-05,ec2-003,EC2,us-west-2,Analytics,Project-3,12.36,USD,Synthetic
+2026-10-05,s3-003,S3,ca-central-1,Analytics,Project-3,5.88,USD,Synthetic
+2026-10-05,rds-003,RDS,ca-central-1,Analytics,Project-3,10.81,USD,Synthetic
+2026-10-05,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.57,USD,Synthetic
+2026-10-05,ebs-003,EBS,ca-central-1,Analytics,Project-3,4.42,USD,Synthetic
+2026-10-05,ec2-004,EC2,ca-central-1,Customer Services,Project-4,7.79,USD,Synthetic
+2026-10-05,s3-004,S3,us-west-2,Customer Services,Project-4,2.87,USD,Synthetic
+2026-10-05,rds-004,RDS,us-east-1,Customer Services,Project-4,4.22,USD,Synthetic
+2026-10-05,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.97,USD,Synthetic
+2026-10-05,ebs-004,EBS,us-west-2,Customer Services,Project-4,3.55,USD,Synthetic
+2026-10-05,ec2-005,EC2,us-west-2,IT Operations,Project-5,6.18,USD,Synthetic
+2026-10-05,s3-005,S3,us-west-2,IT Operations,Project-5,1.86,USD,Synthetic
+2026-10-05,rds-005,RDS,us-east-1,IT Operations,Project-5,3.61,USD,Synthetic
+2026-10-05,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.73,USD,Synthetic
+2026-10-05,ebs-005,EBS,ca-central-1,IT Operations,Project-5,1.75,USD,Synthetic
+2026-10-06,ec2-001,EC2,us-east-1,Development,Project-1,6.86,USD,Synthetic
+2026-10-06,s3-001,S3,ca-central-1,Development,Project-1,3.83,USD,Synthetic
+2026-10-06,rds-001,RDS,us-west-2,Development,Project-1,5.0,USD,Synthetic
+2026-10-06,lambda-001,Lambda,us-west-2,Development,Project-1,1.5,USD,Synthetic
+2026-10-06,ebs-001,EBS,us-west-2,Development,Project-1,2.77,USD,Synthetic
+2026-10-06,ec2-002,EC2,ca-central-1,E-commerce,Project-2,19.33,USD,Synthetic
+2026-10-06,s3-002,S3,us-east-1,E-commerce,Project-2,12.0,USD,Synthetic
+2026-10-06,rds-002,RDS,ca-central-1,E-commerce,Project-2,21.54,USD,Synthetic
+2026-10-06,lambda-002,Lambda,us-east-1,E-commerce,Project-2,2.85,USD,Synthetic
+2026-10-06,ebs-002,EBS,us-east-1,E-commerce,Project-2,8.0,USD,Synthetic
+2026-10-06,ec2-003,EC2,us-west-2,Analytics,Project-3,10.51,USD,Synthetic
+2026-10-06,s3-003,S3,ca-central-1,Analytics,Project-3,5.16,USD,Synthetic
+2026-10-06,rds-003,RDS,ca-central-1,Analytics,Project-3,8.28,USD,Synthetic
+2026-10-06,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.4,USD,Synthetic
+2026-10-06,ebs-003,EBS,ca-central-1,Analytics,Project-3,3.43,USD,Synthetic
+2026-10-06,ec2-004,EC2,ca-central-1,Customer Services,Project-4,7.13,USD,Synthetic
+2026-10-06,s3-004,S3,us-west-2,Customer Services,Project-4,3.6,USD,Synthetic
+2026-10-06,rds-004,RDS,us-east-1,Customer Services,Project-4,5.01,USD,Synthetic
+2026-10-06,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.9,USD,Synthetic
+2026-10-06,ebs-004,EBS,us-west-2,Customer Services,Project-4,1.96,USD,Synthetic
+2026-10-06,ec2-005,EC2,us-west-2,IT Operations,Project-5,5.2,USD,Synthetic
+2026-10-06,s3-005,S3,us-west-2,IT Operations,Project-5,2.02,USD,Synthetic
+2026-10-06,rds-005,RDS,us-east-1,IT Operations,Project-5,4.7,USD,Synthetic
+2026-10-06,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,1.0,USD,Synthetic
+2026-10-06,ebs-005,EBS,ca-central-1,IT Operations,Project-5,3.05,USD,Synthetic
+2026-10-07,ec2-001,EC2,us-east-1,Development,Project-1,12.16,USD,Synthetic
+2026-10-07,s3-001,S3,ca-central-1,Development,Project-1,4.55,USD,Synthetic
+2026-10-07,rds-001,RDS,us-west-2,Development,Project-1,7.47,USD,Synthetic
+2026-10-07,lambda-001,Lambda,us-west-2,Development,Project-1,0.78,USD,Synthetic
+2026-10-07,ebs-001,EBS,us-west-2,Development,Project-1,2.51,USD,Synthetic
+2026-10-07,ec2-002,EC2,ca-central-1,E-commerce,Project-2,23.31,USD,Synthetic
+2026-10-07,s3-002,S3,us-east-1,E-commerce,Project-2,10.55,USD,Synthetic
+2026-10-07,rds-002,RDS,ca-central-1,E-commerce,Project-2,12.06,USD,Synthetic
+2026-10-07,lambda-002,Lambda,us-east-1,E-commerce,Project-2,4.22,USD,Synthetic
+2026-10-07,ebs-002,EBS,us-east-1,E-commerce,Project-2,11.01,USD,Synthetic
+2026-10-07,ec2-003,EC2,us-west-2,Analytics,Project-3,13.96,USD,Synthetic
+2026-10-07,s3-003,S3,ca-central-1,Analytics,Project-3,3.87,USD,Synthetic
+2026-10-07,rds-003,RDS,ca-central-1,Analytics,Project-3,6.98,USD,Synthetic
+2026-10-07,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.28,USD,Synthetic
+2026-10-07,ebs-003,EBS,ca-central-1,Analytics,Project-3,6.36,USD,Synthetic
+2026-10-07,ec2-004,EC2,ca-central-1,Customer Services,Project-4,7.66,USD,Synthetic
+2026-10-07,s3-004,S3,us-west-2,Customer Services,Project-4,3.16,USD,Synthetic
+2026-10-07,rds-004,RDS,us-east-1,Customer Services,Project-4,3.86,USD,Synthetic
+2026-10-07,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.82,USD,Synthetic
+2026-10-07,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.53,USD,Synthetic
+2026-10-07,ec2-005,EC2,us-west-2,IT Operations,Project-5,7.5,USD,Synthetic
+2026-10-07,s3-005,S3,us-west-2,IT Operations,Project-5,2.83,USD,Synthetic
+2026-10-07,rds-005,RDS,us-east-1,IT Operations,Project-5,3.12,USD,Synthetic
+2026-10-07,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,1.04,USD,Synthetic
+2026-10-07,ebs-005,EBS,ca-central-1,IT Operations,Project-5,1.73,USD,Synthetic
+2026-10-08,ec2-001,EC2,us-east-1,Development,Project-1,11.59,USD,Synthetic
+2026-10-08,s3-001,S3,ca-central-1,Development,Project-1,2.42,USD,Synthetic
+2026-10-08,rds-001,RDS,us-west-2,Development,Project-1,4.7,USD,Synthetic
+2026-10-08,lambda-001,Lambda,us-west-2,Development,Project-1,1.41,USD,Synthetic
+2026-10-08,ebs-001,EBS,us-west-2,Development,Project-1,2.61,USD,Synthetic
+2026-10-08,ec2-002,EC2,ca-central-1,E-commerce,Project-2,25.42,USD,Synthetic
+2026-10-08,s3-002,S3,us-east-1,E-commerce,Project-2,9.8,USD,Synthetic
+2026-10-08,rds-002,RDS,ca-central-1,E-commerce,Project-2,13.85,USD,Synthetic
+2026-10-08,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.9,USD,Synthetic
+2026-10-08,ebs-002,EBS,us-east-1,E-commerce,Project-2,12.71,USD,Synthetic
+2026-10-08,ec2-003,EC2,us-west-2,Analytics,Project-3,17.17,USD,Synthetic
+2026-10-08,s3-003,S3,ca-central-1,Analytics,Project-3,4.5,USD,Synthetic
+2026-10-08,rds-003,RDS,ca-central-1,Analytics,Project-3,8.65,USD,Synthetic
+2026-10-08,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.39,USD,Synthetic
+2026-10-08,ebs-003,EBS,ca-central-1,Analytics,Project-3,4.15,USD,Synthetic
+2026-10-08,ec2-004,EC2,ca-central-1,Customer Services,Project-4,5.48,USD,Synthetic
+2026-10-08,s3-004,S3,us-west-2,Customer Services,Project-4,3.56,USD,Synthetic
+2026-10-08,rds-004,RDS,us-east-1,Customer Services,Project-4,5.77,USD,Synthetic
+2026-10-08,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.08,USD,Synthetic
+2026-10-08,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.74,USD,Synthetic
+2026-10-08,ec2-005,EC2,us-west-2,IT Operations,Project-5,6.28,USD,Synthetic
+2026-10-08,s3-005,S3,us-west-2,IT Operations,Project-5,2.42,USD,Synthetic
+2026-10-08,rds-005,RDS,us-east-1,IT Operations,Project-5,4.05,USD,Synthetic
+2026-10-08,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.75,USD,Synthetic
+2026-10-08,ebs-005,EBS,ca-central-1,IT Operations,Project-5,1.75,USD,Synthetic
+2026-10-09,ec2-001,EC2,us-east-1,Development,Project-1,6.62,USD,Synthetic
+2026-10-09,s3-001,S3,ca-central-1,Development,Project-1,4.48,USD,Synthetic
+2026-10-09,rds-001,RDS,us-west-2,Development,Project-1,5.57,USD,Synthetic
+2026-10-09,lambda-001,Lambda,us-west-2,Development,Project-1,1.49,USD,Synthetic
+2026-10-09,ebs-001,EBS,us-west-2,Development,Project-1,2.57,USD,Synthetic
+2026-10-09,ec2-002,EC2,ca-central-1,E-commerce,Project-2,28.15,USD,Synthetic
+2026-10-09,s3-002,S3,us-east-1,E-commerce,Project-2,8.04,USD,Synthetic
+2026-10-09,rds-002,RDS,ca-central-1,E-commerce,Project-2,13.95,USD,Synthetic
+2026-10-09,lambda-002,Lambda,us-east-1,E-commerce,Project-2,2.25,USD,Synthetic
+2026-10-09,ebs-002,EBS,us-east-1,E-commerce,Project-2,7.4,USD,Synthetic
+2026-10-09,ec2-003,EC2,us-west-2,Analytics,Project-3,17.58,USD,Synthetic
+2026-10-09,s3-003,S3,ca-central-1,Analytics,Project-3,4.43,USD,Synthetic
+2026-10-09,rds-003,RDS,ca-central-1,Analytics,Project-3,9.12,USD,Synthetic
+2026-10-09,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.65,USD,Synthetic
+2026-10-09,ebs-003,EBS,ca-central-1,Analytics,Project-3,4.72,USD,Synthetic
+2026-10-09,ec2-004,EC2,ca-central-1,Customer Services,Project-4,7.39,USD,Synthetic
+2026-10-09,s3-004,S3,us-west-2,Customer Services,Project-4,2.1,USD,Synthetic
+2026-10-09,rds-004,RDS,us-east-1,Customer Services,Project-4,6.09,USD,Synthetic
+2026-10-09,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.11,USD,Synthetic
+2026-10-09,ebs-004,EBS,us-west-2,Customer Services,Project-4,3.18,USD,Synthetic
+2026-10-09,ec2-005,EC2,us-west-2,IT Operations,Project-5,6.18,USD,Synthetic
+2026-10-09,s3-005,S3,us-west-2,IT Operations,Project-5,1.78,USD,Synthetic
+2026-10-09,rds-005,RDS,us-east-1,IT Operations,Project-5,5.14,USD,Synthetic
+2026-10-09,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.7,USD,Synthetic
+2026-10-09,ebs-005,EBS,ca-central-1,IT Operations,Project-5,1.61,USD,Synthetic
+2026-10-10,ec2-001,EC2,us-east-1,Development,Project-1,8.02,USD,Synthetic
+2026-10-10,s3-001,S3,ca-central-1,Development,Project-1,4.1,USD,Synthetic
+2026-10-10,rds-001,RDS,us-west-2,Development,Project-1,6.14,USD,Synthetic
+2026-10-10,lambda-001,Lambda,us-west-2,Development,Project-1,1.33,USD,Synthetic
+2026-10-10,ebs-001,EBS,us-west-2,Development,Project-1,4.1,USD,Synthetic
+2026-10-10,ec2-002,EC2,ca-central-1,E-commerce,Project-2,21.52,USD,Synthetic
+2026-10-10,s3-002,S3,us-east-1,E-commerce,Project-2,13.24,USD,Synthetic
+2026-10-10,rds-002,RDS,ca-central-1,E-commerce,Project-2,16.19,USD,Synthetic
+2026-10-10,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.72,USD,Synthetic
+2026-10-10,ebs-002,EBS,us-east-1,E-commerce,Project-2,6.55,USD,Synthetic
+2026-10-10,ec2-003,EC2,us-west-2,Analytics,Project-3,18.32,USD,Synthetic
+2026-10-10,s3-003,S3,ca-central-1,Analytics,Project-3,4.29,USD,Synthetic
+2026-10-10,rds-003,RDS,ca-central-1,Analytics,Project-3,5.82,USD,Synthetic
+2026-10-10,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.64,USD,Synthetic
+2026-10-10,ebs-003,EBS,ca-central-1,Analytics,Project-3,3.73,USD,Synthetic
+2026-10-10,ec2-004,EC2,ca-central-1,Customer Services,Project-4,5.43,USD,Synthetic
+2026-10-10,s3-004,S3,us-west-2,Customer Services,Project-4,2.97,USD,Synthetic
+2026-10-10,rds-004,RDS,us-east-1,Customer Services,Project-4,4.17,USD,Synthetic
+2026-10-10,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.18,USD,Synthetic
+2026-10-10,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.36,USD,Synthetic
+2026-10-10,ec2-005,EC2,us-west-2,IT Operations,Project-5,7.34,USD,Synthetic
+2026-10-10,s3-005,S3,us-west-2,IT Operations,Project-5,2.31,USD,Synthetic
+2026-10-10,rds-005,RDS,us-east-1,IT Operations,Project-5,4.4,USD,Synthetic
+2026-10-10,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.85,USD,Synthetic
+2026-10-10,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.32,USD,Synthetic
+2026-10-11,ec2-001,EC2,us-east-1,Development,Project-1,11.94,USD,Synthetic
+2026-10-11,s3-001,S3,ca-central-1,Development,Project-1,3.01,USD,Synthetic
+2026-10-11,rds-001,RDS,us-west-2,Development,Project-1,4.34,USD,Synthetic
+2026-10-11,lambda-001,Lambda,us-west-2,Development,Project-1,1.27,USD,Synthetic
+2026-10-11,ebs-001,EBS,us-west-2,Development,Project-1,4.22,USD,Synthetic
+2026-10-11,ec2-002,EC2,ca-central-1,E-commerce,Project-2,18.2,USD,Synthetic
+2026-10-11,s3-002,S3,us-east-1,E-commerce,Project-2,9.8,USD,Synthetic
+2026-10-11,rds-002,RDS,ca-central-1,E-commerce,Project-2,21.68,USD,Synthetic
+2026-10-11,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.99,USD,Synthetic
+2026-10-11,ebs-002,EBS,us-east-1,E-commerce,Project-2,13.73,USD,Synthetic
+2026-10-11,ec2-003,EC2,us-west-2,Analytics,Project-3,13.85,USD,Synthetic
+2026-10-11,s3-003,S3,ca-central-1,Analytics,Project-3,5.66,USD,Synthetic
+2026-10-11,rds-003,RDS,ca-central-1,Analytics,Project-3,7.27,USD,Synthetic
+2026-10-11,lambda-003,Lambda,ca-central-1,Analytics,Project-3,2.23,USD,Synthetic
+2026-10-11,ebs-003,EBS,ca-central-1,Analytics,Project-3,4.6,USD,Synthetic
+2026-10-11,ec2-004,EC2,ca-central-1,Customer Services,Project-4,8.46,USD,Synthetic
+2026-10-11,s3-004,S3,us-west-2,Customer Services,Project-4,2.52,USD,Synthetic
+2026-10-11,rds-004,RDS,us-east-1,Customer Services,Project-4,4.72,USD,Synthetic
+2026-10-11,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.05,USD,Synthetic
+2026-10-11,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.73,USD,Synthetic
+2026-10-11,ec2-005,EC2,us-west-2,IT Operations,Project-5,8.16,USD,Synthetic
+2026-10-11,s3-005,S3,us-west-2,IT Operations,Project-5,2.23,USD,Synthetic
+2026-10-11,rds-005,RDS,us-east-1,IT Operations,Project-5,4.37,USD,Synthetic
+2026-10-11,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.7,USD,Synthetic
+2026-10-11,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.22,USD,Synthetic
+2026-10-12,ec2-001,EC2,us-east-1,Development,Project-1,8.65,USD,Synthetic
+2026-10-12,s3-001,S3,ca-central-1,Development,Project-1,2.48,USD,Synthetic
+2026-10-12,rds-001,RDS,us-west-2,Development,Project-1,4.0,USD,Synthetic
+2026-10-12,lambda-001,Lambda,us-west-2,Development,Project-1,1.26,USD,Synthetic
+2026-10-12,ebs-001,EBS,us-west-2,Development,Project-1,3.76,USD,Synthetic
+2026-10-12,ec2-002,EC2,ca-central-1,E-commerce,Project-2,30.25,USD,Synthetic
+2026-10-12,s3-002,S3,us-east-1,E-commerce,Project-2,6.68,USD,Synthetic
+2026-10-12,rds-002,RDS,ca-central-1,E-commerce,Project-2,14.84,USD,Synthetic
+2026-10-12,lambda-002,Lambda,us-east-1,E-commerce,Project-2,2.66,USD,Synthetic
+2026-10-12,ebs-002,EBS,us-east-1,E-commerce,Project-2,12.18,USD,Synthetic
+2026-10-12,ec2-003,EC2,us-west-2,Analytics,Project-3,17.04,USD,Synthetic
+2026-10-12,s3-003,S3,ca-central-1,Analytics,Project-3,4.16,USD,Synthetic
+2026-10-12,rds-003,RDS,ca-central-1,Analytics,Project-3,9.48,USD,Synthetic
+2026-10-12,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.25,USD,Synthetic
+2026-10-12,ebs-003,EBS,ca-central-1,Analytics,Project-3,4.26,USD,Synthetic
+2026-10-12,ec2-004,EC2,ca-central-1,Customer Services,Project-4,5.36,USD,Synthetic
+2026-10-12,s3-004,S3,us-west-2,Customer Services,Project-4,2.29,USD,Synthetic
+2026-10-12,rds-004,RDS,us-east-1,Customer Services,Project-4,5.08,USD,Synthetic
+2026-10-12,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.17,USD,Synthetic
+2026-10-12,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.13,USD,Synthetic
+2026-10-12,ec2-005,EC2,us-west-2,IT Operations,Project-5,6.51,USD,Synthetic
+2026-10-12,s3-005,S3,us-west-2,IT Operations,Project-5,2.71,USD,Synthetic
+2026-10-12,rds-005,RDS,us-east-1,IT Operations,Project-5,5.23,USD,Synthetic
+2026-10-12,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.85,USD,Synthetic
+2026-10-12,ebs-005,EBS,ca-central-1,IT Operations,Project-5,1.96,USD,Synthetic
+2026-10-13,ec2-001,EC2,us-east-1,Development,Project-1,9.84,USD,Synthetic
+2026-10-13,s3-001,S3,ca-central-1,Development,Project-1,2.95,USD,Synthetic
+2026-10-13,rds-001,RDS,us-west-2,Development,Project-1,7.57,USD,Synthetic
+2026-10-13,lambda-001,Lambda,us-west-2,Development,Project-1,1.05,USD,Synthetic
+2026-10-13,ebs-001,EBS,us-west-2,Development,Project-1,3.84,USD,Synthetic
+2026-10-13,ec2-002,EC2,ca-central-1,E-commerce,Project-2,17.87,USD,Synthetic
+2026-10-13,s3-002,S3,us-east-1,E-commerce,Project-2,9.44,USD,Synthetic
+2026-10-13,rds-002,RDS,ca-central-1,E-commerce,Project-2,21.47,USD,Synthetic
+2026-10-13,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.65,USD,Synthetic
+2026-10-13,ebs-002,EBS,us-east-1,E-commerce,Project-2,9.75,USD,Synthetic
+2026-10-13,ec2-003,EC2,us-west-2,Analytics,Project-3,17.77,USD,Synthetic
+2026-10-13,s3-003,S3,ca-central-1,Analytics,Project-3,6.37,USD,Synthetic
+2026-10-13,rds-003,RDS,ca-central-1,Analytics,Project-3,7.39,USD,Synthetic
+2026-10-13,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.75,USD,Synthetic
+2026-10-13,ebs-003,EBS,ca-central-1,Analytics,Project-3,5.04,USD,Synthetic
+2026-10-13,ec2-004,EC2,ca-central-1,Customer Services,Project-4,7.91,USD,Synthetic
+2026-10-13,s3-004,S3,us-west-2,Customer Services,Project-4,2.39,USD,Synthetic
+2026-10-13,rds-004,RDS,us-east-1,Customer Services,Project-4,3.69,USD,Synthetic
+2026-10-13,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.17,USD,Synthetic
+2026-10-13,ebs-004,EBS,us-west-2,Customer Services,Project-4,3.53,USD,Synthetic
+2026-10-13,ec2-005,EC2,us-west-2,IT Operations,Project-5,7.87,USD,Synthetic
+2026-10-13,s3-005,S3,us-west-2,IT Operations,Project-5,3.18,USD,Synthetic
+2026-10-13,rds-005,RDS,us-east-1,IT Operations,Project-5,4.64,USD,Synthetic
+2026-10-13,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.94,USD,Synthetic
+2026-10-13,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.82,USD,Synthetic
+2026-10-14,ec2-001,EC2,us-east-1,Development,Project-1,8.91,USD,Synthetic
+2026-10-14,s3-001,S3,ca-central-1,Development,Project-1,3.28,USD,Synthetic
+2026-10-14,rds-001,RDS,us-west-2,Development,Project-1,4.6,USD,Synthetic
+2026-10-14,lambda-001,Lambda,us-west-2,Development,Project-1,1.25,USD,Synthetic
+2026-10-14,ebs-001,EBS,us-west-2,Development,Project-1,2.88,USD,Synthetic
+2026-10-14,ec2-002,EC2,ca-central-1,E-commerce,Project-2,22.41,USD,Synthetic
+2026-10-14,s3-002,S3,us-east-1,E-commerce,Project-2,10.79,USD,Synthetic
+2026-10-14,rds-002,RDS,ca-central-1,E-commerce,Project-2,15.85,USD,Synthetic
+2026-10-14,lambda-002,Lambda,us-east-1,E-commerce,Project-2,2.71,USD,Synthetic
+2026-10-14,ebs-002,EBS,us-east-1,E-commerce,Project-2,12.46,USD,Synthetic
+2026-10-14,ec2-003,EC2,us-west-2,Analytics,Project-3,17.04,USD,Synthetic
+2026-10-14,s3-003,S3,ca-central-1,Analytics,Project-3,3.87,USD,Synthetic
+2026-10-14,rds-003,RDS,ca-central-1,Analytics,Project-3,5.49,USD,Synthetic
+2026-10-14,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.5,USD,Synthetic
+2026-10-14,ebs-003,EBS,ca-central-1,Analytics,Project-3,6.16,USD,Synthetic
+2026-10-14,ec2-004,EC2,ca-central-1,Customer Services,Project-4,8.98,USD,Synthetic
+2026-10-14,s3-004,S3,us-west-2,Customer Services,Project-4,2.01,USD,Synthetic
+2026-10-14,rds-004,RDS,us-east-1,Customer Services,Project-4,5.4,USD,Synthetic
+2026-10-14,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.66,USD,Synthetic
+2026-10-14,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.5,USD,Synthetic
+2026-10-14,ec2-005,EC2,us-west-2,IT Operations,Project-5,8.57,USD,Synthetic
+2026-10-14,s3-005,S3,us-west-2,IT Operations,Project-5,1.85,USD,Synthetic
+2026-10-14,rds-005,RDS,us-east-1,IT Operations,Project-5,2.97,USD,Synthetic
+2026-10-14,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.75,USD,Synthetic
+2026-10-14,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.57,USD,Synthetic
+2026-10-15,ec2-001,EC2,us-east-1,Development,Project-1,11.83,USD,Synthetic
+2026-10-15,s3-001,S3,ca-central-1,Development,Project-1,4.55,USD,Synthetic
+2026-10-15,rds-001,RDS,us-west-2,Development,Project-1,3.91,USD,Synthetic
+2026-10-15,lambda-001,Lambda,us-west-2,Development,Project-1,0.84,USD,Synthetic
+2026-10-15,ebs-001,EBS,us-west-2,Development,Project-1,4.09,USD,Synthetic
+2026-10-15,ec2-002,EC2,ca-central-1,E-commerce,Project-2,22.66,USD,Synthetic
+2026-10-15,s3-002,S3,us-east-1,E-commerce,Project-2,12.95,USD,Synthetic
+2026-10-15,rds-002,RDS,ca-central-1,E-commerce,Project-2,18.91,USD,Synthetic
+2026-10-15,lambda-002,Lambda,us-east-1,E-commerce,Project-2,2.45,USD,Synthetic
+2026-10-15,ebs-002,EBS,us-east-1,E-commerce,Project-2,12.57,USD,Synthetic
+2026-10-15,ec2-003,EC2,us-west-2,Analytics,Project-3,10.42,USD,Synthetic
+2026-10-15,s3-003,S3,ca-central-1,Analytics,Project-3,4.8,USD,Synthetic
+2026-10-15,rds-003,RDS,ca-central-1,Analytics,Project-3,8.78,USD,Synthetic
+2026-10-15,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.69,USD,Synthetic
+2026-10-15,ebs-003,EBS,ca-central-1,Analytics,Project-3,5.76,USD,Synthetic
+2026-10-15,ec2-004,EC2,ca-central-1,Customer Services,Project-4,8.01,USD,Synthetic
+2026-10-15,s3-004,S3,us-west-2,Customer Services,Project-4,3.66,USD,Synthetic
+2026-10-15,rds-004,RDS,us-east-1,Customer Services,Project-4,6.13,USD,Synthetic
+2026-10-15,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.91,USD,Synthetic
+2026-10-15,ebs-004,EBS,us-west-2,Customer Services,Project-4,1.93,USD,Synthetic
+2026-10-15,ec2-005,EC2,us-west-2,IT Operations,Project-5,7.35,USD,Synthetic
+2026-10-15,s3-005,S3,us-west-2,IT Operations,Project-5,3.18,USD,Synthetic
+2026-10-15,rds-005,RDS,us-east-1,IT Operations,Project-5,3.44,USD,Synthetic
+2026-10-15,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.77,USD,Synthetic
+2026-10-15,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.24,USD,Synthetic
+2026-10-16,ec2-001,EC2,us-east-1,Development,Project-1,6.14,USD,Synthetic
+2026-10-16,s3-001,S3,ca-central-1,Development,Project-1,3.8,USD,Synthetic
+2026-10-16,rds-001,RDS,us-west-2,Development,Project-1,5.05,USD,Synthetic
+2026-10-16,lambda-001,Lambda,us-west-2,Development,Project-1,1.36,USD,Synthetic
+2026-10-16,ebs-001,EBS,us-west-2,Development,Project-1,4.19,USD,Synthetic
+2026-10-16,ec2-002,EC2,ca-central-1,E-commerce,Project-2,33.31,USD,Synthetic
+2026-10-16,s3-002,S3,us-east-1,E-commerce,Project-2,9.56,USD,Synthetic
+2026-10-16,rds-002,RDS,ca-central-1,E-commerce,Project-2,14.78,USD,Synthetic
+2026-10-16,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.99,USD,Synthetic
+2026-10-16,ebs-002,EBS,us-east-1,E-commerce,Project-2,12.35,USD,Synthetic
+2026-10-16,ec2-003,EC2,us-west-2,Analytics,Project-3,13.46,USD,Synthetic
+2026-10-16,s3-003,S3,ca-central-1,Analytics,Project-3,6.51,USD,Synthetic
+2026-10-16,rds-003,RDS,ca-central-1,Analytics,Project-3,6.31,USD,Synthetic
+2026-10-16,lambda-003,Lambda,ca-central-1,Analytics,Project-3,2.15,USD,Synthetic
+2026-10-16,ebs-003,EBS,ca-central-1,Analytics,Project-3,3.61,USD,Synthetic
+2026-10-16,ec2-004,EC2,ca-central-1,Customer Services,Project-4,5.44,USD,Synthetic
+2026-10-16,s3-004,S3,us-west-2,Customer Services,Project-4,2.78,USD,Synthetic
+2026-10-16,rds-004,RDS,us-east-1,Customer Services,Project-4,3.12,USD,Synthetic
+2026-10-16,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.61,USD,Synthetic
+2026-10-16,ebs-004,EBS,us-west-2,Customer Services,Project-4,1.74,USD,Synthetic
+2026-10-16,ec2-005,EC2,us-west-2,IT Operations,Project-5,6.03,USD,Synthetic
+2026-10-16,s3-005,S3,us-west-2,IT Operations,Project-5,2.84,USD,Synthetic
+2026-10-16,rds-005,RDS,us-east-1,IT Operations,Project-5,2.64,USD,Synthetic
+2026-10-16,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.88,USD,Synthetic
+2026-10-16,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.92,USD,Synthetic
+2026-10-17,ec2-001,EC2,us-east-1,Development,Project-1,6.89,USD,Synthetic
+2026-10-17,s3-001,S3,ca-central-1,Development,Project-1,2.53,USD,Synthetic
+2026-10-17,rds-001,RDS,us-west-2,Development,Project-1,7.1,USD,Synthetic
+2026-10-17,lambda-001,Lambda,us-west-2,Development,Project-1,1.39,USD,Synthetic
+2026-10-17,ebs-001,EBS,us-west-2,Development,Project-1,3.48,USD,Synthetic
+2026-10-17,ec2-002,EC2,ca-central-1,E-commerce,Project-2,33.27,USD,Synthetic
+2026-10-17,s3-002,S3,us-east-1,E-commerce,Project-2,7.21,USD,Synthetic
+2026-10-17,rds-002,RDS,ca-central-1,E-commerce,Project-2,15.66,USD,Synthetic
+2026-10-17,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.96,USD,Synthetic
+2026-10-17,ebs-002,EBS,us-east-1,E-commerce,Project-2,8.4,USD,Synthetic
+2026-10-17,ec2-003,EC2,us-west-2,Analytics,Project-3,15.99,USD,Synthetic
+2026-10-17,s3-003,S3,ca-central-1,Analytics,Project-3,5.1,USD,Synthetic
+2026-10-17,rds-003,RDS,ca-central-1,Analytics,Project-3,9.98,USD,Synthetic
+2026-10-17,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.65,USD,Synthetic
+2026-10-17,ebs-003,EBS,ca-central-1,Analytics,Project-3,4.6,USD,Synthetic
+2026-10-17,ec2-004,EC2,ca-central-1,Customer Services,Project-4,5.78,USD,Synthetic
+2026-10-17,s3-004,S3,us-west-2,Customer Services,Project-4,2.15,USD,Synthetic
+2026-10-17,rds-004,RDS,us-east-1,Customer Services,Project-4,5.33,USD,Synthetic
+2026-10-17,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.66,USD,Synthetic
+2026-10-17,ebs-004,EBS,us-west-2,Customer Services,Project-4,1.91,USD,Synthetic
+2026-10-17,ec2-005,EC2,us-west-2,IT Operations,Project-5,4.86,USD,Synthetic
+2026-10-17,s3-005,S3,us-west-2,IT Operations,Project-5,1.82,USD,Synthetic
+2026-10-17,rds-005,RDS,us-east-1,IT Operations,Project-5,4.86,USD,Synthetic
+2026-10-17,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.73,USD,Synthetic
+2026-10-17,ebs-005,EBS,ca-central-1,IT Operations,Project-5,3.2,USD,Synthetic
+2026-10-18,ec2-001,EC2,us-east-1,Development,Project-1,6.69,USD,Synthetic
+2026-10-18,s3-001,S3,ca-central-1,Development,Project-1,3.76,USD,Synthetic
+2026-10-18,rds-001,RDS,us-west-2,Development,Project-1,5.44,USD,Synthetic
+2026-10-18,lambda-001,Lambda,us-west-2,Development,Project-1,1.04,USD,Synthetic
+2026-10-18,ebs-001,EBS,us-west-2,Development,Project-1,4.29,USD,Synthetic
+2026-10-18,ec2-002,EC2,ca-central-1,E-commerce,Project-2,36.3,USD,Synthetic
+2026-10-18,s3-002,S3,us-east-1,E-commerce,Project-2,12.87,USD,Synthetic
+2026-10-18,rds-002,RDS,ca-central-1,E-commerce,Project-2,13.21,USD,Synthetic
+2026-10-18,lambda-002,Lambda,us-east-1,E-commerce,Project-2,2.71,USD,Synthetic
+2026-10-18,ebs-002,EBS,us-east-1,E-commerce,Project-2,11.29,USD,Synthetic
+2026-10-18,ec2-003,EC2,us-west-2,Analytics,Project-3,11.51,USD,Synthetic
+2026-10-18,s3-003,S3,ca-central-1,Analytics,Project-3,5.93,USD,Synthetic
+2026-10-18,rds-003,RDS,ca-central-1,Analytics,Project-3,8.87,USD,Synthetic
+2026-10-18,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.76,USD,Synthetic
+2026-10-18,ebs-003,EBS,ca-central-1,Analytics,Project-3,6.27,USD,Synthetic
+2026-10-18,ec2-004,EC2,ca-central-1,Customer Services,Project-4,8.31,USD,Synthetic
+2026-10-18,s3-004,S3,us-west-2,Customer Services,Project-4,1.79,USD,Synthetic
+2026-10-18,rds-004,RDS,us-east-1,Customer Services,Project-4,3.06,USD,Synthetic
+2026-10-18,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.97,USD,Synthetic
+2026-10-18,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.68,USD,Synthetic
+2026-10-18,ec2-005,EC2,us-west-2,IT Operations,Project-5,5.24,USD,Synthetic
+2026-10-18,s3-005,S3,us-west-2,IT Operations,Project-5,2.23,USD,Synthetic
+2026-10-18,rds-005,RDS,us-east-1,IT Operations,Project-5,4.68,USD,Synthetic
+2026-10-18,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.97,USD,Synthetic
+2026-10-18,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.47,USD,Synthetic
+2026-10-19,ec2-001,EC2,us-east-1,Development,Project-1,8.29,USD,Synthetic
+2026-10-19,s3-001,S3,ca-central-1,Development,Project-1,2.83,USD,Synthetic
+2026-10-19,rds-001,RDS,us-west-2,Development,Project-1,5.73,USD,Synthetic
+2026-10-19,lambda-001,Lambda,us-west-2,Development,Project-1,0.98,USD,Synthetic
+2026-10-19,ebs-001,EBS,us-west-2,Development,Project-1,3.54,USD,Synthetic
+2026-10-19,ec2-002,EC2,ca-central-1,E-commerce,Project-2,30.52,USD,Synthetic
+2026-10-19,s3-002,S3,us-east-1,E-commerce,Project-2,7.01,USD,Synthetic
+2026-10-19,rds-002,RDS,ca-central-1,E-commerce,Project-2,10.9,USD,Synthetic
+2026-10-19,lambda-002,Lambda,us-east-1,E-commerce,Project-2,2.69,USD,Synthetic
+2026-10-19,ebs-002,EBS,us-east-1,E-commerce,Project-2,13.02,USD,Synthetic
+2026-10-19,ec2-003,EC2,us-west-2,Analytics,Project-3,14.96,USD,Synthetic
+2026-10-19,s3-003,S3,ca-central-1,Analytics,Project-3,3.89,USD,Synthetic
+2026-10-19,rds-003,RDS,ca-central-1,Analytics,Project-3,10.83,USD,Synthetic
+2026-10-19,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.66,USD,Synthetic
+2026-10-19,ebs-003,EBS,ca-central-1,Analytics,Project-3,4.99,USD,Synthetic
+2026-10-19,ec2-004,EC2,ca-central-1,Customer Services,Project-4,9.47,USD,Synthetic
+2026-10-19,s3-004,S3,us-west-2,Customer Services,Project-4,1.86,USD,Synthetic
+2026-10-19,rds-004,RDS,us-east-1,Customer Services,Project-4,3.6,USD,Synthetic
+2026-10-19,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.96,USD,Synthetic
+2026-10-19,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.12,USD,Synthetic
+2026-10-19,ec2-005,EC2,us-west-2,IT Operations,Project-5,7.13,USD,Synthetic
+2026-10-19,s3-005,S3,us-west-2,IT Operations,Project-5,1.89,USD,Synthetic
+2026-10-19,rds-005,RDS,us-east-1,IT Operations,Project-5,2.82,USD,Synthetic
+2026-10-19,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.62,USD,Synthetic
+2026-10-19,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.24,USD,Synthetic
+2026-10-20,ec2-001,EC2,us-east-1,Development,Project-1,6.94,USD,Synthetic
+2026-10-20,s3-001,S3,ca-central-1,Development,Project-1,2.5,USD,Synthetic
+2026-10-20,rds-001,RDS,us-west-2,Development,Project-1,7.1,USD,Synthetic
+2026-10-20,lambda-001,Lambda,us-west-2,Development,Project-1,0.98,USD,Synthetic
+2026-10-20,ebs-001,EBS,us-west-2,Development,Project-1,3.05,USD,Synthetic
+2026-10-20,ec2-002,EC2,ca-central-1,E-commerce,Project-2,18.49,USD,Synthetic
+2026-10-20,s3-002,S3,us-east-1,E-commerce,Project-2,9.13,USD,Synthetic
+2026-10-20,rds-002,RDS,ca-central-1,E-commerce,Project-2,14.09,USD,Synthetic
+2026-10-20,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.65,USD,Synthetic
+2026-10-20,ebs-002,EBS,us-east-1,E-commerce,Project-2,8.02,USD,Synthetic
+2026-10-20,ec2-003,EC2,us-west-2,Analytics,Project-3,17.31,USD,Synthetic
+2026-10-20,s3-003,S3,ca-central-1,Analytics,Project-3,6.64,USD,Synthetic
+2026-10-20,rds-003,RDS,ca-central-1,Analytics,Project-3,6.05,USD,Synthetic
+2026-10-20,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.22,USD,Synthetic
+2026-10-20,ebs-003,EBS,ca-central-1,Analytics,Project-3,3.68,USD,Synthetic
+2026-10-20,ec2-004,EC2,ca-central-1,Customer Services,Project-4,7.84,USD,Synthetic
+2026-10-20,s3-004,S3,us-west-2,Customer Services,Project-4,1.98,USD,Synthetic
+2026-10-20,rds-004,RDS,us-east-1,Customer Services,Project-4,5.65,USD,Synthetic
+2026-10-20,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.07,USD,Synthetic
+2026-10-20,ebs-004,EBS,us-west-2,Customer Services,Project-4,3.33,USD,Synthetic
+2026-10-20,ec2-005,EC2,us-west-2,IT Operations,Project-5,6.44,USD,Synthetic
+2026-10-20,s3-005,S3,us-west-2,IT Operations,Project-5,3.21,USD,Synthetic
+2026-10-20,rds-005,RDS,us-east-1,IT Operations,Project-5,2.67,USD,Synthetic
+2026-10-20,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.73,USD,Synthetic
+2026-10-20,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.07,USD,Synthetic
+2026-10-21,ec2-001,EC2,us-east-1,Development,Project-1,11.93,USD,Synthetic
+2026-10-21,s3-001,S3,ca-central-1,Development,Project-1,3.57,USD,Synthetic
+2026-10-21,rds-001,RDS,us-west-2,Development,Project-1,6.88,USD,Synthetic
+2026-10-21,lambda-001,Lambda,us-west-2,Development,Project-1,0.86,USD,Synthetic
+2026-10-21,ebs-001,EBS,us-west-2,Development,Project-1,4.55,USD,Synthetic
+2026-10-21,ec2-002,EC2,ca-central-1,E-commerce,Project-2,27.07,USD,Synthetic
+2026-10-21,s3-002,S3,us-east-1,E-commerce,Project-2,10.12,USD,Synthetic
+2026-10-21,rds-002,RDS,ca-central-1,E-commerce,Project-2,22.63,USD,Synthetic
+2026-10-21,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.1,USD,Synthetic
+2026-10-21,ebs-002,EBS,us-east-1,E-commerce,Project-2,9.42,USD,Synthetic
+2026-10-21,ec2-003,EC2,us-west-2,Analytics,Project-3,14.37,USD,Synthetic
+2026-10-21,s3-003,S3,ca-central-1,Analytics,Project-3,3.73,USD,Synthetic
+2026-10-21,rds-003,RDS,ca-central-1,Analytics,Project-3,7.39,USD,Synthetic
+2026-10-21,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.32,USD,Synthetic
+2026-10-21,ebs-003,EBS,ca-central-1,Analytics,Project-3,3.64,USD,Synthetic
+2026-10-21,ec2-004,EC2,ca-central-1,Customer Services,Project-4,9.12,USD,Synthetic
+2026-10-21,s3-004,S3,us-west-2,Customer Services,Project-4,2.88,USD,Synthetic
+2026-10-21,rds-004,RDS,us-east-1,Customer Services,Project-4,4.06,USD,Synthetic
+2026-10-21,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.84,USD,Synthetic
+2026-10-21,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.58,USD,Synthetic
+2026-10-21,ec2-005,EC2,us-west-2,IT Operations,Project-5,6.92,USD,Synthetic
+2026-10-21,s3-005,S3,us-west-2,IT Operations,Project-5,3.09,USD,Synthetic
+2026-10-21,rds-005,RDS,us-east-1,IT Operations,Project-5,5.17,USD,Synthetic
+2026-10-21,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.73,USD,Synthetic
+2026-10-21,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.08,USD,Synthetic
+2026-10-22,ec2-001,EC2,us-east-1,Development,Project-1,8.72,USD,Synthetic
+2026-10-22,s3-001,S3,ca-central-1,Development,Project-1,3.55,USD,Synthetic
+2026-10-22,rds-001,RDS,us-west-2,Development,Project-1,5.49,USD,Synthetic
+2026-10-22,lambda-001,Lambda,us-west-2,Development,Project-1,1.26,USD,Synthetic
+2026-10-22,ebs-001,EBS,us-west-2,Development,Project-1,3.52,USD,Synthetic
+2026-10-22,ec2-002,EC2,ca-central-1,E-commerce,Project-2,23.63,USD,Synthetic
+2026-10-22,s3-002,S3,us-east-1,E-commerce,Project-2,9.04,USD,Synthetic
+2026-10-22,rds-002,RDS,ca-central-1,E-commerce,Project-2,15.47,USD,Synthetic
+2026-10-22,lambda-002,Lambda,us-east-1,E-commerce,Project-2,2.41,USD,Synthetic
+2026-10-22,ebs-002,EBS,us-east-1,E-commerce,Project-2,7.74,USD,Synthetic
+2026-10-22,ec2-003,EC2,us-west-2,Analytics,Project-3,15.71,USD,Synthetic
+2026-10-22,s3-003,S3,ca-central-1,Analytics,Project-3,4.68,USD,Synthetic
+2026-10-22,rds-003,RDS,ca-central-1,Analytics,Project-3,6.74,USD,Synthetic
+2026-10-22,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.77,USD,Synthetic
+2026-10-22,ebs-003,EBS,ca-central-1,Analytics,Project-3,6.01,USD,Synthetic
+2026-10-22,ec2-004,EC2,ca-central-1,Customer Services,Project-4,5.97,USD,Synthetic
+2026-10-22,s3-004,S3,us-west-2,Customer Services,Project-4,3.34,USD,Synthetic
+2026-10-22,rds-004,RDS,us-east-1,Customer Services,Project-4,5.9,USD,Synthetic
+2026-10-22,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.97,USD,Synthetic
+2026-10-22,ebs-004,EBS,us-west-2,Customer Services,Project-4,3.04,USD,Synthetic
+2026-10-22,ec2-005,EC2,us-west-2,IT Operations,Project-5,4.3,USD,Synthetic
+2026-10-22,s3-005,S3,us-west-2,IT Operations,Project-5,3.13,USD,Synthetic
+2026-10-22,rds-005,RDS,us-east-1,IT Operations,Project-5,3.65,USD,Synthetic
+2026-10-22,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,1.03,USD,Synthetic
+2026-10-22,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.5,USD,Synthetic
+2026-10-23,ec2-001,EC2,us-east-1,Development,Project-1,5.84,USD,Synthetic
+2026-10-23,s3-001,S3,ca-central-1,Development,Project-1,2.27,USD,Synthetic
+2026-10-23,rds-001,RDS,us-west-2,Development,Project-1,6.37,USD,Synthetic
+2026-10-23,lambda-001,Lambda,us-west-2,Development,Project-1,1.18,USD,Synthetic
+2026-10-23,ebs-001,EBS,us-west-2,Development,Project-1,2.24,USD,Synthetic
+2026-10-23,ec2-002,EC2,ca-central-1,E-commerce,Project-2,31.81,USD,Synthetic
+2026-10-23,s3-002,S3,us-east-1,E-commerce,Project-2,12.72,USD,Synthetic
+2026-10-23,rds-002,RDS,ca-central-1,E-commerce,Project-2,16.89,USD,Synthetic
+2026-10-23,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.3,USD,Synthetic
+2026-10-23,ebs-002,EBS,us-east-1,E-commerce,Project-2,6.57,USD,Synthetic
+2026-10-23,ec2-003,EC2,us-west-2,Analytics,Project-3,16.32,USD,Synthetic
+2026-10-23,s3-003,S3,ca-central-1,Analytics,Project-3,4.47,USD,Synthetic
+2026-10-23,rds-003,RDS,ca-central-1,Analytics,Project-3,10.76,USD,Synthetic
+2026-10-23,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.54,USD,Synthetic
+2026-10-23,ebs-003,EBS,ca-central-1,Analytics,Project-3,5.32,USD,Synthetic
+2026-10-23,ec2-004,EC2,ca-central-1,Customer Services,Project-4,6.04,USD,Synthetic
+2026-10-23,s3-004,S3,us-west-2,Customer Services,Project-4,2.05,USD,Synthetic
+2026-10-23,rds-004,RDS,us-east-1,Customer Services,Project-4,5.4,USD,Synthetic
+2026-10-23,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.9,USD,Synthetic
+2026-10-23,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.78,USD,Synthetic
+2026-10-23,ec2-005,EC2,us-west-2,IT Operations,Project-5,8.42,USD,Synthetic
+2026-10-23,s3-005,S3,us-west-2,IT Operations,Project-5,3.16,USD,Synthetic
+2026-10-23,rds-005,RDS,us-east-1,IT Operations,Project-5,4.96,USD,Synthetic
+2026-10-23,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.61,USD,Synthetic
+2026-10-23,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.53,USD,Synthetic
+2026-10-24,ec2-001,EC2,us-east-1,Development,Project-1,11.47,USD,Synthetic
+2026-10-24,s3-001,S3,ca-central-1,Development,Project-1,3.08,USD,Synthetic
+2026-10-24,rds-001,RDS,us-west-2,Development,Project-1,4.04,USD,Synthetic
+2026-10-24,lambda-001,Lambda,us-west-2,Development,Project-1,1.38,USD,Synthetic
+2026-10-24,ebs-001,EBS,us-west-2,Development,Project-1,3.34,USD,Synthetic
+2026-10-24,ec2-002,EC2,ca-central-1,E-commerce,Project-2,28.34,USD,Synthetic
+2026-10-24,s3-002,S3,us-east-1,E-commerce,Project-2,13.66,USD,Synthetic
+2026-10-24,rds-002,RDS,ca-central-1,E-commerce,Project-2,18.23,USD,Synthetic
+2026-10-24,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.21,USD,Synthetic
+2026-10-24,ebs-002,EBS,us-east-1,E-commerce,Project-2,9.22,USD,Synthetic
+2026-10-24,ec2-003,EC2,us-west-2,Analytics,Project-3,12.75,USD,Synthetic
+2026-10-24,s3-003,S3,ca-central-1,Analytics,Project-3,3.7,USD,Synthetic
+2026-10-24,rds-003,RDS,ca-central-1,Analytics,Project-3,10.25,USD,Synthetic
+2026-10-24,lambda-003,Lambda,ca-central-1,Analytics,Project-3,2.1,USD,Synthetic
+2026-10-24,ebs-003,EBS,ca-central-1,Analytics,Project-3,4.3,USD,Synthetic
+2026-10-24,ec2-004,EC2,ca-central-1,Customer Services,Project-4,6.21,USD,Synthetic
+2026-10-24,s3-004,S3,us-west-2,Customer Services,Project-4,3.43,USD,Synthetic
+2026-10-24,rds-004,RDS,us-east-1,Customer Services,Project-4,2.98,USD,Synthetic
+2026-10-24,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.92,USD,Synthetic
+2026-10-24,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.64,USD,Synthetic
+2026-10-24,ec2-005,EC2,us-west-2,IT Operations,Project-5,7.18,USD,Synthetic
+2026-10-24,s3-005,S3,us-west-2,IT Operations,Project-5,1.8,USD,Synthetic
+2026-10-24,rds-005,RDS,us-east-1,IT Operations,Project-5,4.43,USD,Synthetic
+2026-10-24,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.72,USD,Synthetic
+2026-10-24,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.57,USD,Synthetic
+2026-10-25,ec2-001,EC2,us-east-1,Development,Project-1,6.07,USD,Synthetic
+2026-10-25,s3-001,S3,ca-central-1,Development,Project-1,3.29,USD,Synthetic
+2026-10-25,rds-001,RDS,us-west-2,Development,Project-1,5.73,USD,Synthetic
+2026-10-25,lambda-001,Lambda,us-west-2,Development,Project-1,0.9,USD,Synthetic
+2026-10-25,ebs-001,EBS,us-west-2,Development,Project-1,2.52,USD,Synthetic
+2026-10-25,ec2-002,EC2,ca-central-1,E-commerce,Project-2,21.07,USD,Synthetic
+2026-10-25,s3-002,S3,us-east-1,E-commerce,Project-2,9.03,USD,Synthetic
+2026-10-25,rds-002,RDS,ca-central-1,E-commerce,Project-2,12.06,USD,Synthetic
+2026-10-25,lambda-002,Lambda,us-east-1,E-commerce,Project-2,4.47,USD,Synthetic
+2026-10-25,ebs-002,EBS,us-east-1,E-commerce,Project-2,9.47,USD,Synthetic
+2026-10-25,ec2-003,EC2,us-west-2,Analytics,Project-3,16.54,USD,Synthetic
+2026-10-25,s3-003,S3,ca-central-1,Analytics,Project-3,6.8,USD,Synthetic
+2026-10-25,rds-003,RDS,ca-central-1,Analytics,Project-3,5.93,USD,Synthetic
+2026-10-25,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.88,USD,Synthetic
+2026-10-25,ebs-003,EBS,ca-central-1,Analytics,Project-3,6.43,USD,Synthetic
+2026-10-25,ec2-004,EC2,ca-central-1,Customer Services,Project-4,7.92,USD,Synthetic
+2026-10-25,s3-004,S3,us-west-2,Customer Services,Project-4,2.57,USD,Synthetic
+2026-10-25,rds-004,RDS,us-east-1,Customer Services,Project-4,4.29,USD,Synthetic
+2026-10-25,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.6,USD,Synthetic
+2026-10-25,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.78,USD,Synthetic
+2026-10-25,ec2-005,EC2,us-west-2,IT Operations,Project-5,8.55,USD,Synthetic
+2026-10-25,s3-005,S3,us-west-2,IT Operations,Project-5,3.15,USD,Synthetic
+2026-10-25,rds-005,RDS,us-east-1,IT Operations,Project-5,2.65,USD,Synthetic
+2026-10-25,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.91,USD,Synthetic
+2026-10-25,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.04,USD,Synthetic
+2026-10-26,ec2-001,EC2,us-east-1,Development,Project-1,11.63,USD,Synthetic
+2026-10-26,s3-001,S3,ca-central-1,Development,Project-1,2.29,USD,Synthetic
+2026-10-26,rds-001,RDS,us-west-2,Development,Project-1,7.4,USD,Synthetic
+2026-10-26,lambda-001,Lambda,us-west-2,Development,Project-1,1.4,USD,Synthetic
+2026-10-26,ebs-001,EBS,us-west-2,Development,Project-1,2.46,USD,Synthetic
+2026-10-26,ec2-002,EC2,ca-central-1,E-commerce,Project-2,18.58,USD,Synthetic
+2026-10-26,s3-002,S3,us-east-1,E-commerce,Project-2,12.59,USD,Synthetic
+2026-10-26,rds-002,RDS,ca-central-1,E-commerce,Project-2,12.77,USD,Synthetic
+2026-10-26,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.47,USD,Synthetic
+2026-10-26,ebs-002,EBS,us-east-1,E-commerce,Project-2,13.18,USD,Synthetic
+2026-10-26,ec2-003,EC2,us-west-2,Analytics,Project-3,14.2,USD,Synthetic
+2026-10-26,s3-003,S3,ca-central-1,Analytics,Project-3,4.71,USD,Synthetic
+2026-10-26,rds-003,RDS,ca-central-1,Analytics,Project-3,8.14,USD,Synthetic
+2026-10-26,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.17,USD,Synthetic
+2026-10-26,ebs-003,EBS,ca-central-1,Analytics,Project-3,6.78,USD,Synthetic
+2026-10-26,ec2-004,EC2,ca-central-1,Customer Services,Project-4,6.25,USD,Synthetic
+2026-10-26,s3-004,S3,us-west-2,Customer Services,Project-4,2.11,USD,Synthetic
+2026-10-26,rds-004,RDS,us-east-1,Customer Services,Project-4,3.83,USD,Synthetic
+2026-10-26,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.2,USD,Synthetic
+2026-10-26,ebs-004,EBS,us-west-2,Customer Services,Project-4,1.92,USD,Synthetic
+2026-10-26,ec2-005,EC2,us-west-2,IT Operations,Project-5,7.98,USD,Synthetic
+2026-10-26,s3-005,S3,us-west-2,IT Operations,Project-5,2.72,USD,Synthetic
+2026-10-26,rds-005,RDS,us-east-1,IT Operations,Project-5,4.88,USD,Synthetic
+2026-10-26,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,1.06,USD,Synthetic
+2026-10-26,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.95,USD,Synthetic
+2026-10-27,ec2-001,EC2,us-east-1,Development,Project-1,11.89,USD,Synthetic
+2026-10-27,s3-001,S3,ca-central-1,Development,Project-1,2.48,USD,Synthetic
+2026-10-27,rds-001,RDS,us-west-2,Development,Project-1,6.84,USD,Synthetic
+2026-10-27,lambda-001,Lambda,us-west-2,Development,Project-1,1.17,USD,Synthetic
+2026-10-27,ebs-001,EBS,us-west-2,Development,Project-1,3.49,USD,Synthetic
+2026-10-27,ec2-002,EC2,ca-central-1,E-commerce,Project-2,34.82,USD,Synthetic
+2026-10-27,s3-002,S3,us-east-1,E-commerce,Project-2,13.59,USD,Synthetic
+2026-10-27,rds-002,RDS,ca-central-1,E-commerce,Project-2,19.41,USD,Synthetic
+2026-10-27,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.35,USD,Synthetic
+2026-10-27,ebs-002,EBS,us-east-1,E-commerce,Project-2,9.84,USD,Synthetic
+2026-10-27,ec2-003,EC2,us-west-2,Analytics,Project-3,12.45,USD,Synthetic
+2026-10-27,s3-003,S3,ca-central-1,Analytics,Project-3,4.58,USD,Synthetic
+2026-10-27,rds-003,RDS,ca-central-1,Analytics,Project-3,7.81,USD,Synthetic
+2026-10-27,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.2,USD,Synthetic
+2026-10-27,ebs-003,EBS,ca-central-1,Analytics,Project-3,3.55,USD,Synthetic
+2026-10-27,ec2-004,EC2,ca-central-1,Customer Services,Project-4,8.67,USD,Synthetic
+2026-10-27,s3-004,S3,us-west-2,Customer Services,Project-4,2.61,USD,Synthetic
+2026-10-27,rds-004,RDS,us-east-1,Customer Services,Project-4,5.91,USD,Synthetic
+2026-10-27,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.98,USD,Synthetic
+2026-10-27,ebs-004,EBS,us-west-2,Customer Services,Project-4,1.81,USD,Synthetic
+2026-10-27,ec2-005,EC2,us-west-2,IT Operations,Project-5,4.78,USD,Synthetic
+2026-10-27,s3-005,S3,us-west-2,IT Operations,Project-5,1.87,USD,Synthetic
+2026-10-27,rds-005,RDS,us-east-1,IT Operations,Project-5,5.29,USD,Synthetic
+2026-10-27,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.63,USD,Synthetic
+2026-10-27,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.4,USD,Synthetic
+2026-10-28,ec2-001,EC2,us-east-1,Development,Project-1,11.85,USD,Synthetic
+2026-10-28,s3-001,S3,ca-central-1,Development,Project-1,4.54,USD,Synthetic
+2026-10-28,rds-001,RDS,us-west-2,Development,Project-1,4.58,USD,Synthetic
+2026-10-28,lambda-001,Lambda,us-west-2,Development,Project-1,0.77,USD,Synthetic
+2026-10-28,ebs-001,EBS,us-west-2,Development,Project-1,2.55,USD,Synthetic
+2026-10-28,ec2-002,EC2,ca-central-1,E-commerce,Project-2,18.65,USD,Synthetic
+2026-10-28,s3-002,S3,us-east-1,E-commerce,Project-2,7.95,USD,Synthetic
+2026-10-28,rds-002,RDS,ca-central-1,E-commerce,Project-2,17.76,USD,Synthetic
+2026-10-28,lambda-002,Lambda,us-east-1,E-commerce,Project-2,4.38,USD,Synthetic
+2026-10-28,ebs-002,EBS,us-east-1,E-commerce,Project-2,10.43,USD,Synthetic
+2026-10-28,ec2-003,EC2,us-west-2,Analytics,Project-3,14.77,USD,Synthetic
+2026-10-28,s3-003,S3,ca-central-1,Analytics,Project-3,4.0,USD,Synthetic
+2026-10-28,rds-003,RDS,ca-central-1,Analytics,Project-3,10.29,USD,Synthetic
+2026-10-28,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.84,USD,Synthetic
+2026-10-28,ebs-003,EBS,ca-central-1,Analytics,Project-3,6.4,USD,Synthetic
+2026-10-28,ec2-004,EC2,ca-central-1,Customer Services,Project-4,9.54,USD,Synthetic
+2026-10-28,s3-004,S3,us-west-2,Customer Services,Project-4,2.42,USD,Synthetic
+2026-10-28,rds-004,RDS,us-east-1,Customer Services,Project-4,3.2,USD,Synthetic
+2026-10-28,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.73,USD,Synthetic
+2026-10-28,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.59,USD,Synthetic
+2026-10-28,ec2-005,EC2,us-west-2,IT Operations,Project-5,8.34,USD,Synthetic
+2026-10-28,s3-005,S3,us-west-2,IT Operations,Project-5,2.16,USD,Synthetic
+2026-10-28,rds-005,RDS,us-east-1,IT Operations,Project-5,4.72,USD,Synthetic
+2026-10-28,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.81,USD,Synthetic
+2026-10-28,ebs-005,EBS,ca-central-1,IT Operations,Project-5,1.83,USD,Synthetic
+2026-10-29,ec2-001,EC2,us-east-1,Development,Project-1,7.88,USD,Synthetic
+2026-10-29,s3-001,S3,ca-central-1,Development,Project-1,3.76,USD,Synthetic
+2026-10-29,rds-001,RDS,us-west-2,Development,Project-1,6.34,USD,Synthetic
+2026-10-29,lambda-001,Lambda,us-west-2,Development,Project-1,1.08,USD,Synthetic
+2026-10-29,ebs-001,EBS,us-west-2,Development,Project-1,2.73,USD,Synthetic
+2026-10-29,ec2-002,EC2,ca-central-1,E-commerce,Project-2,31.39,USD,Synthetic
+2026-10-29,s3-002,S3,us-east-1,E-commerce,Project-2,7.76,USD,Synthetic
+2026-10-29,rds-002,RDS,ca-central-1,E-commerce,Project-2,22.22,USD,Synthetic
+2026-10-29,lambda-002,Lambda,us-east-1,E-commerce,Project-2,2.63,USD,Synthetic
+2026-10-29,ebs-002,EBS,us-east-1,E-commerce,Project-2,7.31,USD,Synthetic
+2026-10-29,ec2-003,EC2,us-west-2,Analytics,Project-3,13.53,USD,Synthetic
+2026-10-29,s3-003,S3,ca-central-1,Analytics,Project-3,5.15,USD,Synthetic
+2026-10-29,rds-003,RDS,ca-central-1,Analytics,Project-3,8.52,USD,Synthetic
+2026-10-29,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.62,USD,Synthetic
+2026-10-29,ebs-003,EBS,ca-central-1,Analytics,Project-3,6.88,USD,Synthetic
+2026-10-29,ec2-004,EC2,ca-central-1,Customer Services,Project-4,7.15,USD,Synthetic
+2026-10-29,s3-004,S3,us-west-2,Customer Services,Project-4,2.67,USD,Synthetic
+2026-10-29,rds-004,RDS,us-east-1,Customer Services,Project-4,4.26,USD,Synthetic
+2026-10-29,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.62,USD,Synthetic
+2026-10-29,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.89,USD,Synthetic
+2026-10-29,ec2-005,EC2,us-west-2,IT Operations,Project-5,5.09,USD,Synthetic
+2026-10-29,s3-005,S3,us-west-2,IT Operations,Project-5,2.6,USD,Synthetic
+2026-10-29,rds-005,RDS,us-east-1,IT Operations,Project-5,2.68,USD,Synthetic
+2026-10-29,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,1.06,USD,Synthetic
+2026-10-29,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.32,USD,Synthetic
+2026-10-30,ec2-001,EC2,us-east-1,Development,Project-1,11.59,USD,Synthetic
+2026-10-30,s3-001,S3,ca-central-1,Development,Project-1,3.33,USD,Synthetic
+2026-10-30,rds-001,RDS,us-west-2,Development,Project-1,3.87,USD,Synthetic
+2026-10-30,lambda-001,Lambda,us-west-2,Development,Project-1,1.39,USD,Synthetic
+2026-10-30,ebs-001,EBS,us-west-2,Development,Project-1,3.75,USD,Synthetic
+2026-10-30,ec2-002,EC2,ca-central-1,E-commerce,Project-2,32.55,USD,Synthetic
+2026-10-30,s3-002,S3,us-east-1,E-commerce,Project-2,9.64,USD,Synthetic
+2026-10-30,rds-002,RDS,ca-central-1,E-commerce,Project-2,18.6,USD,Synthetic
+2026-10-30,lambda-002,Lambda,us-east-1,E-commerce,Project-2,4.25,USD,Synthetic
+2026-10-30,ebs-002,EBS,us-east-1,E-commerce,Project-2,11.11,USD,Synthetic
+2026-10-30,ec2-003,EC2,us-west-2,Analytics,Project-3,12.07,USD,Synthetic
+2026-10-30,s3-003,S3,ca-central-1,Analytics,Project-3,5.67,USD,Synthetic
+2026-10-30,rds-003,RDS,ca-central-1,Analytics,Project-3,9.51,USD,Synthetic
+2026-10-30,lambda-003,Lambda,ca-central-1,Analytics,Project-3,2.25,USD,Synthetic
+2026-10-30,ebs-003,EBS,ca-central-1,Analytics,Project-3,4.61,USD,Synthetic
+2026-10-30,ec2-004,EC2,ca-central-1,Customer Services,Project-4,6.84,USD,Synthetic
+2026-10-30,s3-004,S3,us-west-2,Customer Services,Project-4,3.31,USD,Synthetic
+2026-10-30,rds-004,RDS,us-east-1,Customer Services,Project-4,4.53,USD,Synthetic
+2026-10-30,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.06,USD,Synthetic
+2026-10-30,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.63,USD,Synthetic
+2026-10-30,ec2-005,EC2,us-west-2,IT Operations,Project-5,5.04,USD,Synthetic
+2026-10-30,s3-005,S3,us-west-2,IT Operations,Project-5,2.79,USD,Synthetic
+2026-10-30,rds-005,RDS,us-east-1,IT Operations,Project-5,2.91,USD,Synthetic
+2026-10-30,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.62,USD,Synthetic
+2026-10-30,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.59,USD,Synthetic
+2026-10-31,ec2-001,EC2,us-east-1,Development,Project-1,10.63,USD,Synthetic
+2026-10-31,s3-001,S3,ca-central-1,Development,Project-1,4.34,USD,Synthetic
+2026-10-31,rds-001,RDS,us-west-2,Development,Project-1,4.73,USD,Synthetic
+2026-10-31,lambda-001,Lambda,us-west-2,Development,Project-1,0.82,USD,Synthetic
+2026-10-31,ebs-001,EBS,us-west-2,Development,Project-1,4.49,USD,Synthetic
+2026-10-31,ec2-002,EC2,ca-central-1,E-commerce,Project-2,20.41,USD,Synthetic
+2026-10-31,s3-002,S3,us-east-1,E-commerce,Project-2,7.97,USD,Synthetic
+2026-10-31,rds-002,RDS,ca-central-1,E-commerce,Project-2,14.41,USD,Synthetic
+2026-10-31,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.46,USD,Synthetic
+2026-10-31,ebs-002,EBS,us-east-1,E-commerce,Project-2,12.94,USD,Synthetic
+2026-10-31,ec2-003,EC2,us-west-2,Analytics,Project-3,16.07,USD,Synthetic
+2026-10-31,s3-003,S3,ca-central-1,Analytics,Project-3,5.84,USD,Synthetic
+2026-10-31,rds-003,RDS,ca-central-1,Analytics,Project-3,6.5,USD,Synthetic
+2026-10-31,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.52,USD,Synthetic
+2026-10-31,ebs-003,EBS,ca-central-1,Analytics,Project-3,5.0,USD,Synthetic
+2026-10-31,ec2-004,EC2,ca-central-1,Customer Services,Project-4,5.41,USD,Synthetic
+2026-10-31,s3-004,S3,us-west-2,Customer Services,Project-4,2.27,USD,Synthetic
+2026-10-31,rds-004,RDS,us-east-1,Customer Services,Project-4,3.9,USD,Synthetic
+2026-10-31,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.66,USD,Synthetic
+2026-10-31,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.81,USD,Synthetic
+2026-10-31,ec2-005,EC2,us-west-2,IT Operations,Project-5,7.25,USD,Synthetic
+2026-10-31,s3-005,S3,us-west-2,IT Operations,Project-5,1.64,USD,Synthetic
+2026-10-31,rds-005,RDS,us-east-1,IT Operations,Project-5,3.9,USD,Synthetic
+2026-10-31,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.95,USD,Synthetic
+2026-10-31,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.79,USD,Synthetic
+2026-11-01,ec2-001,EC2,us-east-1,Development,Project-1,11.43,USD,Synthetic
+2026-11-01,s3-001,S3,ca-central-1,Development,Project-1,3.37,USD,Synthetic
+2026-11-01,rds-001,RDS,us-west-2,Development,Project-1,7.17,USD,Synthetic
+2026-11-01,lambda-001,Lambda,us-west-2,Development,Project-1,0.95,USD,Synthetic
+2026-11-01,ebs-001,EBS,us-west-2,Development,Project-1,3.15,USD,Synthetic
+2026-11-01,ec2-002,EC2,ca-central-1,E-commerce,Project-2,21.53,USD,Synthetic
+2026-11-01,s3-002,S3,us-east-1,E-commerce,Project-2,10.26,USD,Synthetic
+2026-11-01,rds-002,RDS,ca-central-1,E-commerce,Project-2,16.15,USD,Synthetic
+2026-11-01,lambda-002,Lambda,us-east-1,E-commerce,Project-2,2.85,USD,Synthetic
+2026-11-01,ebs-002,EBS,us-east-1,E-commerce,Project-2,12.39,USD,Synthetic
+2026-11-01,ec2-003,EC2,us-west-2,Analytics,Project-3,12.14,USD,Synthetic
+2026-11-01,s3-003,S3,ca-central-1,Analytics,Project-3,4.4,USD,Synthetic
+2026-11-01,rds-003,RDS,ca-central-1,Analytics,Project-3,6.44,USD,Synthetic
+2026-11-01,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.67,USD,Synthetic
+2026-11-01,ebs-003,EBS,ca-central-1,Analytics,Project-3,4.51,USD,Synthetic
+2026-11-01,ec2-004,EC2,ca-central-1,Customer Services,Project-4,6.77,USD,Synthetic
+2026-11-01,s3-004,S3,us-west-2,Customer Services,Project-4,2.27,USD,Synthetic
+2026-11-01,rds-004,RDS,us-east-1,Customer Services,Project-4,5.54,USD,Synthetic
+2026-11-01,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.22,USD,Synthetic
+2026-11-01,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.8,USD,Synthetic
+2026-11-01,ec2-005,EC2,us-west-2,IT Operations,Project-5,7.2,USD,Synthetic
+2026-11-01,s3-005,S3,us-west-2,IT Operations,Project-5,3.09,USD,Synthetic
+2026-11-01,rds-005,RDS,us-east-1,IT Operations,Project-5,5.54,USD,Synthetic
+2026-11-01,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.88,USD,Synthetic
+2026-11-01,ebs-005,EBS,ca-central-1,IT Operations,Project-5,3.13,USD,Synthetic
+2026-11-02,ec2-001,EC2,us-east-1,Development,Project-1,12.06,USD,Synthetic
+2026-11-02,s3-001,S3,ca-central-1,Development,Project-1,4.23,USD,Synthetic
+2026-11-02,rds-001,RDS,us-west-2,Development,Project-1,5.67,USD,Synthetic
+2026-11-02,lambda-001,Lambda,us-west-2,Development,Project-1,0.82,USD,Synthetic
+2026-11-02,ebs-001,EBS,us-west-2,Development,Project-1,2.29,USD,Synthetic
+2026-11-02,ec2-002,EC2,ca-central-1,E-commerce,Project-2,27.54,USD,Synthetic
+2026-11-02,s3-002,S3,us-east-1,E-commerce,Project-2,10.46,USD,Synthetic
+2026-11-02,rds-002,RDS,ca-central-1,E-commerce,Project-2,16.34,USD,Synthetic
+2026-11-02,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.67,USD,Synthetic
+2026-11-02,ebs-002,EBS,us-east-1,E-commerce,Project-2,10.89,USD,Synthetic
+2026-11-02,ec2-003,EC2,us-west-2,Analytics,Project-3,17.37,USD,Synthetic
+2026-11-02,s3-003,S3,ca-central-1,Analytics,Project-3,3.78,USD,Synthetic
+2026-11-02,rds-003,RDS,ca-central-1,Analytics,Project-3,7.03,USD,Synthetic
+2026-11-02,lambda-003,Lambda,ca-central-1,Analytics,Project-3,2.12,USD,Synthetic
+2026-11-02,ebs-003,EBS,ca-central-1,Analytics,Project-3,6.55,USD,Synthetic
+2026-11-02,ec2-004,EC2,ca-central-1,Customer Services,Project-4,10.11,USD,Synthetic
+2026-11-02,s3-004,S3,us-west-2,Customer Services,Project-4,3.55,USD,Synthetic
+2026-11-02,rds-004,RDS,us-east-1,Customer Services,Project-4,5.97,USD,Synthetic
+2026-11-02,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.81,USD,Synthetic
+2026-11-02,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.6,USD,Synthetic
+2026-11-02,ec2-005,EC2,us-west-2,IT Operations,Project-5,5.45,USD,Synthetic
+2026-11-02,s3-005,S3,us-west-2,IT Operations,Project-5,2.64,USD,Synthetic
+2026-11-02,rds-005,RDS,us-east-1,IT Operations,Project-5,5.36,USD,Synthetic
+2026-11-02,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.73,USD,Synthetic
+2026-11-02,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.55,USD,Synthetic
+2026-11-03,ec2-001,EC2,us-east-1,Development,Project-1,7.98,USD,Synthetic
+2026-11-03,s3-001,S3,ca-central-1,Development,Project-1,2.67,USD,Synthetic
+2026-11-03,rds-001,RDS,us-west-2,Development,Project-1,4.56,USD,Synthetic
+2026-11-03,lambda-001,Lambda,us-west-2,Development,Project-1,0.8,USD,Synthetic
+2026-11-03,ebs-001,EBS,us-west-2,Development,Project-1,4.62,USD,Synthetic
+2026-11-03,ec2-002,EC2,ca-central-1,E-commerce,Project-2,26.06,USD,Synthetic
+2026-11-03,s3-002,S3,us-east-1,E-commerce,Project-2,13.01,USD,Synthetic
+2026-11-03,rds-002,RDS,ca-central-1,E-commerce,Project-2,19.77,USD,Synthetic
+2026-11-03,lambda-002,Lambda,us-east-1,E-commerce,Project-2,2.73,USD,Synthetic
+2026-11-03,ebs-002,EBS,us-east-1,E-commerce,Project-2,8.07,USD,Synthetic
+2026-11-03,ec2-003,EC2,us-west-2,Analytics,Project-3,17.12,USD,Synthetic
+2026-11-03,s3-003,S3,ca-central-1,Analytics,Project-3,4.37,USD,Synthetic
+2026-11-03,rds-003,RDS,ca-central-1,Analytics,Project-3,11.33,USD,Synthetic
+2026-11-03,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.3,USD,Synthetic
+2026-11-03,ebs-003,EBS,ca-central-1,Analytics,Project-3,5.92,USD,Synthetic
+2026-11-03,ec2-004,EC2,ca-central-1,Customer Services,Project-4,9.14,USD,Synthetic
+2026-11-03,s3-004,S3,us-west-2,Customer Services,Project-4,2.27,USD,Synthetic
+2026-11-03,rds-004,RDS,us-east-1,Customer Services,Project-4,3.92,USD,Synthetic
+2026-11-03,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.24,USD,Synthetic
+2026-11-03,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.33,USD,Synthetic
+2026-11-03,ec2-005,EC2,us-west-2,IT Operations,Project-5,6.21,USD,Synthetic
+2026-11-03,s3-005,S3,us-west-2,IT Operations,Project-5,2.33,USD,Synthetic
+2026-11-03,rds-005,RDS,us-east-1,IT Operations,Project-5,3.36,USD,Synthetic
+2026-11-03,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.98,USD,Synthetic
+2026-11-03,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.93,USD,Synthetic
+2026-11-04,ec2-001,EC2,us-east-1,Development,Project-1,8.52,USD,Synthetic
+2026-11-04,s3-001,S3,ca-central-1,Development,Project-1,4.34,USD,Synthetic
+2026-11-04,rds-001,RDS,us-west-2,Development,Project-1,4.64,USD,Synthetic
+2026-11-04,lambda-001,Lambda,us-west-2,Development,Project-1,0.75,USD,Synthetic
+2026-11-04,ebs-001,EBS,us-west-2,Development,Project-1,3.68,USD,Synthetic
+2026-11-04,ec2-002,EC2,ca-central-1,E-commerce,Project-2,37.88,USD,Synthetic
+2026-11-04,s3-002,S3,us-east-1,E-commerce,Project-2,7.04,USD,Synthetic
+2026-11-04,rds-002,RDS,ca-central-1,E-commerce,Project-2,13.85,USD,Synthetic
+2026-11-04,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.55,USD,Synthetic
+2026-11-04,ebs-002,EBS,us-east-1,E-commerce,Project-2,12.82,USD,Synthetic
+2026-11-04,ec2-003,EC2,us-west-2,Analytics,Project-3,9.89,USD,Synthetic
+2026-11-04,s3-003,S3,ca-central-1,Analytics,Project-3,4.86,USD,Synthetic
+2026-11-04,rds-003,RDS,ca-central-1,Analytics,Project-3,10.29,USD,Synthetic
+2026-11-04,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.59,USD,Synthetic
+2026-11-04,ebs-003,EBS,ca-central-1,Analytics,Project-3,4.08,USD,Synthetic
+2026-11-04,ec2-004,EC2,ca-central-1,Customer Services,Project-4,5.84,USD,Synthetic
+2026-11-04,s3-004,S3,us-west-2,Customer Services,Project-4,2.62,USD,Synthetic
+2026-11-04,rds-004,RDS,us-east-1,Customer Services,Project-4,4.6,USD,Synthetic
+2026-11-04,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.17,USD,Synthetic
+2026-11-04,ebs-004,EBS,us-west-2,Customer Services,Project-4,3.08,USD,Synthetic
+2026-11-04,ec2-005,EC2,us-west-2,IT Operations,Project-5,7.42,USD,Synthetic
+2026-11-04,s3-005,S3,us-west-2,IT Operations,Project-5,3.3,USD,Synthetic
+2026-11-04,rds-005,RDS,us-east-1,IT Operations,Project-5,3.83,USD,Synthetic
+2026-11-04,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.76,USD,Synthetic
+2026-11-04,ebs-005,EBS,ca-central-1,IT Operations,Project-5,3.19,USD,Synthetic
+2026-11-05,ec2-001,EC2,us-east-1,Development,Project-1,7.64,USD,Synthetic
+2026-11-05,s3-001,S3,ca-central-1,Development,Project-1,4.07,USD,Synthetic
+2026-11-05,rds-001,RDS,us-west-2,Development,Project-1,6.89,USD,Synthetic
+2026-11-05,lambda-001,Lambda,us-west-2,Development,Project-1,0.83,USD,Synthetic
+2026-11-05,ebs-001,EBS,us-west-2,Development,Project-1,3.42,USD,Synthetic
+2026-11-05,ec2-002,EC2,ca-central-1,E-commerce,Project-2,22.01,USD,Synthetic
+2026-11-05,s3-002,S3,us-east-1,E-commerce,Project-2,8.14,USD,Synthetic
+2026-11-05,rds-002,RDS,ca-central-1,E-commerce,Project-2,17.05,USD,Synthetic
+2026-11-05,lambda-002,Lambda,us-east-1,E-commerce,Project-2,2.97,USD,Synthetic
+2026-11-05,ebs-002,EBS,us-east-1,E-commerce,Project-2,12.72,USD,Synthetic
+2026-11-05,ec2-003,EC2,us-west-2,Analytics,Project-3,18.08,USD,Synthetic
+2026-11-05,s3-003,S3,ca-central-1,Analytics,Project-3,6.39,USD,Synthetic
+2026-11-05,rds-003,RDS,ca-central-1,Analytics,Project-3,7.29,USD,Synthetic
+2026-11-05,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.47,USD,Synthetic
+2026-11-05,ebs-003,EBS,ca-central-1,Analytics,Project-3,4.33,USD,Synthetic
+2026-11-05,ec2-004,EC2,ca-central-1,Customer Services,Project-4,5.52,USD,Synthetic
+2026-11-05,s3-004,S3,us-west-2,Customer Services,Project-4,3.69,USD,Synthetic
+2026-11-05,rds-004,RDS,us-east-1,Customer Services,Project-4,4.34,USD,Synthetic
+2026-11-05,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.75,USD,Synthetic
+2026-11-05,ebs-004,EBS,us-west-2,Customer Services,Project-4,3.49,USD,Synthetic
+2026-11-05,ec2-005,EC2,us-west-2,IT Operations,Project-5,6.06,USD,Synthetic
+2026-11-05,s3-005,S3,us-west-2,IT Operations,Project-5,1.64,USD,Synthetic
+2026-11-05,rds-005,RDS,us-east-1,IT Operations,Project-5,3.1,USD,Synthetic
+2026-11-05,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.9,USD,Synthetic
+2026-11-05,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.95,USD,Synthetic
+2026-11-06,ec2-001,EC2,us-east-1,Development,Project-1,7.41,USD,Synthetic
+2026-11-06,s3-001,S3,ca-central-1,Development,Project-1,4.54,USD,Synthetic
+2026-11-06,rds-001,RDS,us-west-2,Development,Project-1,7.3,USD,Synthetic
+2026-11-06,lambda-001,Lambda,us-west-2,Development,Project-1,1.46,USD,Synthetic
+2026-11-06,ebs-001,EBS,us-west-2,Development,Project-1,2.82,USD,Synthetic
+2026-11-06,ec2-002,EC2,ca-central-1,E-commerce,Project-2,19.01,USD,Synthetic
+2026-11-06,s3-002,S3,us-east-1,E-commerce,Project-2,13.26,USD,Synthetic
+2026-11-06,rds-002,RDS,ca-central-1,E-commerce,Project-2,15.07,USD,Synthetic
+2026-11-06,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.8,USD,Synthetic
+2026-11-06,ebs-002,EBS,us-east-1,E-commerce,Project-2,12.45,USD,Synthetic
+2026-11-06,ec2-003,EC2,us-west-2,Analytics,Project-3,10.28,USD,Synthetic
+2026-11-06,s3-003,S3,ca-central-1,Analytics,Project-3,6.3,USD,Synthetic
+2026-11-06,rds-003,RDS,ca-central-1,Analytics,Project-3,11.49,USD,Synthetic
+2026-11-06,lambda-003,Lambda,ca-central-1,Analytics,Project-3,2.04,USD,Synthetic
+2026-11-06,ebs-003,EBS,ca-central-1,Analytics,Project-3,5.03,USD,Synthetic
+2026-11-06,ec2-004,EC2,ca-central-1,Customer Services,Project-4,9.48,USD,Synthetic
+2026-11-06,s3-004,S3,us-west-2,Customer Services,Project-4,2.85,USD,Synthetic
+2026-11-06,rds-004,RDS,us-east-1,Customer Services,Project-4,5.48,USD,Synthetic
+2026-11-06,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.15,USD,Synthetic
+2026-11-06,ebs-004,EBS,us-west-2,Customer Services,Project-4,3.3,USD,Synthetic
+2026-11-06,ec2-005,EC2,us-west-2,IT Operations,Project-5,5.54,USD,Synthetic
+2026-11-06,s3-005,S3,us-west-2,IT Operations,Project-5,1.78,USD,Synthetic
+2026-11-06,rds-005,RDS,us-east-1,IT Operations,Project-5,3.32,USD,Synthetic
+2026-11-06,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.82,USD,Synthetic
+2026-11-06,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.46,USD,Synthetic
+2026-11-07,ec2-001,EC2,us-east-1,Development,Project-1,9.88,USD,Synthetic
+2026-11-07,s3-001,S3,ca-central-1,Development,Project-1,3.24,USD,Synthetic
+2026-11-07,rds-001,RDS,us-west-2,Development,Project-1,7.03,USD,Synthetic
+2026-11-07,lambda-001,Lambda,us-west-2,Development,Project-1,1.51,USD,Synthetic
+2026-11-07,ebs-001,EBS,us-west-2,Development,Project-1,2.87,USD,Synthetic
+2026-11-07,ec2-002,EC2,ca-central-1,E-commerce,Project-2,32.73,USD,Synthetic
+2026-11-07,s3-002,S3,us-east-1,E-commerce,Project-2,11.83,USD,Synthetic
+2026-11-07,rds-002,RDS,ca-central-1,E-commerce,Project-2,17.79,USD,Synthetic
+2026-11-07,lambda-002,Lambda,us-east-1,E-commerce,Project-2,2.72,USD,Synthetic
+2026-11-07,ebs-002,EBS,us-east-1,E-commerce,Project-2,12.71,USD,Synthetic
+2026-11-07,ec2-003,EC2,us-west-2,Analytics,Project-3,18.61,USD,Synthetic
+2026-11-07,s3-003,S3,ca-central-1,Analytics,Project-3,6.08,USD,Synthetic
+2026-11-07,rds-003,RDS,ca-central-1,Analytics,Project-3,11.36,USD,Synthetic
+2026-11-07,lambda-003,Lambda,ca-central-1,Analytics,Project-3,2.36,USD,Synthetic
+2026-11-07,ebs-003,EBS,ca-central-1,Analytics,Project-3,4.7,USD,Synthetic
+2026-11-07,ec2-004,EC2,ca-central-1,Customer Services,Project-4,8.2,USD,Synthetic
+2026-11-07,s3-004,S3,us-west-2,Customer Services,Project-4,2.75,USD,Synthetic
+2026-11-07,rds-004,RDS,us-east-1,Customer Services,Project-4,6.29,USD,Synthetic
+2026-11-07,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.66,USD,Synthetic
+2026-11-07,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.62,USD,Synthetic
+2026-11-07,ec2-005,EC2,us-west-2,IT Operations,Project-5,8.29,USD,Synthetic
+2026-11-07,s3-005,S3,us-west-2,IT Operations,Project-5,2.07,USD,Synthetic
+2026-11-07,rds-005,RDS,us-east-1,IT Operations,Project-5,4.92,USD,Synthetic
+2026-11-07,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.75,USD,Synthetic
+2026-11-07,ebs-005,EBS,ca-central-1,IT Operations,Project-5,3.29,USD,Synthetic
+2026-11-08,ec2-001,EC2,us-east-1,Development,Project-1,11.89,USD,Synthetic
+2026-11-08,s3-001,S3,ca-central-1,Development,Project-1,3.0,USD,Synthetic
+2026-11-08,rds-001,RDS,us-west-2,Development,Project-1,6.96,USD,Synthetic
+2026-11-08,lambda-001,Lambda,us-west-2,Development,Project-1,1.03,USD,Synthetic
+2026-11-08,ebs-001,EBS,us-west-2,Development,Project-1,3.77,USD,Synthetic
+2026-11-08,ec2-002,EC2,ca-central-1,E-commerce,Project-2,31.17,USD,Synthetic
+2026-11-08,s3-002,S3,us-east-1,E-commerce,Project-2,12.97,USD,Synthetic
+2026-11-08,rds-002,RDS,ca-central-1,E-commerce,Project-2,11.56,USD,Synthetic
+2026-11-08,lambda-002,Lambda,us-east-1,E-commerce,Project-2,2.8,USD,Synthetic
+2026-11-08,ebs-002,EBS,us-east-1,E-commerce,Project-2,12.09,USD,Synthetic
+2026-11-08,ec2-003,EC2,us-west-2,Analytics,Project-3,14.64,USD,Synthetic
+2026-11-08,s3-003,S3,ca-central-1,Analytics,Project-3,5.23,USD,Synthetic
+2026-11-08,rds-003,RDS,ca-central-1,Analytics,Project-3,5.97,USD,Synthetic
+2026-11-08,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.56,USD,Synthetic
+2026-11-08,ebs-003,EBS,ca-central-1,Analytics,Project-3,6.62,USD,Synthetic
+2026-11-08,ec2-004,EC2,ca-central-1,Customer Services,Project-4,4.96,USD,Synthetic
+2026-11-08,s3-004,S3,us-west-2,Customer Services,Project-4,2.59,USD,Synthetic
+2026-11-08,rds-004,RDS,us-east-1,Customer Services,Project-4,6.15,USD,Synthetic
+2026-11-08,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.63,USD,Synthetic
+2026-11-08,ebs-004,EBS,us-west-2,Customer Services,Project-4,3.3,USD,Synthetic
+2026-11-08,ec2-005,EC2,us-west-2,IT Operations,Project-5,5.4,USD,Synthetic
+2026-11-08,s3-005,S3,us-west-2,IT Operations,Project-5,3.09,USD,Synthetic
+2026-11-08,rds-005,RDS,us-east-1,IT Operations,Project-5,4.8,USD,Synthetic
+2026-11-08,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,1.04,USD,Synthetic
+2026-11-08,ebs-005,EBS,ca-central-1,IT Operations,Project-5,1.95,USD,Synthetic
+2026-11-09,ec2-001,EC2,us-east-1,Development,Project-1,9.54,USD,Synthetic
+2026-11-09,s3-001,S3,ca-central-1,Development,Project-1,4.2,USD,Synthetic
+2026-11-09,rds-001,RDS,us-west-2,Development,Project-1,4.77,USD,Synthetic
+2026-11-09,lambda-001,Lambda,us-west-2,Development,Project-1,0.94,USD,Synthetic
+2026-11-09,ebs-001,EBS,us-west-2,Development,Project-1,2.32,USD,Synthetic
+2026-11-09,ec2-002,EC2,ca-central-1,E-commerce,Project-2,37.17,USD,Synthetic
+2026-11-09,s3-002,S3,us-east-1,E-commerce,Project-2,12.08,USD,Synthetic
+2026-11-09,rds-002,RDS,ca-central-1,E-commerce,Project-2,19.19,USD,Synthetic
+2026-11-09,lambda-002,Lambda,us-east-1,E-commerce,Project-2,4.11,USD,Synthetic
+2026-11-09,ebs-002,EBS,us-east-1,E-commerce,Project-2,10.74,USD,Synthetic
+2026-11-09,ec2-003,EC2,us-west-2,Analytics,Project-3,13.76,USD,Synthetic
+2026-11-09,s3-003,S3,ca-central-1,Analytics,Project-3,5.06,USD,Synthetic
+2026-11-09,rds-003,RDS,ca-central-1,Analytics,Project-3,9.63,USD,Synthetic
+2026-11-09,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.38,USD,Synthetic
+2026-11-09,ebs-003,EBS,ca-central-1,Analytics,Project-3,6.71,USD,Synthetic
+2026-11-09,ec2-004,EC2,ca-central-1,Customer Services,Project-4,9.13,USD,Synthetic
+2026-11-09,s3-004,S3,us-west-2,Customer Services,Project-4,2.5,USD,Synthetic
+2026-11-09,rds-004,RDS,us-east-1,Customer Services,Project-4,4.93,USD,Synthetic
+2026-11-09,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.69,USD,Synthetic
+2026-11-09,ebs-004,EBS,us-west-2,Customer Services,Project-4,3.74,USD,Synthetic
+2026-11-09,ec2-005,EC2,us-west-2,IT Operations,Project-5,8.41,USD,Synthetic
+2026-11-09,s3-005,S3,us-west-2,IT Operations,Project-5,3.19,USD,Synthetic
+2026-11-09,rds-005,RDS,us-east-1,IT Operations,Project-5,3.59,USD,Synthetic
+2026-11-09,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.62,USD,Synthetic
+2026-11-09,ebs-005,EBS,ca-central-1,IT Operations,Project-5,1.95,USD,Synthetic
+2026-11-10,ec2-001,EC2,us-east-1,Development,Project-1,6.6,USD,Synthetic
+2026-11-10,s3-001,S3,ca-central-1,Development,Project-1,2.55,USD,Synthetic
+2026-11-10,rds-001,RDS,us-west-2,Development,Project-1,4.05,USD,Synthetic
+2026-11-10,lambda-001,Lambda,us-west-2,Development,Project-1,1.57,USD,Synthetic
+2026-11-10,ebs-001,EBS,us-west-2,Development,Project-1,2.44,USD,Synthetic
+2026-11-10,ec2-002,EC2,ca-central-1,E-commerce,Project-2,20.65,USD,Synthetic
+2026-11-10,s3-002,S3,us-east-1,E-commerce,Project-2,12.95,USD,Synthetic
+2026-11-10,rds-002,RDS,ca-central-1,E-commerce,Project-2,18.5,USD,Synthetic
+2026-11-10,lambda-002,Lambda,us-east-1,E-commerce,Project-2,4.19,USD,Synthetic
+2026-11-10,ebs-002,EBS,us-east-1,E-commerce,Project-2,11.48,USD,Synthetic
+2026-11-10,ec2-003,EC2,us-west-2,Analytics,Project-3,17.82,USD,Synthetic
+2026-11-10,s3-003,S3,ca-central-1,Analytics,Project-3,5.77,USD,Synthetic
+2026-11-10,rds-003,RDS,ca-central-1,Analytics,Project-3,8.89,USD,Synthetic
+2026-11-10,lambda-003,Lambda,ca-central-1,Analytics,Project-3,2.02,USD,Synthetic
+2026-11-10,ebs-003,EBS,ca-central-1,Analytics,Project-3,5.05,USD,Synthetic
+2026-11-10,ec2-004,EC2,ca-central-1,Customer Services,Project-4,6.65,USD,Synthetic
+2026-11-10,s3-004,S3,us-west-2,Customer Services,Project-4,2.74,USD,Synthetic
+2026-11-10,rds-004,RDS,us-east-1,Customer Services,Project-4,3.57,USD,Synthetic
+2026-11-10,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.13,USD,Synthetic
+2026-11-10,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.32,USD,Synthetic
+2026-11-10,ec2-005,EC2,us-west-2,IT Operations,Project-5,4.92,USD,Synthetic
+2026-11-10,s3-005,S3,us-west-2,IT Operations,Project-5,2.01,USD,Synthetic
+2026-11-10,rds-005,RDS,us-east-1,IT Operations,Project-5,5.08,USD,Synthetic
+2026-11-10,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.72,USD,Synthetic
+2026-11-10,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.78,USD,Synthetic
+2026-11-11,ec2-001,EC2,us-east-1,Development,Project-1,11.71,USD,Synthetic
+2026-11-11,s3-001,S3,ca-central-1,Development,Project-1,2.44,USD,Synthetic
+2026-11-11,rds-001,RDS,us-west-2,Development,Project-1,6.94,USD,Synthetic
+2026-11-11,lambda-001,Lambda,us-west-2,Development,Project-1,1.01,USD,Synthetic
+2026-11-11,ebs-001,EBS,us-west-2,Development,Project-1,2.79,USD,Synthetic
+2026-11-11,ec2-002,EC2,ca-central-1,E-commerce,Project-2,31.78,USD,Synthetic
+2026-11-11,s3-002,S3,us-east-1,E-commerce,Project-2,13.57,USD,Synthetic
+2026-11-11,rds-002,RDS,ca-central-1,E-commerce,Project-2,14.94,USD,Synthetic
+2026-11-11,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.67,USD,Synthetic
+2026-11-11,ebs-002,EBS,us-east-1,E-commerce,Project-2,8.92,USD,Synthetic
+2026-11-11,ec2-003,EC2,us-west-2,Analytics,Project-3,14.54,USD,Synthetic
+2026-11-11,s3-003,S3,ca-central-1,Analytics,Project-3,5.71,USD,Synthetic
+2026-11-11,rds-003,RDS,ca-central-1,Analytics,Project-3,9.44,USD,Synthetic
+2026-11-11,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.9,USD,Synthetic
+2026-11-11,ebs-003,EBS,ca-central-1,Analytics,Project-3,3.88,USD,Synthetic
+2026-11-11,ec2-004,EC2,ca-central-1,Customer Services,Project-4,8.5,USD,Synthetic
+2026-11-11,s3-004,S3,us-west-2,Customer Services,Project-4,3.15,USD,Synthetic
+2026-11-11,rds-004,RDS,us-east-1,Customer Services,Project-4,5.28,USD,Synthetic
+2026-11-11,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.65,USD,Synthetic
+2026-11-11,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.69,USD,Synthetic
+2026-11-11,ec2-005,EC2,us-west-2,IT Operations,Project-5,6.11,USD,Synthetic
+2026-11-11,s3-005,S3,us-west-2,IT Operations,Project-5,1.73,USD,Synthetic
+2026-11-11,rds-005,RDS,us-east-1,IT Operations,Project-5,3.27,USD,Synthetic
+2026-11-11,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.78,USD,Synthetic
+2026-11-11,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.88,USD,Synthetic
+2026-11-12,ec2-001,EC2,us-east-1,Development,Project-1,7.58,USD,Synthetic
+2026-11-12,s3-001,S3,ca-central-1,Development,Project-1,4.32,USD,Synthetic
+2026-11-12,rds-001,RDS,us-west-2,Development,Project-1,6.02,USD,Synthetic
+2026-11-12,lambda-001,Lambda,us-west-2,Development,Project-1,1.38,USD,Synthetic
+2026-11-12,ebs-001,EBS,us-west-2,Development,Project-1,3.43,USD,Synthetic
+2026-11-12,ec2-002,EC2,ca-central-1,E-commerce,Project-2,27.98,USD,Synthetic
+2026-11-12,s3-002,S3,us-east-1,E-commerce,Project-2,11.4,USD,Synthetic
+2026-11-12,rds-002,RDS,ca-central-1,E-commerce,Project-2,22.85,USD,Synthetic
+2026-11-12,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.48,USD,Synthetic
+2026-11-12,ebs-002,EBS,us-east-1,E-commerce,Project-2,10.71,USD,Synthetic
+2026-11-12,ec2-003,EC2,us-west-2,Analytics,Project-3,15.02,USD,Synthetic
+2026-11-12,s3-003,S3,ca-central-1,Analytics,Project-3,6.14,USD,Synthetic
+2026-11-12,rds-003,RDS,ca-central-1,Analytics,Project-3,6.07,USD,Synthetic
+2026-11-12,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.77,USD,Synthetic
+2026-11-12,ebs-003,EBS,ca-central-1,Analytics,Project-3,5.18,USD,Synthetic
+2026-11-12,ec2-004,EC2,ca-central-1,Customer Services,Project-4,9.72,USD,Synthetic
+2026-11-12,s3-004,S3,us-west-2,Customer Services,Project-4,2.79,USD,Synthetic
+2026-11-12,rds-004,RDS,us-east-1,Customer Services,Project-4,4.56,USD,Synthetic
+2026-11-12,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.24,USD,Synthetic
+2026-11-12,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.7,USD,Synthetic
+2026-11-12,ec2-005,EC2,us-west-2,IT Operations,Project-5,5.04,USD,Synthetic
+2026-11-12,s3-005,S3,us-west-2,IT Operations,Project-5,1.95,USD,Synthetic
+2026-11-12,rds-005,RDS,us-east-1,IT Operations,Project-5,2.9,USD,Synthetic
+2026-11-12,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.53,USD,Synthetic
+2026-11-12,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.33,USD,Synthetic
+2026-11-13,ec2-001,EC2,us-east-1,Development,Project-1,11.13,USD,Synthetic
+2026-11-13,s3-001,S3,ca-central-1,Development,Project-1,4.08,USD,Synthetic
+2026-11-13,rds-001,RDS,us-west-2,Development,Project-1,3.88,USD,Synthetic
+2026-11-13,lambda-001,Lambda,us-west-2,Development,Project-1,1.22,USD,Synthetic
+2026-11-13,ebs-001,EBS,us-west-2,Development,Project-1,2.64,USD,Synthetic
+2026-11-13,ec2-002,EC2,ca-central-1,E-commerce,Project-2,36.82,USD,Synthetic
+2026-11-13,s3-002,S3,us-east-1,E-commerce,Project-2,8.01,USD,Synthetic
+2026-11-13,rds-002,RDS,ca-central-1,E-commerce,Project-2,19.08,USD,Synthetic
+2026-11-13,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.07,USD,Synthetic
+2026-11-13,ebs-002,EBS,us-east-1,E-commerce,Project-2,11.56,USD,Synthetic
+2026-11-13,ec2-003,EC2,us-west-2,Analytics,Project-3,13.12,USD,Synthetic
+2026-11-13,s3-003,S3,ca-central-1,Analytics,Project-3,6.22,USD,Synthetic
+2026-11-13,rds-003,RDS,ca-central-1,Analytics,Project-3,7.07,USD,Synthetic
+2026-11-13,lambda-003,Lambda,ca-central-1,Analytics,Project-3,2.26,USD,Synthetic
+2026-11-13,ebs-003,EBS,ca-central-1,Analytics,Project-3,5.25,USD,Synthetic
+2026-11-13,ec2-004,EC2,ca-central-1,Customer Services,Project-4,8.83,USD,Synthetic
+2026-11-13,s3-004,S3,us-west-2,Customer Services,Project-4,3.5,USD,Synthetic
+2026-11-13,rds-004,RDS,us-east-1,Customer Services,Project-4,6.33,USD,Synthetic
+2026-11-13,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.75,USD,Synthetic
+2026-11-13,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.37,USD,Synthetic
+2026-11-13,ec2-005,EC2,us-west-2,IT Operations,Project-5,5.37,USD,Synthetic
+2026-11-13,s3-005,S3,us-west-2,IT Operations,Project-5,2.04,USD,Synthetic
+2026-11-13,rds-005,RDS,us-east-1,IT Operations,Project-5,4.32,USD,Synthetic
+2026-11-13,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,1.1,USD,Synthetic
+2026-11-13,ebs-005,EBS,ca-central-1,IT Operations,Project-5,3.31,USD,Synthetic
+2026-11-14,ec2-001,EC2,us-east-1,Development,Project-1,9.51,USD,Synthetic
+2026-11-14,s3-001,S3,ca-central-1,Development,Project-1,3.85,USD,Synthetic
+2026-11-14,rds-001,RDS,us-west-2,Development,Project-1,7.33,USD,Synthetic
+2026-11-14,lambda-001,Lambda,us-west-2,Development,Project-1,1.53,USD,Synthetic
+2026-11-14,ebs-001,EBS,us-west-2,Development,Project-1,2.76,USD,Synthetic
+2026-11-14,ec2-002,EC2,ca-central-1,E-commerce,Project-2,28.57,USD,Synthetic
+2026-11-14,s3-002,S3,us-east-1,E-commerce,Project-2,13.0,USD,Synthetic
+2026-11-14,rds-002,RDS,ca-central-1,E-commerce,Project-2,15.04,USD,Synthetic
+2026-11-14,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.35,USD,Synthetic
+2026-11-14,ebs-002,EBS,us-east-1,E-commerce,Project-2,14.14,USD,Synthetic
+2026-11-14,ec2-003,EC2,us-west-2,Analytics,Project-3,18.85,USD,Synthetic
+2026-11-14,s3-003,S3,ca-central-1,Analytics,Project-3,6.77,USD,Synthetic
+2026-11-14,rds-003,RDS,ca-central-1,Analytics,Project-3,10.62,USD,Synthetic
+2026-11-14,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.46,USD,Synthetic
+2026-11-14,ebs-003,EBS,ca-central-1,Analytics,Project-3,4.58,USD,Synthetic
+2026-11-14,ec2-004,EC2,ca-central-1,Customer Services,Project-4,7.72,USD,Synthetic
+2026-11-14,s3-004,S3,us-west-2,Customer Services,Project-4,2.92,USD,Synthetic
+2026-11-14,rds-004,RDS,us-east-1,Customer Services,Project-4,4.69,USD,Synthetic
+2026-11-14,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.02,USD,Synthetic
+2026-11-14,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.62,USD,Synthetic
+2026-11-14,ec2-005,EC2,us-west-2,IT Operations,Project-5,7.7,USD,Synthetic
+2026-11-14,s3-005,S3,us-west-2,IT Operations,Project-5,2.16,USD,Synthetic
+2026-11-14,rds-005,RDS,us-east-1,IT Operations,Project-5,3.59,USD,Synthetic
+2026-11-14,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.6,USD,Synthetic
+2026-11-14,ebs-005,EBS,ca-central-1,IT Operations,Project-5,1.91,USD,Synthetic
+2026-11-15,ec2-001,EC2,us-east-1,Development,Project-1,11.67,USD,Synthetic
+2026-11-15,s3-001,S3,ca-central-1,Development,Project-1,3.37,USD,Synthetic
+2026-11-15,rds-001,RDS,us-west-2,Development,Project-1,4.7,USD,Synthetic
+2026-11-15,lambda-001,Lambda,us-west-2,Development,Project-1,1.38,USD,Synthetic
+2026-11-15,ebs-001,EBS,us-west-2,Development,Project-1,3.63,USD,Synthetic
+2026-11-15,ec2-002,EC2,ca-central-1,E-commerce,Project-2,18.42,USD,Synthetic
+2026-11-15,s3-002,S3,us-east-1,E-commerce,Project-2,9.12,USD,Synthetic
+2026-11-15,rds-002,RDS,ca-central-1,E-commerce,Project-2,13.46,USD,Synthetic
+2026-11-15,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.89,USD,Synthetic
+2026-11-15,ebs-002,EBS,us-east-1,E-commerce,Project-2,8.81,USD,Synthetic
+2026-11-15,ec2-003,EC2,us-west-2,Analytics,Project-3,9.65,USD,Synthetic
+2026-11-15,s3-003,S3,ca-central-1,Analytics,Project-3,3.58,USD,Synthetic
+2026-11-15,rds-003,RDS,ca-central-1,Analytics,Project-3,9.26,USD,Synthetic
+2026-11-15,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.15,USD,Synthetic
+2026-11-15,ebs-003,EBS,ca-central-1,Analytics,Project-3,6.56,USD,Synthetic
+2026-11-15,ec2-004,EC2,ca-central-1,Customer Services,Project-4,5.63,USD,Synthetic
+2026-11-15,s3-004,S3,us-west-2,Customer Services,Project-4,3.01,USD,Synthetic
+2026-11-15,rds-004,RDS,us-east-1,Customer Services,Project-4,4.48,USD,Synthetic
+2026-11-15,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.9,USD,Synthetic
+2026-11-15,ebs-004,EBS,us-west-2,Customer Services,Project-4,1.94,USD,Synthetic
+2026-11-15,ec2-005,EC2,us-west-2,IT Operations,Project-5,7.95,USD,Synthetic
+2026-11-15,s3-005,S3,us-west-2,IT Operations,Project-5,3.14,USD,Synthetic
+2026-11-15,rds-005,RDS,us-east-1,IT Operations,Project-5,2.66,USD,Synthetic
+2026-11-15,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.63,USD,Synthetic
+2026-11-15,ebs-005,EBS,ca-central-1,IT Operations,Project-5,3.16,USD,Synthetic
+2026-11-16,ec2-001,EC2,us-east-1,Development,Project-1,9.66,USD,Synthetic
+2026-11-16,s3-001,S3,ca-central-1,Development,Project-1,2.63,USD,Synthetic
+2026-11-16,rds-001,RDS,us-west-2,Development,Project-1,4.59,USD,Synthetic
+2026-11-16,lambda-001,Lambda,us-west-2,Development,Project-1,1.3,USD,Synthetic
+2026-11-16,ebs-001,EBS,us-west-2,Development,Project-1,4.06,USD,Synthetic
+2026-11-16,ec2-002,EC2,ca-central-1,E-commerce,Project-2,29.99,USD,Synthetic
+2026-11-16,s3-002,S3,us-east-1,E-commerce,Project-2,13.9,USD,Synthetic
+2026-11-16,rds-002,RDS,ca-central-1,E-commerce,Project-2,17.43,USD,Synthetic
+2026-11-16,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.0,USD,Synthetic
+2026-11-16,ebs-002,EBS,us-east-1,E-commerce,Project-2,10.33,USD,Synthetic
+2026-11-16,ec2-003,EC2,us-west-2,Analytics,Project-3,12.6,USD,Synthetic
+2026-11-16,s3-003,S3,ca-central-1,Analytics,Project-3,4.22,USD,Synthetic
+2026-11-16,rds-003,RDS,ca-central-1,Analytics,Project-3,5.91,USD,Synthetic
+2026-11-16,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.57,USD,Synthetic
+2026-11-16,ebs-003,EBS,ca-central-1,Analytics,Project-3,6.04,USD,Synthetic
+2026-11-16,ec2-004,EC2,ca-central-1,Customer Services,Project-4,4.9,USD,Synthetic
+2026-11-16,s3-004,S3,us-west-2,Customer Services,Project-4,2.68,USD,Synthetic
+2026-11-16,rds-004,RDS,us-east-1,Customer Services,Project-4,5.15,USD,Synthetic
+2026-11-16,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.01,USD,Synthetic
+2026-11-16,ebs-004,EBS,us-west-2,Customer Services,Project-4,3.35,USD,Synthetic
+2026-11-16,ec2-005,EC2,us-west-2,IT Operations,Project-5,7.98,USD,Synthetic
+2026-11-16,s3-005,S3,us-west-2,IT Operations,Project-5,2.82,USD,Synthetic
+2026-11-16,rds-005,RDS,us-east-1,IT Operations,Project-5,2.92,USD,Synthetic
+2026-11-16,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.8,USD,Synthetic
+2026-11-16,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.63,USD,Synthetic
+2026-11-17,ec2-001,EC2,us-east-1,Development,Project-1,7.64,USD,Synthetic
+2026-11-17,s3-001,S3,ca-central-1,Development,Project-1,2.36,USD,Synthetic
+2026-11-17,rds-001,RDS,us-west-2,Development,Project-1,4.68,USD,Synthetic
+2026-11-17,lambda-001,Lambda,us-west-2,Development,Project-1,1.13,USD,Synthetic
+2026-11-17,ebs-001,EBS,us-west-2,Development,Project-1,3.28,USD,Synthetic
+2026-11-17,ec2-002,EC2,ca-central-1,E-commerce,Project-2,21.53,USD,Synthetic
+2026-11-17,s3-002,S3,us-east-1,E-commerce,Project-2,12.93,USD,Synthetic
+2026-11-17,rds-002,RDS,ca-central-1,E-commerce,Project-2,22.82,USD,Synthetic
+2026-11-17,lambda-002,Lambda,us-east-1,E-commerce,Project-2,2.75,USD,Synthetic
+2026-11-17,ebs-002,EBS,us-east-1,E-commerce,Project-2,13.72,USD,Synthetic
+2026-11-17,ec2-003,EC2,us-west-2,Analytics,Project-3,9.18,USD,Synthetic
+2026-11-17,s3-003,S3,ca-central-1,Analytics,Project-3,6.84,USD,Synthetic
+2026-11-17,rds-003,RDS,ca-central-1,Analytics,Project-3,11.57,USD,Synthetic
+2026-11-17,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.14,USD,Synthetic
+2026-11-17,ebs-003,EBS,ca-central-1,Analytics,Project-3,6.24,USD,Synthetic
+2026-11-17,ec2-004,EC2,ca-central-1,Customer Services,Project-4,9.97,USD,Synthetic
+2026-11-17,s3-004,S3,us-west-2,Customer Services,Project-4,3.61,USD,Synthetic
+2026-11-17,rds-004,RDS,us-east-1,Customer Services,Project-4,6.24,USD,Synthetic
+2026-11-17,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.97,USD,Synthetic
+2026-11-17,ebs-004,EBS,us-west-2,Customer Services,Project-4,1.96,USD,Synthetic
+2026-11-17,ec2-005,EC2,us-west-2,IT Operations,Project-5,8.17,USD,Synthetic
+2026-11-17,s3-005,S3,us-west-2,IT Operations,Project-5,2.65,USD,Synthetic
+2026-11-17,rds-005,RDS,us-east-1,IT Operations,Project-5,4.42,USD,Synthetic
+2026-11-17,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.77,USD,Synthetic
+2026-11-17,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.58,USD,Synthetic
+2026-11-18,ec2-001,EC2,us-east-1,Development,Project-1,7.02,USD,Synthetic
+2026-11-18,s3-001,S3,ca-central-1,Development,Project-1,4.1,USD,Synthetic
+2026-11-18,rds-001,RDS,us-west-2,Development,Project-1,4.06,USD,Synthetic
+2026-11-18,lambda-001,Lambda,us-west-2,Development,Project-1,1.36,USD,Synthetic
+2026-11-18,ebs-001,EBS,us-west-2,Development,Project-1,4.37,USD,Synthetic
+2026-11-18,ec2-002,EC2,ca-central-1,E-commerce,Project-2,27.45,USD,Synthetic
+2026-11-18,s3-002,S3,us-east-1,E-commerce,Project-2,10.57,USD,Synthetic
+2026-11-18,rds-002,RDS,ca-central-1,E-commerce,Project-2,15.15,USD,Synthetic
+2026-11-18,lambda-002,Lambda,us-east-1,E-commerce,Project-2,4.67,USD,Synthetic
+2026-11-18,ebs-002,EBS,us-east-1,E-commerce,Project-2,12.25,USD,Synthetic
+2026-11-18,ec2-003,EC2,us-west-2,Analytics,Project-3,12.69,USD,Synthetic
+2026-11-18,s3-003,S3,ca-central-1,Analytics,Project-3,4.03,USD,Synthetic
+2026-11-18,rds-003,RDS,ca-central-1,Analytics,Project-3,7.0,USD,Synthetic
+2026-11-18,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.7,USD,Synthetic
+2026-11-18,ebs-003,EBS,ca-central-1,Analytics,Project-3,6.91,USD,Synthetic
+2026-11-18,ec2-004,EC2,ca-central-1,Customer Services,Project-4,8.72,USD,Synthetic
+2026-11-18,s3-004,S3,us-west-2,Customer Services,Project-4,2.23,USD,Synthetic
+2026-11-18,rds-004,RDS,us-east-1,Customer Services,Project-4,5.87,USD,Synthetic
+2026-11-18,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.85,USD,Synthetic
+2026-11-18,ebs-004,EBS,us-west-2,Customer Services,Project-4,3.5,USD,Synthetic
+2026-11-18,ec2-005,EC2,us-west-2,IT Operations,Project-5,5.33,USD,Synthetic
+2026-11-18,s3-005,S3,us-west-2,IT Operations,Project-5,2.66,USD,Synthetic
+2026-11-18,rds-005,RDS,us-east-1,IT Operations,Project-5,5.33,USD,Synthetic
+2026-11-18,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.68,USD,Synthetic
+2026-11-18,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.79,USD,Synthetic
+2026-11-19,ec2-001,EC2,us-east-1,Development,Project-1,12.58,USD,Synthetic
+2026-11-19,s3-001,S3,ca-central-1,Development,Project-1,2.63,USD,Synthetic
+2026-11-19,rds-001,RDS,us-west-2,Development,Project-1,4.12,USD,Synthetic
+2026-11-19,lambda-001,Lambda,us-west-2,Development,Project-1,1.31,USD,Synthetic
+2026-11-19,ebs-001,EBS,us-west-2,Development,Project-1,3.1,USD,Synthetic
+2026-11-19,ec2-002,EC2,ca-central-1,E-commerce,Project-2,19.42,USD,Synthetic
+2026-11-19,s3-002,S3,us-east-1,E-commerce,Project-2,10.31,USD,Synthetic
+2026-11-19,rds-002,RDS,ca-central-1,E-commerce,Project-2,20.67,USD,Synthetic
+2026-11-19,lambda-002,Lambda,us-east-1,E-commerce,Project-2,2.96,USD,Synthetic
+2026-11-19,ebs-002,EBS,us-east-1,E-commerce,Project-2,9.26,USD,Synthetic
+2026-11-19,ec2-003,EC2,us-west-2,Analytics,Project-3,17.46,USD,Synthetic
+2026-11-19,s3-003,S3,ca-central-1,Analytics,Project-3,5.33,USD,Synthetic
+2026-11-19,rds-003,RDS,ca-central-1,Analytics,Project-3,10.89,USD,Synthetic
+2026-11-19,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.68,USD,Synthetic
+2026-11-19,ebs-003,EBS,ca-central-1,Analytics,Project-3,6.95,USD,Synthetic
+2026-11-19,ec2-004,EC2,ca-central-1,Customer Services,Project-4,8.27,USD,Synthetic
+2026-11-19,s3-004,S3,us-west-2,Customer Services,Project-4,2.03,USD,Synthetic
+2026-11-19,rds-004,RDS,us-east-1,Customer Services,Project-4,5.95,USD,Synthetic
+2026-11-19,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.93,USD,Synthetic
+2026-11-19,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.08,USD,Synthetic
+2026-11-19,ec2-005,EC2,us-west-2,IT Operations,Project-5,4.91,USD,Synthetic
+2026-11-19,s3-005,S3,us-west-2,IT Operations,Project-5,2.78,USD,Synthetic
+2026-11-19,rds-005,RDS,us-east-1,IT Operations,Project-5,2.76,USD,Synthetic
+2026-11-19,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.69,USD,Synthetic
+2026-11-19,ebs-005,EBS,ca-central-1,IT Operations,Project-5,1.82,USD,Synthetic
+2026-11-20,ec2-001,EC2,us-east-1,Development,Project-1,8.94,USD,Synthetic
+2026-11-20,s3-001,S3,ca-central-1,Development,Project-1,3.29,USD,Synthetic
+2026-11-20,rds-001,RDS,us-west-2,Development,Project-1,5.92,USD,Synthetic
+2026-11-20,lambda-001,Lambda,us-west-2,Development,Project-1,0.98,USD,Synthetic
+2026-11-20,ebs-001,EBS,us-west-2,Development,Project-1,2.33,USD,Synthetic
+2026-11-20,ec2-002,EC2,ca-central-1,E-commerce,Project-2,30.29,USD,Synthetic
+2026-11-20,s3-002,S3,us-east-1,E-commerce,Project-2,9.55,USD,Synthetic
+2026-11-20,rds-002,RDS,ca-central-1,E-commerce,Project-2,19.39,USD,Synthetic
+2026-11-20,lambda-002,Lambda,us-east-1,E-commerce,Project-2,2.52,USD,Synthetic
+2026-11-20,ebs-002,EBS,us-east-1,E-commerce,Project-2,6.85,USD,Synthetic
+2026-11-20,ec2-003,EC2,us-west-2,Analytics,Project-3,11.48,USD,Synthetic
+2026-11-20,s3-003,S3,ca-central-1,Analytics,Project-3,5.09,USD,Synthetic
+2026-11-20,rds-003,RDS,ca-central-1,Analytics,Project-3,8.09,USD,Synthetic
+2026-11-20,lambda-003,Lambda,ca-central-1,Analytics,Project-3,2.14,USD,Synthetic
+2026-11-20,ebs-003,EBS,ca-central-1,Analytics,Project-3,4.79,USD,Synthetic
+2026-11-20,ec2-004,EC2,ca-central-1,Customer Services,Project-4,7.63,USD,Synthetic
+2026-11-20,s3-004,S3,us-west-2,Customer Services,Project-4,2.99,USD,Synthetic
+2026-11-20,rds-004,RDS,us-east-1,Customer Services,Project-4,3.07,USD,Synthetic
+2026-11-20,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.94,USD,Synthetic
+2026-11-20,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.49,USD,Synthetic
+2026-11-20,ec2-005,EC2,us-west-2,IT Operations,Project-5,6.17,USD,Synthetic
+2026-11-20,s3-005,S3,us-west-2,IT Operations,Project-5,1.75,USD,Synthetic
+2026-11-20,rds-005,RDS,us-east-1,IT Operations,Project-5,4.91,USD,Synthetic
+2026-11-20,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,1.07,USD,Synthetic
+2026-11-20,ebs-005,EBS,ca-central-1,IT Operations,Project-5,1.61,USD,Synthetic
+2026-11-21,ec2-001,EC2,us-east-1,Development,Project-1,10.01,USD,Synthetic
+2026-11-21,s3-001,S3,ca-central-1,Development,Project-1,4.16,USD,Synthetic
+2026-11-21,rds-001,RDS,us-west-2,Development,Project-1,4.94,USD,Synthetic
+2026-11-21,lambda-001,Lambda,us-west-2,Development,Project-1,1.41,USD,Synthetic
+2026-11-21,ebs-001,EBS,us-west-2,Development,Project-1,3.83,USD,Synthetic
+2026-11-21,ec2-002,EC2,ca-central-1,E-commerce,Project-2,36.58,USD,Synthetic
+2026-11-21,s3-002,S3,us-east-1,E-commerce,Project-2,14.11,USD,Synthetic
+2026-11-21,rds-002,RDS,ca-central-1,E-commerce,Project-2,11.78,USD,Synthetic
+2026-11-21,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.36,USD,Synthetic
+2026-11-21,ebs-002,EBS,us-east-1,E-commerce,Project-2,10.85,USD,Synthetic
+2026-11-21,ec2-003,EC2,us-west-2,Analytics,Project-3,10.47,USD,Synthetic
+2026-11-21,s3-003,S3,ca-central-1,Analytics,Project-3,4.64,USD,Synthetic
+2026-11-21,rds-003,RDS,ca-central-1,Analytics,Project-3,11.8,USD,Synthetic
+2026-11-21,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.15,USD,Synthetic
+2026-11-21,ebs-003,EBS,ca-central-1,Analytics,Project-3,5.07,USD,Synthetic
+2026-11-21,ec2-004,EC2,ca-central-1,Customer Services,Project-4,9.29,USD,Synthetic
+2026-11-21,s3-004,S3,us-west-2,Customer Services,Project-4,2.45,USD,Synthetic
+2026-11-21,rds-004,RDS,us-east-1,Customer Services,Project-4,4.6,USD,Synthetic
+2026-11-21,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.25,USD,Synthetic
+2026-11-21,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.75,USD,Synthetic
+2026-11-21,ec2-005,EC2,us-west-2,IT Operations,Project-5,4.81,USD,Synthetic
+2026-11-21,s3-005,S3,us-west-2,IT Operations,Project-5,1.67,USD,Synthetic
+2026-11-21,rds-005,RDS,us-east-1,IT Operations,Project-5,5.38,USD,Synthetic
+2026-11-21,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.68,USD,Synthetic
+2026-11-21,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.46,USD,Synthetic
+2026-11-22,ec2-001,EC2,us-east-1,Development,Project-1,6.6,USD,Synthetic
+2026-11-22,s3-001,S3,ca-central-1,Development,Project-1,3.31,USD,Synthetic
+2026-11-22,rds-001,RDS,us-west-2,Development,Project-1,7.63,USD,Synthetic
+2026-11-22,lambda-001,Lambda,us-west-2,Development,Project-1,1.17,USD,Synthetic
+2026-11-22,ebs-001,EBS,us-west-2,Development,Project-1,4.68,USD,Synthetic
+2026-11-22,ec2-002,EC2,ca-central-1,E-commerce,Project-2,23.18,USD,Synthetic
+2026-11-22,s3-002,S3,us-east-1,E-commerce,Project-2,10.53,USD,Synthetic
+2026-11-22,rds-002,RDS,ca-central-1,E-commerce,Project-2,21.99,USD,Synthetic
+2026-11-22,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.37,USD,Synthetic
+2026-11-22,ebs-002,EBS,us-east-1,E-commerce,Project-2,8.85,USD,Synthetic
+2026-11-22,ec2-003,EC2,us-west-2,Analytics,Project-3,17.55,USD,Synthetic
+2026-11-22,s3-003,S3,ca-central-1,Analytics,Project-3,4.84,USD,Synthetic
+2026-11-22,rds-003,RDS,ca-central-1,Analytics,Project-3,8.94,USD,Synthetic
+2026-11-22,lambda-003,Lambda,ca-central-1,Analytics,Project-3,2.35,USD,Synthetic
+2026-11-22,ebs-003,EBS,ca-central-1,Analytics,Project-3,4.07,USD,Synthetic
+2026-11-22,ec2-004,EC2,ca-central-1,Customer Services,Project-4,6.41,USD,Synthetic
+2026-11-22,s3-004,S3,us-west-2,Customer Services,Project-4,1.86,USD,Synthetic
+2026-11-22,rds-004,RDS,us-east-1,Customer Services,Project-4,4.31,USD,Synthetic
+2026-11-22,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.73,USD,Synthetic
+2026-11-22,ebs-004,EBS,us-west-2,Customer Services,Project-4,3.16,USD,Synthetic
+2026-11-22,ec2-005,EC2,us-west-2,IT Operations,Project-5,5.05,USD,Synthetic
+2026-11-22,s3-005,S3,us-west-2,IT Operations,Project-5,2.76,USD,Synthetic
+2026-11-22,rds-005,RDS,us-east-1,IT Operations,Project-5,3.39,USD,Synthetic
+2026-11-22,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.73,USD,Synthetic
+2026-11-22,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.19,USD,Synthetic
+2026-11-23,ec2-001,EC2,us-east-1,Development,Project-1,10.78,USD,Synthetic
+2026-11-23,s3-001,S3,ca-central-1,Development,Project-1,3.42,USD,Synthetic
+2026-11-23,rds-001,RDS,us-west-2,Development,Project-1,5.26,USD,Synthetic
+2026-11-23,lambda-001,Lambda,us-west-2,Development,Project-1,1.46,USD,Synthetic
+2026-11-23,ebs-001,EBS,us-west-2,Development,Project-1,3.68,USD,Synthetic
+2026-11-23,ec2-002,EC2,ca-central-1,E-commerce,Project-2,22.28,USD,Synthetic
+2026-11-23,s3-002,S3,us-east-1,E-commerce,Project-2,13.5,USD,Synthetic
+2026-11-23,rds-002,RDS,ca-central-1,E-commerce,Project-2,15.53,USD,Synthetic
+2026-11-23,lambda-002,Lambda,us-east-1,E-commerce,Project-2,2.35,USD,Synthetic
+2026-11-23,ebs-002,EBS,us-east-1,E-commerce,Project-2,10.46,USD,Synthetic
+2026-11-23,ec2-003,EC2,us-west-2,Analytics,Project-3,10.24,USD,Synthetic
+2026-11-23,s3-003,S3,ca-central-1,Analytics,Project-3,4.27,USD,Synthetic
+2026-11-23,rds-003,RDS,ca-central-1,Analytics,Project-3,10.29,USD,Synthetic
+2026-11-23,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.29,USD,Synthetic
+2026-11-23,ebs-003,EBS,ca-central-1,Analytics,Project-3,6.4,USD,Synthetic
+2026-11-23,ec2-004,EC2,ca-central-1,Customer Services,Project-4,9.8,USD,Synthetic
+2026-11-23,s3-004,S3,us-west-2,Customer Services,Project-4,3.01,USD,Synthetic
+2026-11-23,rds-004,RDS,us-east-1,Customer Services,Project-4,5.37,USD,Synthetic
+2026-11-23,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.08,USD,Synthetic
+2026-11-23,ebs-004,EBS,us-west-2,Customer Services,Project-4,3.79,USD,Synthetic
+2026-11-23,ec2-005,EC2,us-west-2,IT Operations,Project-5,5.79,USD,Synthetic
+2026-11-23,s3-005,S3,us-west-2,IT Operations,Project-5,1.86,USD,Synthetic
+2026-11-23,rds-005,RDS,us-east-1,IT Operations,Project-5,4.14,USD,Synthetic
+2026-11-23,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.84,USD,Synthetic
+2026-11-23,ebs-005,EBS,ca-central-1,IT Operations,Project-5,1.89,USD,Synthetic
+2026-11-24,ec2-001,EC2,us-east-1,Development,Project-1,10.09,USD,Synthetic
+2026-11-24,s3-001,S3,ca-central-1,Development,Project-1,2.29,USD,Synthetic
+2026-11-24,rds-001,RDS,us-west-2,Development,Project-1,7.62,USD,Synthetic
+2026-11-24,lambda-001,Lambda,us-west-2,Development,Project-1,0.97,USD,Synthetic
+2026-11-24,ebs-001,EBS,us-west-2,Development,Project-1,2.35,USD,Synthetic
+2026-11-24,ec2-002,EC2,ca-central-1,E-commerce,Project-2,20.16,USD,Synthetic
+2026-11-24,s3-002,S3,us-east-1,E-commerce,Project-2,8.55,USD,Synthetic
+2026-11-24,rds-002,RDS,ca-central-1,E-commerce,Project-2,14.67,USD,Synthetic
+2026-11-24,lambda-002,Lambda,us-east-1,E-commerce,Project-2,2.33,USD,Synthetic
+2026-11-24,ebs-002,EBS,us-east-1,E-commerce,Project-2,8.85,USD,Synthetic
+2026-11-24,ec2-003,EC2,us-west-2,Analytics,Project-3,10.93,USD,Synthetic
+2026-11-24,s3-003,S3,ca-central-1,Analytics,Project-3,4.79,USD,Synthetic
+2026-11-24,rds-003,RDS,ca-central-1,Analytics,Project-3,8.03,USD,Synthetic
+2026-11-24,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.55,USD,Synthetic
+2026-11-24,ebs-003,EBS,ca-central-1,Analytics,Project-3,4.6,USD,Synthetic
+2026-11-24,ec2-004,EC2,ca-central-1,Customer Services,Project-4,5.28,USD,Synthetic
+2026-11-24,s3-004,S3,us-west-2,Customer Services,Project-4,1.85,USD,Synthetic
+2026-11-24,rds-004,RDS,us-east-1,Customer Services,Project-4,3.67,USD,Synthetic
+2026-11-24,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.1,USD,Synthetic
+2026-11-24,ebs-004,EBS,us-west-2,Customer Services,Project-4,3.78,USD,Synthetic
+2026-11-24,ec2-005,EC2,us-west-2,IT Operations,Project-5,8.53,USD,Synthetic
+2026-11-24,s3-005,S3,us-west-2,IT Operations,Project-5,2.46,USD,Synthetic
+2026-11-24,rds-005,RDS,us-east-1,IT Operations,Project-5,4.18,USD,Synthetic
+2026-11-24,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.71,USD,Synthetic
+2026-11-24,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.93,USD,Synthetic
+2026-11-25,ec2-001,EC2,us-east-1,Development,Project-1,11.1,USD,Synthetic
+2026-11-25,s3-001,S3,ca-central-1,Development,Project-1,4.36,USD,Synthetic
+2026-11-25,rds-001,RDS,us-west-2,Development,Project-1,7.48,USD,Synthetic
+2026-11-25,lambda-001,Lambda,us-west-2,Development,Project-1,1.11,USD,Synthetic
+2026-11-25,ebs-001,EBS,us-west-2,Development,Project-1,4.17,USD,Synthetic
+2026-11-25,ec2-002,EC2,ca-central-1,E-commerce,Project-2,34.13,USD,Synthetic
+2026-11-25,s3-002,S3,us-east-1,E-commerce,Project-2,9.06,USD,Synthetic
+2026-11-25,rds-002,RDS,ca-central-1,E-commerce,Project-2,22.87,USD,Synthetic
+2026-11-25,lambda-002,Lambda,us-east-1,E-commerce,Project-2,2.49,USD,Synthetic
+2026-11-25,ebs-002,EBS,us-east-1,E-commerce,Project-2,14.21,USD,Synthetic
+2026-11-25,ec2-003,EC2,us-west-2,Analytics,Project-3,16.7,USD,Synthetic
+2026-11-25,s3-003,S3,ca-central-1,Analytics,Project-3,3.72,USD,Synthetic
+2026-11-25,rds-003,RDS,ca-central-1,Analytics,Project-3,9.73,USD,Synthetic
+2026-11-25,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.17,USD,Synthetic
+2026-11-25,ebs-003,EBS,ca-central-1,Analytics,Project-3,6.26,USD,Synthetic
+2026-11-25,ec2-004,EC2,ca-central-1,Customer Services,Project-4,9.06,USD,Synthetic
+2026-11-25,s3-004,S3,us-west-2,Customer Services,Project-4,3.0,USD,Synthetic
+2026-11-25,rds-004,RDS,us-east-1,Customer Services,Project-4,5.86,USD,Synthetic
+2026-11-25,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.67,USD,Synthetic
+2026-11-25,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.35,USD,Synthetic
+2026-11-25,ec2-005,EC2,us-west-2,IT Operations,Project-5,6.13,USD,Synthetic
+2026-11-25,s3-005,S3,us-west-2,IT Operations,Project-5,1.65,USD,Synthetic
+2026-11-25,rds-005,RDS,us-east-1,IT Operations,Project-5,3.93,USD,Synthetic
+2026-11-25,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.68,USD,Synthetic
+2026-11-25,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.26,USD,Synthetic
+2026-11-26,ec2-001,EC2,us-east-1,Development,Project-1,8.83,USD,Synthetic
+2026-11-26,s3-001,S3,ca-central-1,Development,Project-1,4.45,USD,Synthetic
+2026-11-26,rds-001,RDS,us-west-2,Development,Project-1,4.88,USD,Synthetic
+2026-11-26,lambda-001,Lambda,us-west-2,Development,Project-1,1.49,USD,Synthetic
+2026-11-26,ebs-001,EBS,us-west-2,Development,Project-1,3.31,USD,Synthetic
+2026-11-26,ec2-002,EC2,ca-central-1,E-commerce,Project-2,24.56,USD,Synthetic
+2026-11-26,s3-002,S3,us-east-1,E-commerce,Project-2,10.52,USD,Synthetic
+2026-11-26,rds-002,RDS,ca-central-1,E-commerce,Project-2,16.47,USD,Synthetic
+2026-11-26,lambda-002,Lambda,us-east-1,E-commerce,Project-2,2.89,USD,Synthetic
+2026-11-26,ebs-002,EBS,us-east-1,E-commerce,Project-2,10.52,USD,Synthetic
+2026-11-26,ec2-003,EC2,us-west-2,Analytics,Project-3,10.52,USD,Synthetic
+2026-11-26,s3-003,S3,ca-central-1,Analytics,Project-3,4.69,USD,Synthetic
+2026-11-26,rds-003,RDS,ca-central-1,Analytics,Project-3,9.16,USD,Synthetic
+2026-11-26,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.64,USD,Synthetic
+2026-11-26,ebs-003,EBS,ca-central-1,Analytics,Project-3,6.46,USD,Synthetic
+2026-11-26,ec2-004,EC2,ca-central-1,Customer Services,Project-4,6.17,USD,Synthetic
+2026-11-26,s3-004,S3,us-west-2,Customer Services,Project-4,3.74,USD,Synthetic
+2026-11-26,rds-004,RDS,us-east-1,Customer Services,Project-4,5.62,USD,Synthetic
+2026-11-26,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.25,USD,Synthetic
+2026-11-26,ebs-004,EBS,us-west-2,Customer Services,Project-4,3.48,USD,Synthetic
+2026-11-26,ec2-005,EC2,us-west-2,IT Operations,Project-5,4.86,USD,Synthetic
+2026-11-26,s3-005,S3,us-west-2,IT Operations,Project-5,2.5,USD,Synthetic
+2026-11-26,rds-005,RDS,us-east-1,IT Operations,Project-5,3.12,USD,Synthetic
+2026-11-26,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,1.0,USD,Synthetic
+2026-11-26,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.6,USD,Synthetic
+2026-11-27,ec2-001,EC2,us-east-1,Development,Project-1,7.76,USD,Synthetic
+2026-11-27,s3-001,S3,ca-central-1,Development,Project-1,4.57,USD,Synthetic
+2026-11-27,rds-001,RDS,us-west-2,Development,Project-1,4.23,USD,Synthetic
+2026-11-27,lambda-001,Lambda,us-west-2,Development,Project-1,1.22,USD,Synthetic
+2026-11-27,ebs-001,EBS,us-west-2,Development,Project-1,4.05,USD,Synthetic
+2026-11-27,ec2-002,EC2,ca-central-1,E-commerce,Project-2,19.18,USD,Synthetic
+2026-11-27,s3-002,S3,us-east-1,E-commerce,Project-2,11.23,USD,Synthetic
+2026-11-27,rds-002,RDS,ca-central-1,E-commerce,Project-2,21.45,USD,Synthetic
+2026-11-27,lambda-002,Lambda,us-east-1,E-commerce,Project-2,2.42,USD,Synthetic
+2026-11-27,ebs-002,EBS,us-east-1,E-commerce,Project-2,10.59,USD,Synthetic
+2026-11-27,ec2-003,EC2,us-west-2,Analytics,Project-3,11.59,USD,Synthetic
+2026-11-27,s3-003,S3,ca-central-1,Analytics,Project-3,5.86,USD,Synthetic
+2026-11-27,rds-003,RDS,ca-central-1,Analytics,Project-3,6.37,USD,Synthetic
+2026-11-27,lambda-003,Lambda,ca-central-1,Analytics,Project-3,2.3,USD,Synthetic
+2026-11-27,ebs-003,EBS,ca-central-1,Analytics,Project-3,6.73,USD,Synthetic
+2026-11-27,ec2-004,EC2,ca-central-1,Customer Services,Project-4,5.79,USD,Synthetic
+2026-11-27,s3-004,S3,us-west-2,Customer Services,Project-4,2.45,USD,Synthetic
+2026-11-27,rds-004,RDS,us-east-1,Customer Services,Project-4,4.96,USD,Synthetic
+2026-11-27,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.08,USD,Synthetic
+2026-11-27,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.69,USD,Synthetic
+2026-11-27,ec2-005,EC2,us-west-2,IT Operations,Project-5,4.93,USD,Synthetic
+2026-11-27,s3-005,S3,us-west-2,IT Operations,Project-5,1.76,USD,Synthetic
+2026-11-27,rds-005,RDS,us-east-1,IT Operations,Project-5,5.54,USD,Synthetic
+2026-11-27,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.79,USD,Synthetic
+2026-11-27,ebs-005,EBS,ca-central-1,IT Operations,Project-5,3.1,USD,Synthetic
+2026-11-28,ec2-001,EC2,us-east-1,Development,Project-1,9.22,USD,Synthetic
+2026-11-28,s3-001,S3,ca-central-1,Development,Project-1,4.56,USD,Synthetic
+2026-11-28,rds-001,RDS,us-west-2,Development,Project-1,4.12,USD,Synthetic
+2026-11-28,lambda-001,Lambda,us-west-2,Development,Project-1,0.85,USD,Synthetic
+2026-11-28,ebs-001,EBS,us-west-2,Development,Project-1,4.57,USD,Synthetic
+2026-11-28,ec2-002,EC2,ca-central-1,E-commerce,Project-2,36.95,USD,Synthetic
+2026-11-28,s3-002,S3,us-east-1,E-commerce,Project-2,9.11,USD,Synthetic
+2026-11-28,rds-002,RDS,ca-central-1,E-commerce,Project-2,15.69,USD,Synthetic
+2026-11-28,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.38,USD,Synthetic
+2026-11-28,ebs-002,EBS,us-east-1,E-commerce,Project-2,9.87,USD,Synthetic
+2026-11-28,ec2-003,EC2,us-west-2,Analytics,Project-3,10.9,USD,Synthetic
+2026-11-28,s3-003,S3,ca-central-1,Analytics,Project-3,6.74,USD,Synthetic
+2026-11-28,rds-003,RDS,ca-central-1,Analytics,Project-3,7.21,USD,Synthetic
+2026-11-28,lambda-003,Lambda,ca-central-1,Analytics,Project-3,2.01,USD,Synthetic
+2026-11-28,ebs-003,EBS,ca-central-1,Analytics,Project-3,3.63,USD,Synthetic
+2026-11-28,ec2-004,EC2,ca-central-1,Customer Services,Project-4,5.01,USD,Synthetic
+2026-11-28,s3-004,S3,us-west-2,Customer Services,Project-4,3.11,USD,Synthetic
+2026-11-28,rds-004,RDS,us-east-1,Customer Services,Project-4,4.13,USD,Synthetic
+2026-11-28,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.04,USD,Synthetic
+2026-11-28,ebs-004,EBS,us-west-2,Customer Services,Project-4,1.99,USD,Synthetic
+2026-11-28,ec2-005,EC2,us-west-2,IT Operations,Project-5,8.63,USD,Synthetic
+2026-11-28,s3-005,S3,us-west-2,IT Operations,Project-5,2.88,USD,Synthetic
+2026-11-28,rds-005,RDS,us-east-1,IT Operations,Project-5,5.18,USD,Synthetic
+2026-11-28,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,0.6,USD,Synthetic
+2026-11-28,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.14,USD,Synthetic
+2026-11-29,ec2-001,EC2,us-east-1,Development,Project-1,8.46,USD,Synthetic
+2026-11-29,s3-001,S3,ca-central-1,Development,Project-1,3.59,USD,Synthetic
+2026-11-29,rds-001,RDS,us-west-2,Development,Project-1,4.99,USD,Synthetic
+2026-11-29,lambda-001,Lambda,us-west-2,Development,Project-1,0.8,USD,Synthetic
+2026-11-29,ebs-001,EBS,us-west-2,Development,Project-1,3.17,USD,Synthetic
+2026-11-29,ec2-002,EC2,ca-central-1,E-commerce,Project-2,23.09,USD,Synthetic
+2026-11-29,s3-002,S3,us-east-1,E-commerce,Project-2,9.64,USD,Synthetic
+2026-11-29,rds-002,RDS,ca-central-1,E-commerce,Project-2,13.71,USD,Synthetic
+2026-11-29,lambda-002,Lambda,us-east-1,E-commerce,Project-2,2.9,USD,Synthetic
+2026-11-29,ebs-002,EBS,us-east-1,E-commerce,Project-2,11.45,USD,Synthetic
+2026-11-29,ec2-003,EC2,us-west-2,Analytics,Project-3,12.88,USD,Synthetic
+2026-11-29,s3-003,S3,ca-central-1,Analytics,Project-3,4.67,USD,Synthetic
+2026-11-29,rds-003,RDS,ca-central-1,Analytics,Project-3,8.96,USD,Synthetic
+2026-11-29,lambda-003,Lambda,ca-central-1,Analytics,Project-3,2.09,USD,Synthetic
+2026-11-29,ebs-003,EBS,ca-central-1,Analytics,Project-3,4.8,USD,Synthetic
+2026-11-29,ec2-004,EC2,ca-central-1,Customer Services,Project-4,7.93,USD,Synthetic
+2026-11-29,s3-004,S3,us-west-2,Customer Services,Project-4,3.73,USD,Synthetic
+2026-11-29,rds-004,RDS,us-east-1,Customer Services,Project-4,4.74,USD,Synthetic
+2026-11-29,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,1.21,USD,Synthetic
+2026-11-29,ebs-004,EBS,us-west-2,Customer Services,Project-4,3.39,USD,Synthetic
+2026-11-29,ec2-005,EC2,us-west-2,IT Operations,Project-5,4.47,USD,Synthetic
+2026-11-29,s3-005,S3,us-west-2,IT Operations,Project-5,2.33,USD,Synthetic
+2026-11-29,rds-005,RDS,us-east-1,IT Operations,Project-5,4.66,USD,Synthetic
+2026-11-29,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,1.1,USD,Synthetic
+2026-11-29,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.38,USD,Synthetic
+2026-11-30,ec2-001,EC2,us-east-1,Development,Project-1,6.62,USD,Synthetic
+2026-11-30,s3-001,S3,ca-central-1,Development,Project-1,3.66,USD,Synthetic
+2026-11-30,rds-001,RDS,us-west-2,Development,Project-1,4.28,USD,Synthetic
+2026-11-30,lambda-001,Lambda,us-west-2,Development,Project-1,1.38,USD,Synthetic
+2026-11-30,ebs-001,EBS,us-west-2,Development,Project-1,3.52,USD,Synthetic
+2026-11-30,ec2-002,EC2,ca-central-1,E-commerce,Project-2,32.47,USD,Synthetic
+2026-11-30,s3-002,S3,us-east-1,E-commerce,Project-2,13.27,USD,Synthetic
+2026-11-30,rds-002,RDS,ca-central-1,E-commerce,Project-2,19.11,USD,Synthetic
+2026-11-30,lambda-002,Lambda,us-east-1,E-commerce,Project-2,3.78,USD,Synthetic
+2026-11-30,ebs-002,EBS,us-east-1,E-commerce,Project-2,12.41,USD,Synthetic
+2026-11-30,ec2-003,EC2,us-west-2,Analytics,Project-3,17.42,USD,Synthetic
+2026-11-30,s3-003,S3,ca-central-1,Analytics,Project-3,6.63,USD,Synthetic
+2026-11-30,rds-003,RDS,ca-central-1,Analytics,Project-3,5.85,USD,Synthetic
+2026-11-30,lambda-003,Lambda,ca-central-1,Analytics,Project-3,1.82,USD,Synthetic
+2026-11-30,ebs-003,EBS,ca-central-1,Analytics,Project-3,4.19,USD,Synthetic
+2026-11-30,ec2-004,EC2,ca-central-1,Customer Services,Project-4,9.39,USD,Synthetic
+2026-11-30,s3-004,S3,us-west-2,Customer Services,Project-4,3.1,USD,Synthetic
+2026-11-30,rds-004,RDS,us-east-1,Customer Services,Project-4,4.4,USD,Synthetic
+2026-11-30,lambda-004,Lambda,ca-central-1,Customer Services,Project-4,0.73,USD,Synthetic
+2026-11-30,ebs-004,EBS,us-west-2,Customer Services,Project-4,2.48,USD,Synthetic
+2026-11-30,ec2-005,EC2,us-west-2,IT Operations,Project-5,7.48,USD,Synthetic
+2026-11-30,s3-005,S3,us-west-2,IT Operations,Project-5,1.93,USD,Synthetic
+2026-11-30,rds-005,RDS,us-east-1,IT Operations,Project-5,2.9,USD,Synthetic
+2026-11-30,lambda-005,Lambda,ca-central-1,IT Operations,Project-5,1.04,USD,Synthetic
+2026-11-30,ebs-005,EBS,ca-central-1,IT Operations,Project-5,2.91,USD,Synthetic
