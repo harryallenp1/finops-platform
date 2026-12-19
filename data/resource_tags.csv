@@ -1,0 +1,26 @@
+resource_id,service,region,department,project,environment,owner
+ec2-001,EC2,us-east-1,Development,Project-1,Production,Team-1
+s3-001,S3,ca-central-1,Development,Project-1,Production,Team-1
+rds-001,RDS,us-west-2,Development,Project-1,Production,
+lambda-001,Lambda,us-west-2,Development,Project-1,Production,Team-1
+ebs-001,EBS,us-west-2,Development,Project-1,Production,Team-1
+ec2-002,EC2,ca-central-1,E-commerce,Project-2,Production,Team-2
+s3-002,S3,us-east-1,E-commerce,Project-2,Production,Team-2
+rds-002,RDS,ca-central-1,E-commerce,Project-2,Production,Team-2
+lambda-002,Lambda,us-east-1,E-commerce,,Production,Team-2
+ebs-002,EBS,us-east-1,E-commerce,Project-2,Production,Team-2
+ec2-003,EC2,us-west-2,Analytics,Project-3,Production,Team-3
+s3-003,S3,ca-central-1,Analytics,Project-3,Production,Team-3
+rds-003,RDS,ca-central-1,Analytics,Project-3,Production,Team-3
+lambda-003,Lambda,ca-central-1,Analytics,Project-3,Production,Team-3
+ebs-003,EBS,ca-central-1,Analytics,Project-3,Production,Team-3
+ec2-004,EC2,ca-central-1,,Project-4,Production,Team-4
+s3-004,S3,us-west-2,Customer Services,Project-4,Production,Team-4
+rds-004,RDS,us-east-1,Customer Services,Project-4,Production,Team-4
+lambda-004,Lambda,ca-central-1,Customer Services,Project-4,Production,Team-4
+ebs-004,EBS,us-west-2,Customer Services,Project-4,Production,Team-4
+ec2-005,EC2,us-west-2,IT Operations,Project-5,Production,Team-5
+s3-005,S3,us-west-2,IT Operations,Project-5,Production,Team-5
+rds-005,RDS,us-east-1,IT Operations,Project-5,Production,Team-5
+lambda-005,Lambda,ca-central-1,IT Operations,Project-5,Production,Team-5
+ebs-005,EBS,ca-central-1,IT Operations,Project-5,Production,Team-5
